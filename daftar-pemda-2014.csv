@@ -1,0 +1,577 @@
+tahun,helper,kode_provinsi,nama_provinsi,kode_pemda,nama_pemda
+2014,20140100,01,Provinsi Aceh,00,Prov. Aceh
+2014,20140101,01,Provinsi Aceh,01,Kab. Aceh Barat
+2014,20140102,01,Provinsi Aceh,02,Kab. Aceh Besar
+2014,20140103,01,Provinsi Aceh,03,Kab. Aceh Selatan
+2014,20140104,01,Provinsi Aceh,04,Kab. Aceh Singkil
+2014,20140105,01,Provinsi Aceh,05,Kab. Aceh Tengah
+2014,20140106,01,Provinsi Aceh,06,Kab. Aceh Tenggara
+2014,20140107,01,Provinsi Aceh,07,Kab. Aceh Timur
+2014,20140108,01,Provinsi Aceh,08,Kab. Aceh Utara
+2014,20140109,01,Provinsi Aceh,09,Kab. Bireuen
+2014,20140110,01,Provinsi Aceh,10,Kab. Pidie
+2014,20140111,01,Provinsi Aceh,11,Kab. Simeulue
+2014,20140112,01,Provinsi Aceh,12,Kota Banda Aceh
+2014,20140113,01,Provinsi Aceh,13,Kota Sabang
+2014,20140114,01,Provinsi Aceh,14,Kota Langsa
+2014,20140115,01,Provinsi Aceh,15,Kota Lhokseumawe
+2014,20140116,01,Provinsi Aceh,16,Kab. Gayo Lues
+2014,20140117,01,Provinsi Aceh,17,Kab. Aceh Barat Daya
+2014,20140118,01,Provinsi Aceh,18,Kab. Aceh Jaya
+2014,20140119,01,Provinsi Aceh,19,Kab. Nagan Raya
+2014,20140120,01,Provinsi Aceh,20,Kab. Aceh Tamiang
+2014,20140121,01,Provinsi Aceh,21,Kab. Bener Meriah
+2014,20140122,01,Provinsi Aceh,22,Kab. Pidie Jaya
+2014,20140123,01,Provinsi Aceh,23,Kota Subulussalam
+2014,201401--,01,Provinsi Aceh,--,Semua pemda
+2014,20140200,02,Provinsi Sumatera Utara,00,Prov. Sumatera Utara
+2014,20140201,02,Provinsi Sumatera Utara,01,Kab. Asahan
+2014,20140202,02,Provinsi Sumatera Utara,02,Kab. Dairi
+2014,20140203,02,Provinsi Sumatera Utara,03,Kab. Deli Serdang
+2014,20140204,02,Provinsi Sumatera Utara,04,Kab. Karo
+2014,20140205,02,Provinsi Sumatera Utara,05,Kab. Labuhanbatu
+2014,20140206,02,Provinsi Sumatera Utara,06,Kab. Langkat
+2014,20140207,02,Provinsi Sumatera Utara,07,Kab. Mandailing Natal
+2014,20140208,02,Provinsi Sumatera Utara,08,Kab. Nias
+2014,20140209,02,Provinsi Sumatera Utara,09,Kab. Simalungun
+2014,20140210,02,Provinsi Sumatera Utara,10,Kab. Tapanuli Selatan
+2014,20140211,02,Provinsi Sumatera Utara,11,Kab. Tapanuli Tengah
+2014,20140212,02,Provinsi Sumatera Utara,12,Kab. Tapanuli Utara
+2014,20140213,02,Provinsi Sumatera Utara,13,Kab. Toba Samosir
+2014,20140214,02,Provinsi Sumatera Utara,14,Kota Binjai
+2014,20140215,02,Provinsi Sumatera Utara,15,Kota Medan
+2014,20140216,02,Provinsi Sumatera Utara,16,Kota Pematang Siantar
+2014,20140217,02,Provinsi Sumatera Utara,17,Kota Sibolga
+2014,20140218,02,Provinsi Sumatera Utara,18,Kota Tanjung Balai
+2014,20140219,02,Provinsi Sumatera Utara,19,Kota Tebing Tinggi
+2014,20140220,02,Provinsi Sumatera Utara,20,Kota Padang Sidempuan
+2014,20140221,02,Provinsi Sumatera Utara,21,Kab. Pakpak Bharat
+2014,20140222,02,Provinsi Sumatera Utara,22,Kab. Nias Selatan
+2014,20140223,02,Provinsi Sumatera Utara,23,Kab. Humbang Hasundutan
+2014,20140224,02,Provinsi Sumatera Utara,24,Kab. Serdang Bedagai
+2014,20140225,02,Provinsi Sumatera Utara,25,Kab. Samosir
+2014,20140226,02,Provinsi Sumatera Utara,26,Kab. Batu Bara
+2014,20140227,02,Provinsi Sumatera Utara,27,Kab. Padang Lawas
+2014,20140228,02,Provinsi Sumatera Utara,28,Kab. Padang Lawas Utara
+2014,20140229,02,Provinsi Sumatera Utara,29,Kab. Labuhanbatu Selatan
+2014,20140230,02,Provinsi Sumatera Utara,30,Kab. Labuhanbatu Utara
+2014,20140231,02,Provinsi Sumatera Utara,31,Kab. Nias Utara
+2014,20140232,02,Provinsi Sumatera Utara,32,Kab. Nias Barat
+2014,20140233,02,Provinsi Sumatera Utara,33,Kota Gunungsitoli
+2014,201402--,02,Provinsi Sumatera Utara,--,Semua pemda
+2014,20140300,03,Provinsi Sumatera Barat,00,Prov. Sumatera Barat
+2014,20140301,03,Provinsi Sumatera Barat,01,Kab. Limapuluh Kota
+2014,20140302,03,Provinsi Sumatera Barat,02,Kab. Agam
+2014,20140303,03,Provinsi Sumatera Barat,03,Kab. Kepulauan Mentawai
+2014,20140304,03,Provinsi Sumatera Barat,04,Kab. Padang Pariaman
+2014,20140305,03,Provinsi Sumatera Barat,05,Kab. Pasaman
+2014,20140306,03,Provinsi Sumatera Barat,06,Kab. Pesisir Selatan
+2014,20140307,03,Provinsi Sumatera Barat,07,Kab. Sijunjung
+2014,20140308,03,Provinsi Sumatera Barat,08,Kab. Solok
+2014,20140309,03,Provinsi Sumatera Barat,09,Kab. Tanah Datar
+2014,20140310,03,Provinsi Sumatera Barat,10,Kota Bukit Tinggi
+2014,20140311,03,Provinsi Sumatera Barat,11,Kota Padang Panjang
+2014,20140312,03,Provinsi Sumatera Barat,12,Kota Padang
+2014,20140313,03,Provinsi Sumatera Barat,13,Kota Payakumbuh
+2014,20140314,03,Provinsi Sumatera Barat,14,Kota Sawahlunto
+2014,20140315,03,Provinsi Sumatera Barat,15,Kota Solok
+2014,20140316,03,Provinsi Sumatera Barat,16,Kota Pariaman
+2014,20140317,03,Provinsi Sumatera Barat,17,Kab. Pasaman Barat
+2014,20140318,03,Provinsi Sumatera Barat,18,Kab. Dharmasraya
+2014,20140319,03,Provinsi Sumatera Barat,19,Kab. Solok Selatan
+2014,201403--,03,Provinsi Sumatera Barat,--,Semua pemda
+2014,20140400,04,Provinsi Riau,00,Prov. Riau
+2014,20140401,04,Provinsi Riau,01,Kab. Bengkalis
+2014,20140402,04,Provinsi Riau,02,Kab. Indragiri Hilir
+2014,20140403,04,Provinsi Riau,03,Kab. Indragiri Hulu
+2014,20140404,04,Provinsi Riau,04,Kab. Kampar
+2014,20140405,04,Provinsi Riau,05,Kab. Kuantan Singingi
+2014,20140406,04,Provinsi Riau,06,Kab. Pelalawan
+2014,20140407,04,Provinsi Riau,07,Kab. Rokan Hilir
+2014,20140408,04,Provinsi Riau,08,Kab. Rokan Hulu
+2014,20140409,04,Provinsi Riau,09,Kab. Siak
+2014,20140410,04,Provinsi Riau,10,Kota Dumai
+2014,20140411,04,Provinsi Riau,11,Kota Pekanbaru
+2014,20140412,04,Provinsi Riau,12,Kab. Kepulauan Meranti
+2014,201404--,04,Provinsi Riau,--,Semua pemda
+2014,20140500,05,Provinsi Jambi,00,Prov. Jambi
+2014,20140501,05,Provinsi Jambi,01,Kab. Batang Hari
+2014,20140502,05,Provinsi Jambi,02,Kab. Bungo
+2014,20140503,05,Provinsi Jambi,03,Kab. Kerinci
+2014,20140504,05,Provinsi Jambi,04,Kab. Merangin
+2014,20140505,05,Provinsi Jambi,05,Kab. Muaro Jambi
+2014,20140506,05,Provinsi Jambi,06,Kab. Sarolangun
+2014,20140507,05,Provinsi Jambi,07,Kab. Tanjung Jabung Barat
+2014,20140508,05,Provinsi Jambi,08,Kab. Tanjung Jabung Timur
+2014,20140509,05,Provinsi Jambi,09,Kab. Tebo
+2014,20140510,05,Provinsi Jambi,10,Kota Jambi
+2014,20140511,05,Provinsi Jambi,11,Kota Sungai Penuh
+2014,201405--,05,Provinsi Jambi,--,Semua pemda
+2014,20140600,06,Provinsi Sumatera Selatan,00,Prov. Sumatera Selatan
+2014,20140601,06,Provinsi Sumatera Selatan,01,Kab. Lahat
+2014,20140602,06,Provinsi Sumatera Selatan,02,Kab. Musi Banyuasin
+2014,20140603,06,Provinsi Sumatera Selatan,03,Kab. Musi Rawas
+2014,20140604,06,Provinsi Sumatera Selatan,04,Kab. Muara Enim
+2014,20140605,06,Provinsi Sumatera Selatan,05,Kab. Ogan Komering Ilir
+2014,20140606,06,Provinsi Sumatera Selatan,06,Kab. Ogan Komering Ulu
+2014,20140607,06,Provinsi Sumatera Selatan,07,Kota Palembang
+2014,20140608,06,Provinsi Sumatera Selatan,08,Kota Prabumulih
+2014,20140609,06,Provinsi Sumatera Selatan,09,Kota Pagar Alam
+2014,20140610,06,Provinsi Sumatera Selatan,10,Kota Lubuk Linggau
+2014,20140611,06,Provinsi Sumatera Selatan,11,Kab. Banyuasin
+2014,20140612,06,Provinsi Sumatera Selatan,12,Kab. Ogan Ilir
+2014,20140613,06,Provinsi Sumatera Selatan,13,Kab. OKU Timur
+2014,20140614,06,Provinsi Sumatera Selatan,14,Kab. OKU Selatan
+2014,20140615,06,Provinsi Sumatera Selatan,15,Kab. Empat Lawang
+2014,20140616,06,Provinsi Sumatera Selatan,16,Kab. Penukal Abab Lematang Ilir
+2014,20140617,06,Provinsi Sumatera Selatan,17,Kab. Musi Rawas Utara
+2014,201406--,06,Provinsi Sumatera Selatan,--,Semua pemda
+2014,20140700,07,Provinsi Bengkulu,00,Prov. Bengkulu
+2014,20140701,07,Provinsi Bengkulu,01,Kab. Bengkulu Selatan
+2014,20140702,07,Provinsi Bengkulu,02,Kab. Bengkulu Utara
+2014,20140703,07,Provinsi Bengkulu,03,Kab. Rejang Lebong
+2014,20140704,07,Provinsi Bengkulu,04,Kota Bengkulu
+2014,20140705,07,Provinsi Bengkulu,05,Kab. Kaur
+2014,20140706,07,Provinsi Bengkulu,06,Kab. Seluma
+2014,20140707,07,Provinsi Bengkulu,07,Kab. Mukomuko
+2014,20140708,07,Provinsi Bengkulu,08,Kab. Lebong
+2014,20140709,07,Provinsi Bengkulu,09,Kab. Kepahiang
+2014,20140710,07,Provinsi Bengkulu,10,Kab. Bengkulu Tengah
+2014,201407--,07,Provinsi Bengkulu,--,Semua pemda
+2014,20140800,08,Provinsi Lampung,00,Prov. Lampung
+2014,20140801,08,Provinsi Lampung,01,Kab. Lampung Barat
+2014,20140802,08,Provinsi Lampung,02,Kab. Lampung Selatan
+2014,20140803,08,Provinsi Lampung,03,Kab. Lampung Tengah
+2014,20140804,08,Provinsi Lampung,04,Kab. Lampung Utara
+2014,20140805,08,Provinsi Lampung,05,Kab. Lampung Timur
+2014,20140806,08,Provinsi Lampung,06,Kab. Tanggamus
+2014,20140807,08,Provinsi Lampung,07,Kab. Tulang Bawang
+2014,20140808,08,Provinsi Lampung,08,Kab. Way Kanan
+2014,20140809,08,Provinsi Lampung,09,Kota Bandar Lampung
+2014,20140810,08,Provinsi Lampung,10,Kota Metro
+2014,20140811,08,Provinsi Lampung,11,Kab. Pesawaran
+2014,20140812,08,Provinsi Lampung,12,Kab. Pringsewu
+2014,20140813,08,Provinsi Lampung,13,Kab. Mesuji
+2014,20140814,08,Provinsi Lampung,14,Kab. Tulang Bawang Barat
+2014,20140815,08,Provinsi Lampung,15,Kab. Pesisir Barat
+2014,201408--,08,Provinsi Lampung,--,Semua pemda
+2014,20140900,09,Provinsi DKI Jakarta,00,Prov. DKI Jakarta
+2014,201409--,09,Provinsi DKI Jakarta,--,Semua pemda
+2014,20141000,10,Provinsi Jawa Barat,00,Prov. Jawa Barat
+2014,20141001,10,Provinsi Jawa Barat,01,Kab. Bandung
+2014,20141002,10,Provinsi Jawa Barat,02,Kab. Bekasi
+2014,20141003,10,Provinsi Jawa Barat,03,Kab. Bogor
+2014,20141004,10,Provinsi Jawa Barat,04,Kab. Ciamis
+2014,20141005,10,Provinsi Jawa Barat,05,Kab. Cianjur
+2014,20141006,10,Provinsi Jawa Barat,06,Kab. Cirebon
+2014,20141007,10,Provinsi Jawa Barat,07,Kab. Garut
+2014,20141008,10,Provinsi Jawa Barat,08,Kab. Indramayu
+2014,20141009,10,Provinsi Jawa Barat,09,Kab. Karawang
+2014,20141010,10,Provinsi Jawa Barat,10,Kab. Kuningan
+2014,20141011,10,Provinsi Jawa Barat,11,Kab. Majalengka
+2014,20141012,10,Provinsi Jawa Barat,12,Kab. Purwakarta
+2014,20141013,10,Provinsi Jawa Barat,13,Kab. Subang
+2014,20141014,10,Provinsi Jawa Barat,14,Kab. Sukabumi
+2014,20141015,10,Provinsi Jawa Barat,15,Kab. Sumedang
+2014,20141016,10,Provinsi Jawa Barat,16,Kab. Tasikmalaya
+2014,20141017,10,Provinsi Jawa Barat,17,Kota Bandung
+2014,20141018,10,Provinsi Jawa Barat,18,Kota Bekasi
+2014,20141019,10,Provinsi Jawa Barat,19,Kota Bogor
+2014,20141020,10,Provinsi Jawa Barat,20,Kota Cirebon
+2014,20141021,10,Provinsi Jawa Barat,21,Kota Depok
+2014,20141022,10,Provinsi Jawa Barat,22,Kota Sukabumi
+2014,20141023,10,Provinsi Jawa Barat,23,Kota Tasikmalaya
+2014,20141024,10,Provinsi Jawa Barat,24,Kota Cimahi
+2014,20141025,10,Provinsi Jawa Barat,25,Kota Banjar
+2014,20141026,10,Provinsi Jawa Barat,26,Kab. Bandung Barat
+2014,20141027,10,Provinsi Jawa Barat,27,Kab. Pangandaran
+2014,201410--,10,Provinsi Jawa Barat,--,Semua pemda
+2014,20141100,11,Provinsi Jawa Tengah,00,Prov. Jawa Tengah
+2014,20141101,11,Provinsi Jawa Tengah,01,Kab. Banjarnegara
+2014,20141102,11,Provinsi Jawa Tengah,02,Kab. Banyumas
+2014,20141103,11,Provinsi Jawa Tengah,03,Kab. Batang
+2014,20141104,11,Provinsi Jawa Tengah,04,Kab. Blora
+2014,20141105,11,Provinsi Jawa Tengah,05,Kab. Boyolali
+2014,20141106,11,Provinsi Jawa Tengah,06,Kab. Brebes
+2014,20141107,11,Provinsi Jawa Tengah,07,Kab. Cilacap
+2014,20141108,11,Provinsi Jawa Tengah,08,Kab. Demak
+2014,20141109,11,Provinsi Jawa Tengah,09,Kab. Grobogan
+2014,20141110,11,Provinsi Jawa Tengah,10,Kab. Jepara
+2014,20141111,11,Provinsi Jawa Tengah,11,Kab. Karanganyar
+2014,20141112,11,Provinsi Jawa Tengah,12,Kab. Kebumen
+2014,20141113,11,Provinsi Jawa Tengah,13,Kab. Kendal
+2014,20141114,11,Provinsi Jawa Tengah,14,Kab. Klaten
+2014,20141115,11,Provinsi Jawa Tengah,15,Kab. Kudus
+2014,20141116,11,Provinsi Jawa Tengah,16,Kab. Magelang
+2014,20141117,11,Provinsi Jawa Tengah,17,Kab. Pati
+2014,20141118,11,Provinsi Jawa Tengah,18,Kab. Pekalongan
+2014,20141119,11,Provinsi Jawa Tengah,19,Kab. Pemalang
+2014,20141120,11,Provinsi Jawa Tengah,20,Kab. Purbalingga
+2014,20141121,11,Provinsi Jawa Tengah,21,Kab. Purworejo
+2014,20141122,11,Provinsi Jawa Tengah,22,Kab. Rembang
+2014,20141123,11,Provinsi Jawa Tengah,23,Kab. Semarang
+2014,20141124,11,Provinsi Jawa Tengah,24,Kab. Sragen
+2014,20141125,11,Provinsi Jawa Tengah,25,Kab. Sukoharjo
+2014,20141126,11,Provinsi Jawa Tengah,26,Kab. Tegal
+2014,20141127,11,Provinsi Jawa Tengah,27,Kab. Temanggung
+2014,20141128,11,Provinsi Jawa Tengah,28,Kab. Wonogiri
+2014,20141129,11,Provinsi Jawa Tengah,29,Kab. Wonosobo
+2014,20141130,11,Provinsi Jawa Tengah,30,Kota Magelang
+2014,20141131,11,Provinsi Jawa Tengah,31,Kota Pekalongan
+2014,20141132,11,Provinsi Jawa Tengah,32,Kota Salatiga
+2014,20141133,11,Provinsi Jawa Tengah,33,Kota Semarang
+2014,20141134,11,Provinsi Jawa Tengah,34,Kota Surakarta
+2014,20141135,11,Provinsi Jawa Tengah,35,Kota Tegal
+2014,201411--,11,Provinsi Jawa Tengah,--,Semua pemda
+2014,20141200,12,Provinsi DI Yogyakarta,00,Prov. DI Yogyakarta
+2014,20141201,12,Provinsi DI Yogyakarta,01,Kab. Bantul
+2014,20141202,12,Provinsi DI Yogyakarta,02,Kab. Gunung Kidul
+2014,20141203,12,Provinsi DI Yogyakarta,03,Kab. Kulon Progo
+2014,20141204,12,Provinsi DI Yogyakarta,04,Kab. Sleman
+2014,20141205,12,Provinsi DI Yogyakarta,05,Kota Yogyakarta
+2014,201412--,12,Provinsi DI Yogyakarta,--,Semua pemda
+2014,20141300,13,Provinsi Jawa Timur,00,Prov. Jawa Timur
+2014,20141301,13,Provinsi Jawa Timur,01,Kab. Bangkalan
+2014,20141302,13,Provinsi Jawa Timur,02,Kab. Banyuwangi
+2014,20141303,13,Provinsi Jawa Timur,03,Kab. Blitar
+2014,20141304,13,Provinsi Jawa Timur,04,Kab. Bojonegoro
+2014,20141305,13,Provinsi Jawa Timur,05,Kab. Bondowoso
+2014,20141306,13,Provinsi Jawa Timur,06,Kab. Gresik
+2014,20141307,13,Provinsi Jawa Timur,07,Kab. Jember
+2014,20141308,13,Provinsi Jawa Timur,08,Kab. Jombang
+2014,20141309,13,Provinsi Jawa Timur,09,Kab. Kediri
+2014,20141310,13,Provinsi Jawa Timur,10,Kab. Lamongan
+2014,20141311,13,Provinsi Jawa Timur,11,Kab. Lumajang
+2014,20141312,13,Provinsi Jawa Timur,12,Kab. Madiun
+2014,20141313,13,Provinsi Jawa Timur,13,Kab. Magetan
+2014,20141314,13,Provinsi Jawa Timur,14,Kab. Malang
+2014,20141315,13,Provinsi Jawa Timur,15,Kab. Mojokerto
+2014,20141316,13,Provinsi Jawa Timur,16,Kab. Nganjuk
+2014,20141317,13,Provinsi Jawa Timur,17,Kab. Ngawi
+2014,20141318,13,Provinsi Jawa Timur,18,Kab. Pacitan
+2014,20141319,13,Provinsi Jawa Timur,19,Kab. Pamekasan
+2014,20141320,13,Provinsi Jawa Timur,20,Kab. Pasuruan
+2014,20141321,13,Provinsi Jawa Timur,21,Kab. Ponorogo
+2014,20141322,13,Provinsi Jawa Timur,22,Kab. Probolinggo
+2014,20141323,13,Provinsi Jawa Timur,23,Kab. Sampang
+2014,20141324,13,Provinsi Jawa Timur,24,Kab. Sidoarjo
+2014,20141325,13,Provinsi Jawa Timur,25,Kab. Situbondo
+2014,20141326,13,Provinsi Jawa Timur,26,Kab. Sumenep
+2014,20141327,13,Provinsi Jawa Timur,27,Kab. Trenggalek
+2014,20141328,13,Provinsi Jawa Timur,28,Kab. Tuban
+2014,20141329,13,Provinsi Jawa Timur,29,Kab. Tulungagung
+2014,20141330,13,Provinsi Jawa Timur,30,Kota Blitar
+2014,20141331,13,Provinsi Jawa Timur,31,Kota Kediri
+2014,20141332,13,Provinsi Jawa Timur,32,Kota Madiun
+2014,20141333,13,Provinsi Jawa Timur,33,Kota Malang
+2014,20141334,13,Provinsi Jawa Timur,34,Kota Mojokerto
+2014,20141335,13,Provinsi Jawa Timur,35,Kota Pasuruan
+2014,20141336,13,Provinsi Jawa Timur,36,Kota Probolinggo
+2014,20141337,13,Provinsi Jawa Timur,37,Kota Surabaya
+2014,20141338,13,Provinsi Jawa Timur,38,Kota Batu
+2014,201413--,13,Provinsi Jawa Timur,--,Semua pemda
+2014,20141400,14,Provinsi Kalimantan Barat,00,Prov. Kalimantan Barat
+2014,20141401,14,Provinsi Kalimantan Barat,01,Kab. Bengkayang
+2014,20141402,14,Provinsi Kalimantan Barat,02,Kab. Landak
+2014,20141403,14,Provinsi Kalimantan Barat,03,Kab. Kapuas Hulu
+2014,20141404,14,Provinsi Kalimantan Barat,04,Kab. Ketapang
+2014,20141405,14,Provinsi Kalimantan Barat,05,Kab. Mempawah
+2014,20141406,14,Provinsi Kalimantan Barat,06,Kab. Sambas
+2014,20141407,14,Provinsi Kalimantan Barat,07,Kab. Sanggau
+2014,20141408,14,Provinsi Kalimantan Barat,08,Kab. Sintang
+2014,20141409,14,Provinsi Kalimantan Barat,09,Kota Pontianak
+2014,20141410,14,Provinsi Kalimantan Barat,10,Kota Singkawang
+2014,20141411,14,Provinsi Kalimantan Barat,11,Kab. Sekadau
+2014,20141412,14,Provinsi Kalimantan Barat,12,Kab. Melawi
+2014,20141413,14,Provinsi Kalimantan Barat,13,Kab. Kayong Utara
+2014,20141414,14,Provinsi Kalimantan Barat,14,Kab. Kubu Raya
+2014,201414--,14,Provinsi Kalimantan Barat,--,Semua pemda
+2014,20141500,15,Provinsi Kalimantan Tengah,00,Prov. Kalimantan Tengah
+2014,20141501,15,Provinsi Kalimantan Tengah,01,Kab. Barito Selatan
+2014,20141502,15,Provinsi Kalimantan Tengah,02,Kab. Barito Utara
+2014,20141503,15,Provinsi Kalimantan Tengah,03,Kab. Kapuas
+2014,20141504,15,Provinsi Kalimantan Tengah,04,Kab. Kotawaringin Barat
+2014,20141505,15,Provinsi Kalimantan Tengah,05,Kab. Kotawaringin Timur
+2014,20141506,15,Provinsi Kalimantan Tengah,06,Kota Palangkaraya
+2014,20141507,15,Provinsi Kalimantan Tengah,07,Kab. Katingan
+2014,20141508,15,Provinsi Kalimantan Tengah,08,Kab. Seruyan
+2014,20141509,15,Provinsi Kalimantan Tengah,09,Kab. Sukamara
+2014,20141510,15,Provinsi Kalimantan Tengah,10,Kab. Lamandau
+2014,20141511,15,Provinsi Kalimantan Tengah,11,Kab. Gunung Mas
+2014,20141512,15,Provinsi Kalimantan Tengah,12,Kab. Pulang Pisau
+2014,20141513,15,Provinsi Kalimantan Tengah,13,Kab. Murung Raya
+2014,20141514,15,Provinsi Kalimantan Tengah,14,Kab. Barito Timur
+2014,201415--,15,Provinsi Kalimantan Tengah,--,Semua pemda
+2014,20141600,16,Provinsi Kalimantan Selatan,00,Prov. Kalimantan Selatan
+2014,20141601,16,Provinsi Kalimantan Selatan,01,Kab. Banjar
+2014,20141602,16,Provinsi Kalimantan Selatan,02,Kab. Barito Kuala
+2014,20141603,16,Provinsi Kalimantan Selatan,03,Kab. Hulu Sungai Selatan
+2014,20141604,16,Provinsi Kalimantan Selatan,04,Kab. Hulu Sungai Tengah
+2014,20141605,16,Provinsi Kalimantan Selatan,05,Kab. Hulu Sungai Utara
+2014,20141606,16,Provinsi Kalimantan Selatan,06,Kab. Kotabaru
+2014,20141607,16,Provinsi Kalimantan Selatan,07,Kab. Tabalong
+2014,20141608,16,Provinsi Kalimantan Selatan,08,Kab. Tanah Laut
+2014,20141609,16,Provinsi Kalimantan Selatan,09,Kab. Tapin
+2014,20141610,16,Provinsi Kalimantan Selatan,10,Kota Banjarbaru
+2014,20141611,16,Provinsi Kalimantan Selatan,11,Kota Banjarmasin
+2014,20141612,16,Provinsi Kalimantan Selatan,12,Kab. Balangan
+2014,20141613,16,Provinsi Kalimantan Selatan,13,Kab. Tanah Bumbu
+2014,201416--,16,Provinsi Kalimantan Selatan,--,Semua pemda
+2014,20141700,17,Provinsi Kalimantan Timur,00,Prov. Kalimantan Timur
+2014,20141701,17,Provinsi Kalimantan Timur,01,Kab. Berau
+2014,20141703,17,Provinsi Kalimantan Timur,03,Kab. Kutai Kartanegara
+2014,20141704,17,Provinsi Kalimantan Timur,04,Kab. Kutai Barat
+2014,20141705,17,Provinsi Kalimantan Timur,05,Kab. Kutai Timur
+2014,20141708,17,Provinsi Kalimantan Timur,08,Kab. Paser
+2014,20141709,17,Provinsi Kalimantan Timur,09,Kota Balikpapan
+2014,20141710,17,Provinsi Kalimantan Timur,10,Kota Bontang
+2014,20141711,17,Provinsi Kalimantan Timur,11,Kota Samarinda
+2014,20141713,17,Provinsi Kalimantan Timur,13,Kab. Penajam Paser Utara
+2014,20141715,17,Provinsi Kalimantan Timur,15,Kab. Mahakam Ulu
+2014,201417--,17,Provinsi Kalimantan Timur,--,Semua pemda
+2014,20141800,18,Provinsi Sulawesi Utara,00,Prov. Sulawesi Utara
+2014,20141801,18,Provinsi Sulawesi Utara,01,Kab. Bolaang Mongondow
+2014,20141802,18,Provinsi Sulawesi Utara,02,Kab. Minahasa
+2014,20141803,18,Provinsi Sulawesi Utara,03,Kab. Kepulauan Sangihe
+2014,20141804,18,Provinsi Sulawesi Utara,04,Kota Bitung
+2014,20141805,18,Provinsi Sulawesi Utara,05,Kota Manado
+2014,20141806,18,Provinsi Sulawesi Utara,06,Kab. Kepulauan Talaud
+2014,20141807,18,Provinsi Sulawesi Utara,07,Kab. Minahasa Selatan
+2014,20141808,18,Provinsi Sulawesi Utara,08,Kota Tomohon
+2014,20141809,18,Provinsi Sulawesi Utara,09,Kab. Minahasa Utara
+2014,20141810,18,Provinsi Sulawesi Utara,10,Kab. Kep. Siau Tagulandang Biaro
+2014,20141811,18,Provinsi Sulawesi Utara,11,Kota Kotamobagu
+2014,20141812,18,Provinsi Sulawesi Utara,12,Kab. Bolaang Mongondow Utara
+2014,20141813,18,Provinsi Sulawesi Utara,13,Kab. Minahasa Tenggara
+2014,20141814,18,Provinsi Sulawesi Utara,14,Kab. Bolaang Mongondow Timur
+2014,20141815,18,Provinsi Sulawesi Utara,15,Kab. Bolaang Mongondow Selatan
+2014,201418--,18,Provinsi Sulawesi Utara,--,Semua pemda
+2014,20141900,19,Provinsi Sulawesi Tengah,00,Prov. Sulawesi Tengah
+2014,20141901,19,Provinsi Sulawesi Tengah,01,Kab. Banggai
+2014,20141902,19,Provinsi Sulawesi Tengah,02,Kab. Banggai Kepulauan
+2014,20141903,19,Provinsi Sulawesi Tengah,03,Kab. Buol
+2014,20141904,19,Provinsi Sulawesi Tengah,04,Kab. Toli-Toli
+2014,20141905,19,Provinsi Sulawesi Tengah,05,Kab. Donggala
+2014,20141906,19,Provinsi Sulawesi Tengah,06,Kab. Morowali
+2014,20141907,19,Provinsi Sulawesi Tengah,07,Kab. Poso
+2014,20141908,19,Provinsi Sulawesi Tengah,08,Kota Palu
+2014,20141909,19,Provinsi Sulawesi Tengah,09,Kab. Parigi Moutong
+2014,20141910,19,Provinsi Sulawesi Tengah,10,Kab. Tojo Una Una
+2014,20141911,19,Provinsi Sulawesi Tengah,11,Kab. Sigi
+2014,20141912,19,Provinsi Sulawesi Tengah,12,Kab. Banggai Laut
+2014,20141913,19,Provinsi Sulawesi Tengah,13,Kab. Morowali Utara
+2014,201419--,19,Provinsi Sulawesi Tengah,--,Semua pemda
+2014,20142000,20,Provinsi Sulawesi Selatan,00,Prov. Sulawesi Selatan
+2014,20142001,20,Provinsi Sulawesi Selatan,01,Kab. Bantaeng
+2014,20142002,20,Provinsi Sulawesi Selatan,02,Kab. Barru
+2014,20142003,20,Provinsi Sulawesi Selatan,03,Kab. Bone
+2014,20142004,20,Provinsi Sulawesi Selatan,04,Kab. Bulukumba
+2014,20142005,20,Provinsi Sulawesi Selatan,05,Kab. Enrekang
+2014,20142006,20,Provinsi Sulawesi Selatan,06,Kab. Gowa
+2014,20142007,20,Provinsi Sulawesi Selatan,07,Kab. Jeneponto
+2014,20142008,20,Provinsi Sulawesi Selatan,08,Kab. Luwu
+2014,20142009,20,Provinsi Sulawesi Selatan,09,Kab. Luwu Utara
+2014,20142010,20,Provinsi Sulawesi Selatan,10,Kab. Maros
+2014,20142011,20,Provinsi Sulawesi Selatan,11,Kab. Pangkajene Kepulauan
+2014,20142012,20,Provinsi Sulawesi Selatan,12,Kota Palopo
+2014,20142013,20,Provinsi Sulawesi Selatan,13,Kab. Luwu Timur
+2014,20142014,20,Provinsi Sulawesi Selatan,14,Kab. Pinrang
+2014,20142015,20,Provinsi Sulawesi Selatan,15,Kab. Sinjai
+2014,20142016,20,Provinsi Sulawesi Selatan,16,Kab. Kepulauan Selayar
+2014,20142017,20,Provinsi Sulawesi Selatan,17,Kab. Sidenreng Rappang
+2014,20142019,20,Provinsi Sulawesi Selatan,19,Kab. Soppeng
+2014,20142020,20,Provinsi Sulawesi Selatan,20,Kab. Takalar
+2014,20142021,20,Provinsi Sulawesi Selatan,21,Kab. Tana Toraja
+2014,20142022,20,Provinsi Sulawesi Selatan,22,Kab. Wajo
+2014,20142023,20,Provinsi Sulawesi Selatan,23,Kota Pare-pare
+2014,20142024,20,Provinsi Sulawesi Selatan,24,Kota Makassar
+2014,20142025,20,Provinsi Sulawesi Selatan,25,Kab. Toraja Utara
+2014,201420--,20,Provinsi Sulawesi Selatan,--,Semua pemda
+2014,20142100,21,Provinsi Sulawesi Tenggara,00,Prov. Sulawesi Tenggara
+2014,20142101,21,Provinsi Sulawesi Tenggara,01,Kab. Buton
+2014,20142102,21,Provinsi Sulawesi Tenggara,02,Kab. Konawe
+2014,20142103,21,Provinsi Sulawesi Tenggara,03,Kab. Kolaka
+2014,20142104,21,Provinsi Sulawesi Tenggara,04,Kab. Muna
+2014,20142105,21,Provinsi Sulawesi Tenggara,05,Kota Kendari
+2014,20142106,21,Provinsi Sulawesi Tenggara,06,Kota Bau-bau
+2014,20142107,21,Provinsi Sulawesi Tenggara,07,Kab. Konawe Selatan
+2014,20142108,21,Provinsi Sulawesi Tenggara,08,Kab. Bombana
+2014,20142109,21,Provinsi Sulawesi Tenggara,09,Kab. Wakatobi
+2014,20142110,21,Provinsi Sulawesi Tenggara,10,Kab. Kolaka Utara
+2014,20142111,21,Provinsi Sulawesi Tenggara,11,Kab. Konawe Utara
+2014,20142112,21,Provinsi Sulawesi Tenggara,12,Kab. Buton Utara
+2014,20142113,21,Provinsi Sulawesi Tenggara,13,Kab. Konawe Kepulauan
+2014,20142114,21,Provinsi Sulawesi Tenggara,14,Kab. Kolaka Timur
+2014,20142115,21,Provinsi Sulawesi Tenggara,15,Kab. Muna Barat
+2014,20142116,21,Provinsi Sulawesi Tenggara,16,Kab. Buton Tengah
+2014,20142117,21,Provinsi Sulawesi Tenggara,17,Kab. Buton Selatan
+2014,201421--,21,Provinsi Sulawesi Tenggara,--,Semua pemda
+2014,20142200,22,Provinsi Bali,00,Prov. Bali
+2014,20142201,22,Provinsi Bali,01,Kab. Badung
+2014,20142202,22,Provinsi Bali,02,Kab. Bangli
+2014,20142203,22,Provinsi Bali,03,Kab. Buleleng
+2014,20142204,22,Provinsi Bali,04,Kab. Gianyar
+2014,20142205,22,Provinsi Bali,05,Kab. Jembrana
+2014,20142206,22,Provinsi Bali,06,Kab. Karangasem
+2014,20142207,22,Provinsi Bali,07,Kab. Klungkung
+2014,20142208,22,Provinsi Bali,08,Kab. Tabanan
+2014,20142209,22,Provinsi Bali,09,Kota Denpasar
+2014,201422--,22,Provinsi Bali,--,Semua pemda
+2014,20142300,23,Provinsi Nusa Tenggara Barat,00,Prov. Nusa Tenggara Barat
+2014,20142301,23,Provinsi Nusa Tenggara Barat,01,Kab. Bima
+2014,20142302,23,Provinsi Nusa Tenggara Barat,02,Kab. Dompu
+2014,20142303,23,Provinsi Nusa Tenggara Barat,03,Kab. Lombok Barat
+2014,20142304,23,Provinsi Nusa Tenggara Barat,04,Kab. Lombok Tengah
+2014,20142305,23,Provinsi Nusa Tenggara Barat,05,Kab. Lombok Timur
+2014,20142306,23,Provinsi Nusa Tenggara Barat,06,Kab. Sumbawa
+2014,20142307,23,Provinsi Nusa Tenggara Barat,07,Kota Mataram
+2014,20142308,23,Provinsi Nusa Tenggara Barat,08,Kota Bima
+2014,20142309,23,Provinsi Nusa Tenggara Barat,09,Kab. Sumbawa Barat
+2014,20142310,23,Provinsi Nusa Tenggara Barat,10,Kab. Lombok Utara
+2014,201423--,23,Provinsi Nusa Tenggara Barat,--,Semua pemda
+2014,20142400,24,Provinsi Nusa Tenggara Timur,00,Prov. Nusa Tenggara Timur
+2014,20142401,24,Provinsi Nusa Tenggara Timur,01,Kab. Alor
+2014,20142402,24,Provinsi Nusa Tenggara Timur,02,Kab. Belu
+2014,20142403,24,Provinsi Nusa Tenggara Timur,03,Kab. Ende
+2014,20142404,24,Provinsi Nusa Tenggara Timur,04,Kab. Flores Timur
+2014,20142405,24,Provinsi Nusa Tenggara Timur,05,Kab. Kupang
+2014,20142406,24,Provinsi Nusa Tenggara Timur,06,Kab. Lembata
+2014,20142407,24,Provinsi Nusa Tenggara Timur,07,Kab. Manggarai
+2014,20142408,24,Provinsi Nusa Tenggara Timur,08,Kab. Ngada
+2014,20142409,24,Provinsi Nusa Tenggara Timur,09,Kab. Sikka
+2014,20142410,24,Provinsi Nusa Tenggara Timur,10,Kab. Sumba Barat
+2014,20142411,24,Provinsi Nusa Tenggara Timur,11,Kab. Sumba Timur
+2014,20142412,24,Provinsi Nusa Tenggara Timur,12,Kab. Timor Tengah Selatan
+2014,20142413,24,Provinsi Nusa Tenggara Timur,13,Kab. Timor Tengah Utara
+2014,20142414,24,Provinsi Nusa Tenggara Timur,14,Kota Kupang
+2014,20142415,24,Provinsi Nusa Tenggara Timur,15,Kab. Rote Ndao
+2014,20142416,24,Provinsi Nusa Tenggara Timur,16,Kab. Manggarai Barat
+2014,20142417,24,Provinsi Nusa Tenggara Timur,17,Kab. Nagekeo
+2014,20142418,24,Provinsi Nusa Tenggara Timur,18,Kab. Sumba Barat Daya
+2014,20142419,24,Provinsi Nusa Tenggara Timur,19,Kab. Sumba Tengah
+2014,20142420,24,Provinsi Nusa Tenggara Timur,20,Kab. Manggarai Timur
+2014,20142421,24,Provinsi Nusa Tenggara Timur,21,Kab. Sabu Raijua
+2014,20142422,24,Provinsi Nusa Tenggara Timur,22,Kab. Malaka
+2014,201424--,24,Provinsi Nusa Tenggara Timur,--,Semua pemda
+2014,20142500,25,Provinsi Maluku,00,Prov. Maluku
+2014,20142501,25,Provinsi Maluku,01,Kab. Maluku Tenggara Barat
+2014,20142502,25,Provinsi Maluku,02,Kab. Maluku Tengah
+2014,20142503,25,Provinsi Maluku,03,Kab. Maluku Tenggara
+2014,20142504,25,Provinsi Maluku,04,Kab. Buru
+2014,20142505,25,Provinsi Maluku,05,Kota Ambon
+2014,20142506,25,Provinsi Maluku,06,Kab. Seram Bagian Barat
+2014,20142507,25,Provinsi Maluku,07,Kab. Seram Bagian Timur
+2014,20142508,25,Provinsi Maluku,08,Kab. Kepulauan Aru
+2014,20142509,25,Provinsi Maluku,09,Kota Tual
+2014,20142510,25,Provinsi Maluku,10,Kab. Maluku Barat Daya
+2014,20142511,25,Provinsi Maluku,11,Kab. Buru Selatan
+2014,201425--,25,Provinsi Maluku,--,Semua pemda
+2014,20142600,26,Provinsi Papua,00,Prov. Papua
+2014,20142601,26,Provinsi Papua,01,Kab. Biak Numfor
+2014,20142602,26,Provinsi Papua,02,Kab. Jayapura
+2014,20142603,26,Provinsi Papua,03,Kab. Jayawijaya
+2014,20142604,26,Provinsi Papua,04,Kab. Merauke
+2014,20142605,26,Provinsi Papua,05,Kab. Mimika
+2014,20142606,26,Provinsi Papua,06,Kab. Nabire
+2014,20142607,26,Provinsi Papua,07,Kab. Paniai
+2014,20142608,26,Provinsi Papua,08,Kab. Puncak Jaya
+2014,20142609,26,Provinsi Papua,09,Kab. Kepulauan Yapen
+2014,20142610,26,Provinsi Papua,10,Kota Jayapura
+2014,20142611,26,Provinsi Papua,11,Kab. Sarmi
+2014,20142612,26,Provinsi Papua,12,Kab. Keerom
+2014,20142613,26,Provinsi Papua,13,Kab. Yahukimo
+2014,20142614,26,Provinsi Papua,14,Kab. Pegunungan Bintang
+2014,20142615,26,Provinsi Papua,15,Kab. Tolikara
+2014,20142616,26,Provinsi Papua,16,Kab. Boven Digoel
+2014,20142617,26,Provinsi Papua,17,Kab. Mappi
+2014,20142618,26,Provinsi Papua,18,Kab. Asmat
+2014,20142619,26,Provinsi Papua,19,Kab. Waropen
+2014,20142620,26,Provinsi Papua,20,Kab. Supiori
+2014,20142621,26,Provinsi Papua,21,Kab. Mamberamo Raya
+2014,20142622,26,Provinsi Papua,22,Kab. Mamberamo Tengah
+2014,20142623,26,Provinsi Papua,23,Kab. Yalimo
+2014,20142624,26,Provinsi Papua,24,Kab. Lanny Jaya
+2014,20142625,26,Provinsi Papua,25,Kab. Nduga
+2014,20142626,26,Provinsi Papua,26,Kab. Dogiyai
+2014,20142627,26,Provinsi Papua,27,Kab. Puncak
+2014,20142628,26,Provinsi Papua,28,Kab. Intan Jaya
+2014,20142629,26,Provinsi Papua,29,Kab. Deiyai
+2014,201426--,26,Provinsi Papua,--,Semua pemda
+2014,20142700,27,Provinsi Maluku Utara,00,Prov. Maluku Utara
+2014,20142701,27,Provinsi Maluku Utara,01,Kab. Halmahera Tengah
+2014,20142702,27,Provinsi Maluku Utara,02,Kota Ternate
+2014,20142703,27,Provinsi Maluku Utara,03,Kab. Halmahera Barat
+2014,20142704,27,Provinsi Maluku Utara,04,Kab. Halmahera Timur
+2014,20142705,27,Provinsi Maluku Utara,05,Kab. Halmahera Selatan
+2014,20142706,27,Provinsi Maluku Utara,06,Kab. Halmahera Utara
+2014,20142707,27,Provinsi Maluku Utara,07,Kab. Kepulauan Sula
+2014,20142708,27,Provinsi Maluku Utara,08,Kota Tidore Kepulauan
+2014,20142709,27,Provinsi Maluku Utara,09,Kab. Pulau Morotai
+2014,20142710,27,Provinsi Maluku Utara,10,Kab. Pulau Taliabu
+2014,201427--,27,Provinsi Maluku Utara,--,Semua pemda
+2014,20142800,28,Provinsi Banten,00,Prov. Banten
+2014,20142801,28,Provinsi Banten,01,Kab. Lebak
+2014,20142802,28,Provinsi Banten,02,Kab. Pandeglang
+2014,20142803,28,Provinsi Banten,03,Kab. Serang
+2014,20142804,28,Provinsi Banten,04,Kab. Tangerang
+2014,20142805,28,Provinsi Banten,05,Kota Cilegon
+2014,20142806,28,Provinsi Banten,06,Kota Tangerang
+2014,20142807,28,Provinsi Banten,07,Kota Serang
+2014,20142808,28,Provinsi Banten,08,Kota Tangerang Selatan
+2014,201428--,28,Provinsi Banten,--,Semua pemda
+2014,20142900,29,Provinsi Bangka Belitung,00,Prov. Bangka Belitung
+2014,20142901,29,Provinsi Bangka Belitung,01,Kab. Bangka
+2014,20142902,29,Provinsi Bangka Belitung,02,Kab. Belitung
+2014,20142903,29,Provinsi Bangka Belitung,03,Kota Pangkal Pinang
+2014,20142904,29,Provinsi Bangka Belitung,04,Kab. Bangka Selatan
+2014,20142905,29,Provinsi Bangka Belitung,05,Kab. Bangka Tengah
+2014,20142906,29,Provinsi Bangka Belitung,06,Kab. Bangka Barat
+2014,20142907,29,Provinsi Bangka Belitung,07,Kab. Belitung Timur
+2014,201429--,29,Provinsi Bangka Belitung,--,Semua pemda
+2014,20143000,30,Provinsi Gorontalo,00,Prov. Gorontalo
+2014,20143001,30,Provinsi Gorontalo,01,Kab. Boalemo
+2014,20143002,30,Provinsi Gorontalo,02,Kab. Gorontalo
+2014,20143003,30,Provinsi Gorontalo,03,Kota Gorontalo
+2014,20143004,30,Provinsi Gorontalo,04,Kab. Pohuwato
+2014,20143005,30,Provinsi Gorontalo,05,Kab. Bone Bolango
+2014,20143006,30,Provinsi Gorontalo,06,Kab. Gorontalo Utara
+2014,201430--,30,Provinsi Gorontalo,--,Semua pemda
+2014,20143100,31,Provinsi Kepulauan Riau,00,Prov. Kepulauan Riau
+2014,20143101,31,Provinsi Kepulauan Riau,01,Kab. Natuna
+2014,20143102,31,Provinsi Kepulauan Riau,02,Kab. Kepulauan Anambas
+2014,20143103,31,Provinsi Kepulauan Riau,03,Kab. Karimun
+2014,20143104,31,Provinsi Kepulauan Riau,04,Kota Batam
+2014,20143105,31,Provinsi Kepulauan Riau,05,Kota Tanjung Pinang
+2014,20143106,31,Provinsi Kepulauan Riau,06,Kab. Lingga
+2014,20143107,31,Provinsi Kepulauan Riau,07,Kab. Bintan
+2014,201431--,31,Provinsi Kepulauan Riau,--,Semua pemda
+2014,20143200,32,Provinsi Papua Barat,00,Prov. Papua Barat
+2014,20143201,32,Provinsi Papua Barat,01,Kab. Fak Fak
+2014,20143202,32,Provinsi Papua Barat,02,Kab. Manokwari
+2014,20143203,32,Provinsi Papua Barat,03,Kab. Sorong
+2014,20143204,32,Provinsi Papua Barat,04,Kota Sorong
+2014,20143205,32,Provinsi Papua Barat,05,Kab. Raja Ampat
+2014,20143206,32,Provinsi Papua Barat,06,Kab. Sorong Selatan
+2014,20143207,32,Provinsi Papua Barat,07,Kab. Teluk Bintuni
+2014,20143208,32,Provinsi Papua Barat,08,Kab. Teluk Wondama
+2014,20143209,32,Provinsi Papua Barat,09,Kab. Kaimana
+2014,20143210,32,Provinsi Papua Barat,10,Kab. Maybrat
+2014,20143211,32,Provinsi Papua Barat,11,Kab. Tambrauw
+2014,20143212,32,Provinsi Papua Barat,12,Kab. Manokwari Selatan
+2014,20143213,32,Provinsi Papua Barat,13,Kab. Pegunungan Arfak
+2014,201432--,32,Provinsi Papua Barat,--,Semua pemda
+2014,20143300,33,Provinsi Sulawesi Barat,00,Prov. Sulawesi Barat
+2014,20143301,33,Provinsi Sulawesi Barat,01,Kab. Majene
+2014,20143302,33,Provinsi Sulawesi Barat,02,Kab. Mamuju
+2014,20143303,33,Provinsi Sulawesi Barat,03,Kab. Polewali Mandar
+2014,20143304,33,Provinsi Sulawesi Barat,04,Kab. Mamasa
+2014,20143305,33,Provinsi Sulawesi Barat,05,Kab. Mamuju Utara
+2014,20143306,33,Provinsi Sulawesi Barat,06,Kab. Mamuju Tengah
+2014,201433--,33,Provinsi Sulawesi Barat,--,Semua pemda
+2014,20143400,34,Provinsi Kalimantan Utara,00,Prov. Kalimantan Utara
+2014,20143401,34,Provinsi Kalimantan Utara,01,Kab. Bulungan
+2014,20143402,34,Provinsi Kalimantan Utara,02,Kab. Malinau
+2014,20143403,34,Provinsi Kalimantan Utara,03,Kab. Nunukan
+2014,20143404,34,Provinsi Kalimantan Utara,04,Kota Tarakan
+2014,20143405,34,Provinsi Kalimantan Utara,05,Kab. Tana Tidung
+2014,201434--,34,Provinsi Kalimantan Utara,--,Semua pemda

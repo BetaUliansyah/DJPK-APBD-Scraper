@@ -1,0 +1,577 @@
+tahun,helper,kode_provinsi,nama_provinsi,kode_pemda,nama_pemda
+2021,20210100,01,Provinsi Aceh,00,Prov. Aceh
+2021,20210101,01,Provinsi Aceh,01,Kab. Aceh Barat
+2021,20210102,01,Provinsi Aceh,02,Kab. Aceh Besar
+2021,20210103,01,Provinsi Aceh,03,Kab. Aceh Selatan
+2021,20210104,01,Provinsi Aceh,04,Kab. Aceh Singkil
+2021,20210105,01,Provinsi Aceh,05,Kab. Aceh Tengah
+2021,20210106,01,Provinsi Aceh,06,Kab. Aceh Tenggara
+2021,20210107,01,Provinsi Aceh,07,Kab. Aceh Timur
+2021,20210108,01,Provinsi Aceh,08,Kab. Aceh Utara
+2021,20210109,01,Provinsi Aceh,09,Kab. Bireuen
+2021,20210110,01,Provinsi Aceh,10,Kab. Pidie
+2021,20210111,01,Provinsi Aceh,11,Kab. Simeulue
+2021,20210112,01,Provinsi Aceh,12,Kota Banda Aceh
+2021,20210113,01,Provinsi Aceh,13,Kota Sabang
+2021,20210114,01,Provinsi Aceh,14,Kota Langsa
+2021,20210115,01,Provinsi Aceh,15,Kota Lhokseumawe
+2021,20210116,01,Provinsi Aceh,16,Kab. Gayo Lues
+2021,20210117,01,Provinsi Aceh,17,Kab. Aceh Barat Daya
+2021,20210118,01,Provinsi Aceh,18,Kab. Aceh Jaya
+2021,20210119,01,Provinsi Aceh,19,Kab. Nagan Raya
+2021,20210120,01,Provinsi Aceh,20,Kab. Aceh Tamiang
+2021,20210121,01,Provinsi Aceh,21,Kab. Bener Meriah
+2021,20210122,01,Provinsi Aceh,22,Kab. Pidie Jaya
+2021,20210123,01,Provinsi Aceh,23,Kota Subulussalam
+2021,202101--,01,Provinsi Aceh,--,Semua pemda
+2021,20210200,02,Provinsi Sumatera Utara,00,Prov. Sumatera Utara
+2021,20210201,02,Provinsi Sumatera Utara,01,Kab. Asahan
+2021,20210202,02,Provinsi Sumatera Utara,02,Kab. Dairi
+2021,20210203,02,Provinsi Sumatera Utara,03,Kab. Deli Serdang
+2021,20210204,02,Provinsi Sumatera Utara,04,Kab. Karo
+2021,20210205,02,Provinsi Sumatera Utara,05,Kab. Labuhanbatu
+2021,20210206,02,Provinsi Sumatera Utara,06,Kab. Langkat
+2021,20210207,02,Provinsi Sumatera Utara,07,Kab. Mandailing Natal
+2021,20210208,02,Provinsi Sumatera Utara,08,Kab. Nias
+2021,20210209,02,Provinsi Sumatera Utara,09,Kab. Simalungun
+2021,20210210,02,Provinsi Sumatera Utara,10,Kab. Tapanuli Selatan
+2021,20210211,02,Provinsi Sumatera Utara,11,Kab. Tapanuli Tengah
+2021,20210212,02,Provinsi Sumatera Utara,12,Kab. Tapanuli Utara
+2021,20210213,02,Provinsi Sumatera Utara,13,Kab. Toba Samosir
+2021,20210214,02,Provinsi Sumatera Utara,14,Kota Binjai
+2021,20210215,02,Provinsi Sumatera Utara,15,Kota Medan
+2021,20210216,02,Provinsi Sumatera Utara,16,Kota Pematang Siantar
+2021,20210217,02,Provinsi Sumatera Utara,17,Kota Sibolga
+2021,20210218,02,Provinsi Sumatera Utara,18,Kota Tanjung Balai
+2021,20210219,02,Provinsi Sumatera Utara,19,Kota Tebing Tinggi
+2021,20210220,02,Provinsi Sumatera Utara,20,Kota Padang Sidempuan
+2021,20210221,02,Provinsi Sumatera Utara,21,Kab. Pakpak Bharat
+2021,20210222,02,Provinsi Sumatera Utara,22,Kab. Nias Selatan
+2021,20210223,02,Provinsi Sumatera Utara,23,Kab. Humbang Hasundutan
+2021,20210224,02,Provinsi Sumatera Utara,24,Kab. Serdang Bedagai
+2021,20210225,02,Provinsi Sumatera Utara,25,Kab. Samosir
+2021,20210226,02,Provinsi Sumatera Utara,26,Kab. Batu Bara
+2021,20210227,02,Provinsi Sumatera Utara,27,Kab. Padang Lawas
+2021,20210228,02,Provinsi Sumatera Utara,28,Kab. Padang Lawas Utara
+2021,20210229,02,Provinsi Sumatera Utara,29,Kab. Labuhanbatu Selatan
+2021,20210230,02,Provinsi Sumatera Utara,30,Kab. Labuhanbatu Utara
+2021,20210231,02,Provinsi Sumatera Utara,31,Kab. Nias Utara
+2021,20210232,02,Provinsi Sumatera Utara,32,Kab. Nias Barat
+2021,20210233,02,Provinsi Sumatera Utara,33,Kota Gunungsitoli
+2021,202102--,02,Provinsi Sumatera Utara,--,Semua pemda
+2021,20210300,03,Provinsi Sumatera Barat,00,Prov. Sumatera Barat
+2021,20210301,03,Provinsi Sumatera Barat,01,Kab. Limapuluh Kota
+2021,20210302,03,Provinsi Sumatera Barat,02,Kab. Agam
+2021,20210303,03,Provinsi Sumatera Barat,03,Kab. Kepulauan Mentawai
+2021,20210304,03,Provinsi Sumatera Barat,04,Kab. Padang Pariaman
+2021,20210305,03,Provinsi Sumatera Barat,05,Kab. Pasaman
+2021,20210306,03,Provinsi Sumatera Barat,06,Kab. Pesisir Selatan
+2021,20210307,03,Provinsi Sumatera Barat,07,Kab. Sijunjung
+2021,20210308,03,Provinsi Sumatera Barat,08,Kab. Solok
+2021,20210309,03,Provinsi Sumatera Barat,09,Kab. Tanah Datar
+2021,20210310,03,Provinsi Sumatera Barat,10,Kota Bukit Tinggi
+2021,20210311,03,Provinsi Sumatera Barat,11,Kota Padang Panjang
+2021,20210312,03,Provinsi Sumatera Barat,12,Kota Padang
+2021,20210313,03,Provinsi Sumatera Barat,13,Kota Payakumbuh
+2021,20210314,03,Provinsi Sumatera Barat,14,Kota Sawahlunto
+2021,20210315,03,Provinsi Sumatera Barat,15,Kota Solok
+2021,20210316,03,Provinsi Sumatera Barat,16,Kota Pariaman
+2021,20210317,03,Provinsi Sumatera Barat,17,Kab. Pasaman Barat
+2021,20210318,03,Provinsi Sumatera Barat,18,Kab. Dharmasraya
+2021,20210319,03,Provinsi Sumatera Barat,19,Kab. Solok Selatan
+2021,202103--,03,Provinsi Sumatera Barat,--,Semua pemda
+2021,20210400,04,Provinsi Riau,00,Prov. Riau
+2021,20210401,04,Provinsi Riau,01,Kab. Bengkalis
+2021,20210402,04,Provinsi Riau,02,Kab. Indragiri Hilir
+2021,20210403,04,Provinsi Riau,03,Kab. Indragiri Hulu
+2021,20210404,04,Provinsi Riau,04,Kab. Kampar
+2021,20210405,04,Provinsi Riau,05,Kab. Kuantan Singingi
+2021,20210406,04,Provinsi Riau,06,Kab. Pelalawan
+2021,20210407,04,Provinsi Riau,07,Kab. Rokan Hilir
+2021,20210408,04,Provinsi Riau,08,Kab. Rokan Hulu
+2021,20210409,04,Provinsi Riau,09,Kab. Siak
+2021,20210410,04,Provinsi Riau,10,Kota Dumai
+2021,20210411,04,Provinsi Riau,11,Kota Pekanbaru
+2021,20210412,04,Provinsi Riau,12,Kab. Kepulauan Meranti
+2021,202104--,04,Provinsi Riau,--,Semua pemda
+2021,20210500,05,Provinsi Jambi,00,Prov. Jambi
+2021,20210501,05,Provinsi Jambi,01,Kab. Batang Hari
+2021,20210502,05,Provinsi Jambi,02,Kab. Bungo
+2021,20210503,05,Provinsi Jambi,03,Kab. Kerinci
+2021,20210504,05,Provinsi Jambi,04,Kab. Merangin
+2021,20210505,05,Provinsi Jambi,05,Kab. Muaro Jambi
+2021,20210506,05,Provinsi Jambi,06,Kab. Sarolangun
+2021,20210507,05,Provinsi Jambi,07,Kab. Tanjung Jabung Barat
+2021,20210508,05,Provinsi Jambi,08,Kab. Tanjung Jabung Timur
+2021,20210509,05,Provinsi Jambi,09,Kab. Tebo
+2021,20210510,05,Provinsi Jambi,10,Kota Jambi
+2021,20210511,05,Provinsi Jambi,11,Kota Sungai Penuh
+2021,202105--,05,Provinsi Jambi,--,Semua pemda
+2021,20210600,06,Provinsi Sumatera Selatan,00,Prov. Sumatera Selatan
+2021,20210601,06,Provinsi Sumatera Selatan,01,Kab. Lahat
+2021,20210602,06,Provinsi Sumatera Selatan,02,Kab. Musi Banyuasin
+2021,20210603,06,Provinsi Sumatera Selatan,03,Kab. Musi Rawas
+2021,20210604,06,Provinsi Sumatera Selatan,04,Kab. Muara Enim
+2021,20210605,06,Provinsi Sumatera Selatan,05,Kab. Ogan Komering Ilir
+2021,20210606,06,Provinsi Sumatera Selatan,06,Kab. Ogan Komering Ulu
+2021,20210607,06,Provinsi Sumatera Selatan,07,Kota Palembang
+2021,20210608,06,Provinsi Sumatera Selatan,08,Kota Prabumulih
+2021,20210609,06,Provinsi Sumatera Selatan,09,Kota Pagar Alam
+2021,20210610,06,Provinsi Sumatera Selatan,10,Kota Lubuk Linggau
+2021,20210611,06,Provinsi Sumatera Selatan,11,Kab. Banyuasin
+2021,20210612,06,Provinsi Sumatera Selatan,12,Kab. Ogan Ilir
+2021,20210613,06,Provinsi Sumatera Selatan,13,Kab. OKU Timur
+2021,20210614,06,Provinsi Sumatera Selatan,14,Kab. OKU Selatan
+2021,20210615,06,Provinsi Sumatera Selatan,15,Kab. Empat Lawang
+2021,20210616,06,Provinsi Sumatera Selatan,16,Kab. Penukal Abab Lematang Ilir
+2021,20210617,06,Provinsi Sumatera Selatan,17,Kab. Musi Rawas Utara
+2021,202106--,06,Provinsi Sumatera Selatan,--,Semua pemda
+2021,20210700,07,Provinsi Bengkulu,00,Prov. Bengkulu
+2021,20210701,07,Provinsi Bengkulu,01,Kab. Bengkulu Selatan
+2021,20210702,07,Provinsi Bengkulu,02,Kab. Bengkulu Utara
+2021,20210703,07,Provinsi Bengkulu,03,Kab. Rejang Lebong
+2021,20210704,07,Provinsi Bengkulu,04,Kota Bengkulu
+2021,20210705,07,Provinsi Bengkulu,05,Kab. Kaur
+2021,20210706,07,Provinsi Bengkulu,06,Kab. Seluma
+2021,20210707,07,Provinsi Bengkulu,07,Kab. Mukomuko
+2021,20210708,07,Provinsi Bengkulu,08,Kab. Lebong
+2021,20210709,07,Provinsi Bengkulu,09,Kab. Kepahiang
+2021,20210710,07,Provinsi Bengkulu,10,Kab. Bengkulu Tengah
+2021,202107--,07,Provinsi Bengkulu,--,Semua pemda
+2021,20210800,08,Provinsi Lampung,00,Prov. Lampung
+2021,20210801,08,Provinsi Lampung,01,Kab. Lampung Barat
+2021,20210802,08,Provinsi Lampung,02,Kab. Lampung Selatan
+2021,20210803,08,Provinsi Lampung,03,Kab. Lampung Tengah
+2021,20210804,08,Provinsi Lampung,04,Kab. Lampung Utara
+2021,20210805,08,Provinsi Lampung,05,Kab. Lampung Timur
+2021,20210806,08,Provinsi Lampung,06,Kab. Tanggamus
+2021,20210807,08,Provinsi Lampung,07,Kab. Tulang Bawang
+2021,20210808,08,Provinsi Lampung,08,Kab. Way Kanan
+2021,20210809,08,Provinsi Lampung,09,Kota Bandar Lampung
+2021,20210810,08,Provinsi Lampung,10,Kota Metro
+2021,20210811,08,Provinsi Lampung,11,Kab. Pesawaran
+2021,20210812,08,Provinsi Lampung,12,Kab. Pringsewu
+2021,20210813,08,Provinsi Lampung,13,Kab. Mesuji
+2021,20210814,08,Provinsi Lampung,14,Kab. Tulang Bawang Barat
+2021,20210815,08,Provinsi Lampung,15,Kab. Pesisir Barat
+2021,202108--,08,Provinsi Lampung,--,Semua pemda
+2021,20210900,09,Provinsi DKI Jakarta,00,Prov. DKI Jakarta
+2021,202109--,09,Provinsi DKI Jakarta,--,Semua pemda
+2021,20211000,10,Provinsi Jawa Barat,00,Prov. Jawa Barat
+2021,20211001,10,Provinsi Jawa Barat,01,Kab. Bandung
+2021,20211002,10,Provinsi Jawa Barat,02,Kab. Bekasi
+2021,20211003,10,Provinsi Jawa Barat,03,Kab. Bogor
+2021,20211004,10,Provinsi Jawa Barat,04,Kab. Ciamis
+2021,20211005,10,Provinsi Jawa Barat,05,Kab. Cianjur
+2021,20211006,10,Provinsi Jawa Barat,06,Kab. Cirebon
+2021,20211007,10,Provinsi Jawa Barat,07,Kab. Garut
+2021,20211008,10,Provinsi Jawa Barat,08,Kab. Indramayu
+2021,20211009,10,Provinsi Jawa Barat,09,Kab. Karawang
+2021,20211010,10,Provinsi Jawa Barat,10,Kab. Kuningan
+2021,20211011,10,Provinsi Jawa Barat,11,Kab. Majalengka
+2021,20211012,10,Provinsi Jawa Barat,12,Kab. Purwakarta
+2021,20211013,10,Provinsi Jawa Barat,13,Kab. Subang
+2021,20211014,10,Provinsi Jawa Barat,14,Kab. Sukabumi
+2021,20211015,10,Provinsi Jawa Barat,15,Kab. Sumedang
+2021,20211016,10,Provinsi Jawa Barat,16,Kab. Tasikmalaya
+2021,20211017,10,Provinsi Jawa Barat,17,Kota Bandung
+2021,20211018,10,Provinsi Jawa Barat,18,Kota Bekasi
+2021,20211019,10,Provinsi Jawa Barat,19,Kota Bogor
+2021,20211020,10,Provinsi Jawa Barat,20,Kota Cirebon
+2021,20211021,10,Provinsi Jawa Barat,21,Kota Depok
+2021,20211022,10,Provinsi Jawa Barat,22,Kota Sukabumi
+2021,20211023,10,Provinsi Jawa Barat,23,Kota Tasikmalaya
+2021,20211024,10,Provinsi Jawa Barat,24,Kota Cimahi
+2021,20211025,10,Provinsi Jawa Barat,25,Kota Banjar
+2021,20211026,10,Provinsi Jawa Barat,26,Kab. Bandung Barat
+2021,20211027,10,Provinsi Jawa Barat,27,Kab. Pangandaran
+2021,202110--,10,Provinsi Jawa Barat,--,Semua pemda
+2021,20211100,11,Provinsi Jawa Tengah,00,Prov. Jawa Tengah
+2021,20211101,11,Provinsi Jawa Tengah,01,Kab. Banjarnegara
+2021,20211102,11,Provinsi Jawa Tengah,02,Kab. Banyumas
+2021,20211103,11,Provinsi Jawa Tengah,03,Kab. Batang
+2021,20211104,11,Provinsi Jawa Tengah,04,Kab. Blora
+2021,20211105,11,Provinsi Jawa Tengah,05,Kab. Boyolali
+2021,20211106,11,Provinsi Jawa Tengah,06,Kab. Brebes
+2021,20211107,11,Provinsi Jawa Tengah,07,Kab. Cilacap
+2021,20211108,11,Provinsi Jawa Tengah,08,Kab. Demak
+2021,20211109,11,Provinsi Jawa Tengah,09,Kab. Grobogan
+2021,20211110,11,Provinsi Jawa Tengah,10,Kab. Jepara
+2021,20211111,11,Provinsi Jawa Tengah,11,Kab. Karanganyar
+2021,20211112,11,Provinsi Jawa Tengah,12,Kab. Kebumen
+2021,20211113,11,Provinsi Jawa Tengah,13,Kab. Kendal
+2021,20211114,11,Provinsi Jawa Tengah,14,Kab. Klaten
+2021,20211115,11,Provinsi Jawa Tengah,15,Kab. Kudus
+2021,20211116,11,Provinsi Jawa Tengah,16,Kab. Magelang
+2021,20211117,11,Provinsi Jawa Tengah,17,Kab. Pati
+2021,20211118,11,Provinsi Jawa Tengah,18,Kab. Pekalongan
+2021,20211119,11,Provinsi Jawa Tengah,19,Kab. Pemalang
+2021,20211120,11,Provinsi Jawa Tengah,20,Kab. Purbalingga
+2021,20211121,11,Provinsi Jawa Tengah,21,Kab. Purworejo
+2021,20211122,11,Provinsi Jawa Tengah,22,Kab. Rembang
+2021,20211123,11,Provinsi Jawa Tengah,23,Kab. Semarang
+2021,20211124,11,Provinsi Jawa Tengah,24,Kab. Sragen
+2021,20211125,11,Provinsi Jawa Tengah,25,Kab. Sukoharjo
+2021,20211126,11,Provinsi Jawa Tengah,26,Kab. Tegal
+2021,20211127,11,Provinsi Jawa Tengah,27,Kab. Temanggung
+2021,20211128,11,Provinsi Jawa Tengah,28,Kab. Wonogiri
+2021,20211129,11,Provinsi Jawa Tengah,29,Kab. Wonosobo
+2021,20211130,11,Provinsi Jawa Tengah,30,Kota Magelang
+2021,20211131,11,Provinsi Jawa Tengah,31,Kota Pekalongan
+2021,20211132,11,Provinsi Jawa Tengah,32,Kota Salatiga
+2021,20211133,11,Provinsi Jawa Tengah,33,Kota Semarang
+2021,20211134,11,Provinsi Jawa Tengah,34,Kota Surakarta
+2021,20211135,11,Provinsi Jawa Tengah,35,Kota Tegal
+2021,202111--,11,Provinsi Jawa Tengah,--,Semua pemda
+2021,20211200,12,Provinsi DI Yogyakarta,00,Prov. DI Yogyakarta
+2021,20211201,12,Provinsi DI Yogyakarta,01,Kab. Bantul
+2021,20211202,12,Provinsi DI Yogyakarta,02,Kab. Gunung Kidul
+2021,20211203,12,Provinsi DI Yogyakarta,03,Kab. Kulon Progo
+2021,20211204,12,Provinsi DI Yogyakarta,04,Kab. Sleman
+2021,20211205,12,Provinsi DI Yogyakarta,05,Kota Yogyakarta
+2021,202112--,12,Provinsi DI Yogyakarta,--,Semua pemda
+2021,20211300,13,Provinsi Jawa Timur,00,Prov. Jawa Timur
+2021,20211301,13,Provinsi Jawa Timur,01,Kab. Bangkalan
+2021,20211302,13,Provinsi Jawa Timur,02,Kab. Banyuwangi
+2021,20211303,13,Provinsi Jawa Timur,03,Kab. Blitar
+2021,20211304,13,Provinsi Jawa Timur,04,Kab. Bojonegoro
+2021,20211305,13,Provinsi Jawa Timur,05,Kab. Bondowoso
+2021,20211306,13,Provinsi Jawa Timur,06,Kab. Gresik
+2021,20211307,13,Provinsi Jawa Timur,07,Kab. Jember
+2021,20211308,13,Provinsi Jawa Timur,08,Kab. Jombang
+2021,20211309,13,Provinsi Jawa Timur,09,Kab. Kediri
+2021,20211310,13,Provinsi Jawa Timur,10,Kab. Lamongan
+2021,20211311,13,Provinsi Jawa Timur,11,Kab. Lumajang
+2021,20211312,13,Provinsi Jawa Timur,12,Kab. Madiun
+2021,20211313,13,Provinsi Jawa Timur,13,Kab. Magetan
+2021,20211314,13,Provinsi Jawa Timur,14,Kab. Malang
+2021,20211315,13,Provinsi Jawa Timur,15,Kab. Mojokerto
+2021,20211316,13,Provinsi Jawa Timur,16,Kab. Nganjuk
+2021,20211317,13,Provinsi Jawa Timur,17,Kab. Ngawi
+2021,20211318,13,Provinsi Jawa Timur,18,Kab. Pacitan
+2021,20211319,13,Provinsi Jawa Timur,19,Kab. Pamekasan
+2021,20211320,13,Provinsi Jawa Timur,20,Kab. Pasuruan
+2021,20211321,13,Provinsi Jawa Timur,21,Kab. Ponorogo
+2021,20211322,13,Provinsi Jawa Timur,22,Kab. Probolinggo
+2021,20211323,13,Provinsi Jawa Timur,23,Kab. Sampang
+2021,20211324,13,Provinsi Jawa Timur,24,Kab. Sidoarjo
+2021,20211325,13,Provinsi Jawa Timur,25,Kab. Situbondo
+2021,20211326,13,Provinsi Jawa Timur,26,Kab. Sumenep
+2021,20211327,13,Provinsi Jawa Timur,27,Kab. Trenggalek
+2021,20211328,13,Provinsi Jawa Timur,28,Kab. Tuban
+2021,20211329,13,Provinsi Jawa Timur,29,Kab. Tulungagung
+2021,20211330,13,Provinsi Jawa Timur,30,Kota Blitar
+2021,20211331,13,Provinsi Jawa Timur,31,Kota Kediri
+2021,20211332,13,Provinsi Jawa Timur,32,Kota Madiun
+2021,20211333,13,Provinsi Jawa Timur,33,Kota Malang
+2021,20211334,13,Provinsi Jawa Timur,34,Kota Mojokerto
+2021,20211335,13,Provinsi Jawa Timur,35,Kota Pasuruan
+2021,20211336,13,Provinsi Jawa Timur,36,Kota Probolinggo
+2021,20211337,13,Provinsi Jawa Timur,37,Kota Surabaya
+2021,20211338,13,Provinsi Jawa Timur,38,Kota Batu
+2021,202113--,13,Provinsi Jawa Timur,--,Semua pemda
+2021,20211400,14,Provinsi Kalimantan Barat,00,Prov. Kalimantan Barat
+2021,20211401,14,Provinsi Kalimantan Barat,01,Kab. Bengkayang
+2021,20211402,14,Provinsi Kalimantan Barat,02,Kab. Landak
+2021,20211403,14,Provinsi Kalimantan Barat,03,Kab. Kapuas Hulu
+2021,20211404,14,Provinsi Kalimantan Barat,04,Kab. Ketapang
+2021,20211405,14,Provinsi Kalimantan Barat,05,Kab. Mempawah
+2021,20211406,14,Provinsi Kalimantan Barat,06,Kab. Sambas
+2021,20211407,14,Provinsi Kalimantan Barat,07,Kab. Sanggau
+2021,20211408,14,Provinsi Kalimantan Barat,08,Kab. Sintang
+2021,20211409,14,Provinsi Kalimantan Barat,09,Kota Pontianak
+2021,20211410,14,Provinsi Kalimantan Barat,10,Kota Singkawang
+2021,20211411,14,Provinsi Kalimantan Barat,11,Kab. Sekadau
+2021,20211412,14,Provinsi Kalimantan Barat,12,Kab. Melawi
+2021,20211413,14,Provinsi Kalimantan Barat,13,Kab. Kayong Utara
+2021,20211414,14,Provinsi Kalimantan Barat,14,Kab. Kubu Raya
+2021,202114--,14,Provinsi Kalimantan Barat,--,Semua pemda
+2021,20211500,15,Provinsi Kalimantan Tengah,00,Prov. Kalimantan Tengah
+2021,20211501,15,Provinsi Kalimantan Tengah,01,Kab. Barito Selatan
+2021,20211502,15,Provinsi Kalimantan Tengah,02,Kab. Barito Utara
+2021,20211503,15,Provinsi Kalimantan Tengah,03,Kab. Kapuas
+2021,20211504,15,Provinsi Kalimantan Tengah,04,Kab. Kotawaringin Barat
+2021,20211505,15,Provinsi Kalimantan Tengah,05,Kab. Kotawaringin Timur
+2021,20211506,15,Provinsi Kalimantan Tengah,06,Kota Palangkaraya
+2021,20211507,15,Provinsi Kalimantan Tengah,07,Kab. Katingan
+2021,20211508,15,Provinsi Kalimantan Tengah,08,Kab. Seruyan
+2021,20211509,15,Provinsi Kalimantan Tengah,09,Kab. Sukamara
+2021,20211510,15,Provinsi Kalimantan Tengah,10,Kab. Lamandau
+2021,20211511,15,Provinsi Kalimantan Tengah,11,Kab. Gunung Mas
+2021,20211512,15,Provinsi Kalimantan Tengah,12,Kab. Pulang Pisau
+2021,20211513,15,Provinsi Kalimantan Tengah,13,Kab. Murung Raya
+2021,20211514,15,Provinsi Kalimantan Tengah,14,Kab. Barito Timur
+2021,202115--,15,Provinsi Kalimantan Tengah,--,Semua pemda
+2021,20211600,16,Provinsi Kalimantan Selatan,00,Prov. Kalimantan Selatan
+2021,20211601,16,Provinsi Kalimantan Selatan,01,Kab. Banjar
+2021,20211602,16,Provinsi Kalimantan Selatan,02,Kab. Barito Kuala
+2021,20211603,16,Provinsi Kalimantan Selatan,03,Kab. Hulu Sungai Selatan
+2021,20211604,16,Provinsi Kalimantan Selatan,04,Kab. Hulu Sungai Tengah
+2021,20211605,16,Provinsi Kalimantan Selatan,05,Kab. Hulu Sungai Utara
+2021,20211606,16,Provinsi Kalimantan Selatan,06,Kab. Kotabaru
+2021,20211607,16,Provinsi Kalimantan Selatan,07,Kab. Tabalong
+2021,20211608,16,Provinsi Kalimantan Selatan,08,Kab. Tanah Laut
+2021,20211609,16,Provinsi Kalimantan Selatan,09,Kab. Tapin
+2021,20211610,16,Provinsi Kalimantan Selatan,10,Kota Banjarbaru
+2021,20211611,16,Provinsi Kalimantan Selatan,11,Kota Banjarmasin
+2021,20211612,16,Provinsi Kalimantan Selatan,12,Kab. Balangan
+2021,20211613,16,Provinsi Kalimantan Selatan,13,Kab. Tanah Bumbu
+2021,202116--,16,Provinsi Kalimantan Selatan,--,Semua pemda
+2021,20211700,17,Provinsi Kalimantan Timur,00,Prov. Kalimantan Timur
+2021,20211701,17,Provinsi Kalimantan Timur,01,Kab. Berau
+2021,20211703,17,Provinsi Kalimantan Timur,03,Kab. Kutai Kartanegara
+2021,20211704,17,Provinsi Kalimantan Timur,04,Kab. Kutai Barat
+2021,20211705,17,Provinsi Kalimantan Timur,05,Kab. Kutai Timur
+2021,20211708,17,Provinsi Kalimantan Timur,08,Kab. Paser
+2021,20211709,17,Provinsi Kalimantan Timur,09,Kota Balikpapan
+2021,20211710,17,Provinsi Kalimantan Timur,10,Kota Bontang
+2021,20211711,17,Provinsi Kalimantan Timur,11,Kota Samarinda
+2021,20211713,17,Provinsi Kalimantan Timur,13,Kab. Penajam Paser Utara
+2021,20211715,17,Provinsi Kalimantan Timur,15,Kab. Mahakam Ulu
+2021,202117--,17,Provinsi Kalimantan Timur,--,Semua pemda
+2021,20211800,18,Provinsi Sulawesi Utara,00,Prov. Sulawesi Utara
+2021,20211801,18,Provinsi Sulawesi Utara,01,Kab. Bolaang Mongondow
+2021,20211802,18,Provinsi Sulawesi Utara,02,Kab. Minahasa
+2021,20211803,18,Provinsi Sulawesi Utara,03,Kab. Kepulauan Sangihe
+2021,20211804,18,Provinsi Sulawesi Utara,04,Kota Bitung
+2021,20211805,18,Provinsi Sulawesi Utara,05,Kota Manado
+2021,20211806,18,Provinsi Sulawesi Utara,06,Kab. Kepulauan Talaud
+2021,20211807,18,Provinsi Sulawesi Utara,07,Kab. Minahasa Selatan
+2021,20211808,18,Provinsi Sulawesi Utara,08,Kota Tomohon
+2021,20211809,18,Provinsi Sulawesi Utara,09,Kab. Minahasa Utara
+2021,20211810,18,Provinsi Sulawesi Utara,10,Kab. Kep. Siau Tagulandang Biaro
+2021,20211811,18,Provinsi Sulawesi Utara,11,Kota Kotamobagu
+2021,20211812,18,Provinsi Sulawesi Utara,12,Kab. Bolaang Mongondow Utara
+2021,20211813,18,Provinsi Sulawesi Utara,13,Kab. Minahasa Tenggara
+2021,20211814,18,Provinsi Sulawesi Utara,14,Kab. Bolaang Mongondow Timur
+2021,20211815,18,Provinsi Sulawesi Utara,15,Kab. Bolaang Mongondow Selatan
+2021,202118--,18,Provinsi Sulawesi Utara,--,Semua pemda
+2021,20211900,19,Provinsi Sulawesi Tengah,00,Prov. Sulawesi Tengah
+2021,20211901,19,Provinsi Sulawesi Tengah,01,Kab. Banggai
+2021,20211902,19,Provinsi Sulawesi Tengah,02,Kab. Banggai Kepulauan
+2021,20211903,19,Provinsi Sulawesi Tengah,03,Kab. Buol
+2021,20211904,19,Provinsi Sulawesi Tengah,04,Kab. Toli-Toli
+2021,20211905,19,Provinsi Sulawesi Tengah,05,Kab. Donggala
+2021,20211906,19,Provinsi Sulawesi Tengah,06,Kab. Morowali
+2021,20211907,19,Provinsi Sulawesi Tengah,07,Kab. Poso
+2021,20211908,19,Provinsi Sulawesi Tengah,08,Kota Palu
+2021,20211909,19,Provinsi Sulawesi Tengah,09,Kab. Parigi Moutong
+2021,20211910,19,Provinsi Sulawesi Tengah,10,Kab. Tojo Una Una
+2021,20211911,19,Provinsi Sulawesi Tengah,11,Kab. Sigi
+2021,20211912,19,Provinsi Sulawesi Tengah,12,Kab. Banggai Laut
+2021,20211913,19,Provinsi Sulawesi Tengah,13,Kab. Morowali Utara
+2021,202119--,19,Provinsi Sulawesi Tengah,--,Semua pemda
+2021,20212000,20,Provinsi Sulawesi Selatan,00,Prov. Sulawesi Selatan
+2021,20212001,20,Provinsi Sulawesi Selatan,01,Kab. Bantaeng
+2021,20212002,20,Provinsi Sulawesi Selatan,02,Kab. Barru
+2021,20212003,20,Provinsi Sulawesi Selatan,03,Kab. Bone
+2021,20212004,20,Provinsi Sulawesi Selatan,04,Kab. Bulukumba
+2021,20212005,20,Provinsi Sulawesi Selatan,05,Kab. Enrekang
+2021,20212006,20,Provinsi Sulawesi Selatan,06,Kab. Gowa
+2021,20212007,20,Provinsi Sulawesi Selatan,07,Kab. Jeneponto
+2021,20212008,20,Provinsi Sulawesi Selatan,08,Kab. Luwu
+2021,20212009,20,Provinsi Sulawesi Selatan,09,Kab. Luwu Utara
+2021,20212010,20,Provinsi Sulawesi Selatan,10,Kab. Maros
+2021,20212011,20,Provinsi Sulawesi Selatan,11,Kab. Pangkajene Kepulauan
+2021,20212012,20,Provinsi Sulawesi Selatan,12,Kota Palopo
+2021,20212013,20,Provinsi Sulawesi Selatan,13,Kab. Luwu Timur
+2021,20212014,20,Provinsi Sulawesi Selatan,14,Kab. Pinrang
+2021,20212015,20,Provinsi Sulawesi Selatan,15,Kab. Sinjai
+2021,20212016,20,Provinsi Sulawesi Selatan,16,Kab. Kepulauan Selayar
+2021,20212017,20,Provinsi Sulawesi Selatan,17,Kab. Sidenreng Rappang
+2021,20212019,20,Provinsi Sulawesi Selatan,19,Kab. Soppeng
+2021,20212020,20,Provinsi Sulawesi Selatan,20,Kab. Takalar
+2021,20212021,20,Provinsi Sulawesi Selatan,21,Kab. Tana Toraja
+2021,20212022,20,Provinsi Sulawesi Selatan,22,Kab. Wajo
+2021,20212023,20,Provinsi Sulawesi Selatan,23,Kota Pare-pare
+2021,20212024,20,Provinsi Sulawesi Selatan,24,Kota Makassar
+2021,20212025,20,Provinsi Sulawesi Selatan,25,Kab. Toraja Utara
+2021,202120--,20,Provinsi Sulawesi Selatan,--,Semua pemda
+2021,20212100,21,Provinsi Sulawesi Tenggara,00,Prov. Sulawesi Tenggara
+2021,20212101,21,Provinsi Sulawesi Tenggara,01,Kab. Buton
+2021,20212102,21,Provinsi Sulawesi Tenggara,02,Kab. Konawe
+2021,20212103,21,Provinsi Sulawesi Tenggara,03,Kab. Kolaka
+2021,20212104,21,Provinsi Sulawesi Tenggara,04,Kab. Muna
+2021,20212105,21,Provinsi Sulawesi Tenggara,05,Kota Kendari
+2021,20212106,21,Provinsi Sulawesi Tenggara,06,Kota Bau-bau
+2021,20212107,21,Provinsi Sulawesi Tenggara,07,Kab. Konawe Selatan
+2021,20212108,21,Provinsi Sulawesi Tenggara,08,Kab. Bombana
+2021,20212109,21,Provinsi Sulawesi Tenggara,09,Kab. Wakatobi
+2021,20212110,21,Provinsi Sulawesi Tenggara,10,Kab. Kolaka Utara
+2021,20212111,21,Provinsi Sulawesi Tenggara,11,Kab. Konawe Utara
+2021,20212112,21,Provinsi Sulawesi Tenggara,12,Kab. Buton Utara
+2021,20212113,21,Provinsi Sulawesi Tenggara,13,Kab. Konawe Kepulauan
+2021,20212114,21,Provinsi Sulawesi Tenggara,14,Kab. Kolaka Timur
+2021,20212115,21,Provinsi Sulawesi Tenggara,15,Kab. Muna Barat
+2021,20212116,21,Provinsi Sulawesi Tenggara,16,Kab. Buton Tengah
+2021,20212117,21,Provinsi Sulawesi Tenggara,17,Kab. Buton Selatan
+2021,202121--,21,Provinsi Sulawesi Tenggara,--,Semua pemda
+2021,20212200,22,Provinsi Bali,00,Prov. Bali
+2021,20212201,22,Provinsi Bali,01,Kab. Badung
+2021,20212202,22,Provinsi Bali,02,Kab. Bangli
+2021,20212203,22,Provinsi Bali,03,Kab. Buleleng
+2021,20212204,22,Provinsi Bali,04,Kab. Gianyar
+2021,20212205,22,Provinsi Bali,05,Kab. Jembrana
+2021,20212206,22,Provinsi Bali,06,Kab. Karangasem
+2021,20212207,22,Provinsi Bali,07,Kab. Klungkung
+2021,20212208,22,Provinsi Bali,08,Kab. Tabanan
+2021,20212209,22,Provinsi Bali,09,Kota Denpasar
+2021,202122--,22,Provinsi Bali,--,Semua pemda
+2021,20212300,23,Provinsi Nusa Tenggara Barat,00,Prov. Nusa Tenggara Barat
+2021,20212301,23,Provinsi Nusa Tenggara Barat,01,Kab. Bima
+2021,20212302,23,Provinsi Nusa Tenggara Barat,02,Kab. Dompu
+2021,20212303,23,Provinsi Nusa Tenggara Barat,03,Kab. Lombok Barat
+2021,20212304,23,Provinsi Nusa Tenggara Barat,04,Kab. Lombok Tengah
+2021,20212305,23,Provinsi Nusa Tenggara Barat,05,Kab. Lombok Timur
+2021,20212306,23,Provinsi Nusa Tenggara Barat,06,Kab. Sumbawa
+2021,20212307,23,Provinsi Nusa Tenggara Barat,07,Kota Mataram
+2021,20212308,23,Provinsi Nusa Tenggara Barat,08,Kota Bima
+2021,20212309,23,Provinsi Nusa Tenggara Barat,09,Kab. Sumbawa Barat
+2021,20212310,23,Provinsi Nusa Tenggara Barat,10,Kab. Lombok Utara
+2021,202123--,23,Provinsi Nusa Tenggara Barat,--,Semua pemda
+2021,20212400,24,Provinsi Nusa Tenggara Timur,00,Prov. Nusa Tenggara Timur
+2021,20212401,24,Provinsi Nusa Tenggara Timur,01,Kab. Alor
+2021,20212402,24,Provinsi Nusa Tenggara Timur,02,Kab. Belu
+2021,20212403,24,Provinsi Nusa Tenggara Timur,03,Kab. Ende
+2021,20212404,24,Provinsi Nusa Tenggara Timur,04,Kab. Flores Timur
+2021,20212405,24,Provinsi Nusa Tenggara Timur,05,Kab. Kupang
+2021,20212406,24,Provinsi Nusa Tenggara Timur,06,Kab. Lembata
+2021,20212407,24,Provinsi Nusa Tenggara Timur,07,Kab. Manggarai
+2021,20212408,24,Provinsi Nusa Tenggara Timur,08,Kab. Ngada
+2021,20212409,24,Provinsi Nusa Tenggara Timur,09,Kab. Sikka
+2021,20212410,24,Provinsi Nusa Tenggara Timur,10,Kab. Sumba Barat
+2021,20212411,24,Provinsi Nusa Tenggara Timur,11,Kab. Sumba Timur
+2021,20212412,24,Provinsi Nusa Tenggara Timur,12,Kab. Timor Tengah Selatan
+2021,20212413,24,Provinsi Nusa Tenggara Timur,13,Kab. Timor Tengah Utara
+2021,20212414,24,Provinsi Nusa Tenggara Timur,14,Kota Kupang
+2021,20212415,24,Provinsi Nusa Tenggara Timur,15,Kab. Rote Ndao
+2021,20212416,24,Provinsi Nusa Tenggara Timur,16,Kab. Manggarai Barat
+2021,20212417,24,Provinsi Nusa Tenggara Timur,17,Kab. Nagekeo
+2021,20212418,24,Provinsi Nusa Tenggara Timur,18,Kab. Sumba Barat Daya
+2021,20212419,24,Provinsi Nusa Tenggara Timur,19,Kab. Sumba Tengah
+2021,20212420,24,Provinsi Nusa Tenggara Timur,20,Kab. Manggarai Timur
+2021,20212421,24,Provinsi Nusa Tenggara Timur,21,Kab. Sabu Raijua
+2021,20212422,24,Provinsi Nusa Tenggara Timur,22,Kab. Malaka
+2021,202124--,24,Provinsi Nusa Tenggara Timur,--,Semua pemda
+2021,20212500,25,Provinsi Maluku,00,Prov. Maluku
+2021,20212501,25,Provinsi Maluku,01,Kab. Maluku Tenggara Barat
+2021,20212502,25,Provinsi Maluku,02,Kab. Maluku Tengah
+2021,20212503,25,Provinsi Maluku,03,Kab. Maluku Tenggara
+2021,20212504,25,Provinsi Maluku,04,Kab. Buru
+2021,20212505,25,Provinsi Maluku,05,Kota Ambon
+2021,20212506,25,Provinsi Maluku,06,Kab. Seram Bagian Barat
+2021,20212507,25,Provinsi Maluku,07,Kab. Seram Bagian Timur
+2021,20212508,25,Provinsi Maluku,08,Kab. Kepulauan Aru
+2021,20212509,25,Provinsi Maluku,09,Kota Tual
+2021,20212510,25,Provinsi Maluku,10,Kab. Maluku Barat Daya
+2021,20212511,25,Provinsi Maluku,11,Kab. Buru Selatan
+2021,202125--,25,Provinsi Maluku,--,Semua pemda
+2021,20212600,26,Provinsi Papua,00,Prov. Papua
+2021,20212601,26,Provinsi Papua,01,Kab. Biak Numfor
+2021,20212602,26,Provinsi Papua,02,Kab. Jayapura
+2021,20212603,26,Provinsi Papua,03,Kab. Jayawijaya
+2021,20212604,26,Provinsi Papua,04,Kab. Merauke
+2021,20212605,26,Provinsi Papua,05,Kab. Mimika
+2021,20212606,26,Provinsi Papua,06,Kab. Nabire
+2021,20212607,26,Provinsi Papua,07,Kab. Paniai
+2021,20212608,26,Provinsi Papua,08,Kab. Puncak Jaya
+2021,20212609,26,Provinsi Papua,09,Kab. Kepulauan Yapen
+2021,20212610,26,Provinsi Papua,10,Kota Jayapura
+2021,20212611,26,Provinsi Papua,11,Kab. Sarmi
+2021,20212612,26,Provinsi Papua,12,Kab. Keerom
+2021,20212613,26,Provinsi Papua,13,Kab. Yahukimo
+2021,20212614,26,Provinsi Papua,14,Kab. Pegunungan Bintang
+2021,20212615,26,Provinsi Papua,15,Kab. Tolikara
+2021,20212616,26,Provinsi Papua,16,Kab. Boven Digoel
+2021,20212617,26,Provinsi Papua,17,Kab. Mappi
+2021,20212618,26,Provinsi Papua,18,Kab. Asmat
+2021,20212619,26,Provinsi Papua,19,Kab. Waropen
+2021,20212620,26,Provinsi Papua,20,Kab. Supiori
+2021,20212621,26,Provinsi Papua,21,Kab. Mamberamo Raya
+2021,20212622,26,Provinsi Papua,22,Kab. Mamberamo Tengah
+2021,20212623,26,Provinsi Papua,23,Kab. Yalimo
+2021,20212624,26,Provinsi Papua,24,Kab. Lanny Jaya
+2021,20212625,26,Provinsi Papua,25,Kab. Nduga
+2021,20212626,26,Provinsi Papua,26,Kab. Dogiyai
+2021,20212627,26,Provinsi Papua,27,Kab. Puncak
+2021,20212628,26,Provinsi Papua,28,Kab. Intan Jaya
+2021,20212629,26,Provinsi Papua,29,Kab. Deiyai
+2021,202126--,26,Provinsi Papua,--,Semua pemda
+2021,20212700,27,Provinsi Maluku Utara,00,Prov. Maluku Utara
+2021,20212701,27,Provinsi Maluku Utara,01,Kab. Halmahera Tengah
+2021,20212702,27,Provinsi Maluku Utara,02,Kota Ternate
+2021,20212703,27,Provinsi Maluku Utara,03,Kab. Halmahera Barat
+2021,20212704,27,Provinsi Maluku Utara,04,Kab. Halmahera Timur
+2021,20212705,27,Provinsi Maluku Utara,05,Kab. Halmahera Selatan
+2021,20212706,27,Provinsi Maluku Utara,06,Kab. Halmahera Utara
+2021,20212707,27,Provinsi Maluku Utara,07,Kab. Kepulauan Sula
+2021,20212708,27,Provinsi Maluku Utara,08,Kota Tidore Kepulauan
+2021,20212709,27,Provinsi Maluku Utara,09,Kab. Pulau Morotai
+2021,20212710,27,Provinsi Maluku Utara,10,Kab. Pulau Taliabu
+2021,202127--,27,Provinsi Maluku Utara,--,Semua pemda
+2021,20212800,28,Provinsi Banten,00,Prov. Banten
+2021,20212801,28,Provinsi Banten,01,Kab. Lebak
+2021,20212802,28,Provinsi Banten,02,Kab. Pandeglang
+2021,20212803,28,Provinsi Banten,03,Kab. Serang
+2021,20212804,28,Provinsi Banten,04,Kab. Tangerang
+2021,20212805,28,Provinsi Banten,05,Kota Cilegon
+2021,20212806,28,Provinsi Banten,06,Kota Tangerang
+2021,20212807,28,Provinsi Banten,07,Kota Serang
+2021,20212808,28,Provinsi Banten,08,Kota Tangerang Selatan
+2021,202128--,28,Provinsi Banten,--,Semua pemda
+2021,20212900,29,Provinsi Bangka Belitung,00,Prov. Bangka Belitung
+2021,20212901,29,Provinsi Bangka Belitung,01,Kab. Bangka
+2021,20212902,29,Provinsi Bangka Belitung,02,Kab. Belitung
+2021,20212903,29,Provinsi Bangka Belitung,03,Kota Pangkal Pinang
+2021,20212904,29,Provinsi Bangka Belitung,04,Kab. Bangka Selatan
+2021,20212905,29,Provinsi Bangka Belitung,05,Kab. Bangka Tengah
+2021,20212906,29,Provinsi Bangka Belitung,06,Kab. Bangka Barat
+2021,20212907,29,Provinsi Bangka Belitung,07,Kab. Belitung Timur
+2021,202129--,29,Provinsi Bangka Belitung,--,Semua pemda
+2021,20213000,30,Provinsi Gorontalo,00,Prov. Gorontalo
+2021,20213001,30,Provinsi Gorontalo,01,Kab. Boalemo
+2021,20213002,30,Provinsi Gorontalo,02,Kab. Gorontalo
+2021,20213003,30,Provinsi Gorontalo,03,Kota Gorontalo
+2021,20213004,30,Provinsi Gorontalo,04,Kab. Pohuwato
+2021,20213005,30,Provinsi Gorontalo,05,Kab. Bone Bolango
+2021,20213006,30,Provinsi Gorontalo,06,Kab. Gorontalo Utara
+2021,202130--,30,Provinsi Gorontalo,--,Semua pemda
+2021,20213100,31,Provinsi Kepulauan Riau,00,Prov. Kepulauan Riau
+2021,20213101,31,Provinsi Kepulauan Riau,01,Kab. Natuna
+2021,20213102,31,Provinsi Kepulauan Riau,02,Kab. Kepulauan Anambas
+2021,20213103,31,Provinsi Kepulauan Riau,03,Kab. Karimun
+2021,20213104,31,Provinsi Kepulauan Riau,04,Kota Batam
+2021,20213105,31,Provinsi Kepulauan Riau,05,Kota Tanjung Pinang
+2021,20213106,31,Provinsi Kepulauan Riau,06,Kab. Lingga
+2021,20213107,31,Provinsi Kepulauan Riau,07,Kab. Bintan
+2021,202131--,31,Provinsi Kepulauan Riau,--,Semua pemda
+2021,20213200,32,Provinsi Papua Barat,00,Prov. Papua Barat
+2021,20213201,32,Provinsi Papua Barat,01,Kab. Fak Fak
+2021,20213202,32,Provinsi Papua Barat,02,Kab. Manokwari
+2021,20213203,32,Provinsi Papua Barat,03,Kab. Sorong
+2021,20213204,32,Provinsi Papua Barat,04,Kota Sorong
+2021,20213205,32,Provinsi Papua Barat,05,Kab. Raja Ampat
+2021,20213206,32,Provinsi Papua Barat,06,Kab. Sorong Selatan
+2021,20213207,32,Provinsi Papua Barat,07,Kab. Teluk Bintuni
+2021,20213208,32,Provinsi Papua Barat,08,Kab. Teluk Wondama
+2021,20213209,32,Provinsi Papua Barat,09,Kab. Kaimana
+2021,20213210,32,Provinsi Papua Barat,10,Kab. Maybrat
+2021,20213211,32,Provinsi Papua Barat,11,Kab. Tambrauw
+2021,20213212,32,Provinsi Papua Barat,12,Kab. Manokwari Selatan
+2021,20213213,32,Provinsi Papua Barat,13,Kab. Pegunungan Arfak
+2021,202132--,32,Provinsi Papua Barat,--,Semua pemda
+2021,20213300,33,Provinsi Sulawesi Barat,00,Prov. Sulawesi Barat
+2021,20213301,33,Provinsi Sulawesi Barat,01,Kab. Majene
+2021,20213302,33,Provinsi Sulawesi Barat,02,Kab. Mamuju
+2021,20213303,33,Provinsi Sulawesi Barat,03,Kab. Polewali Mandar
+2021,20213304,33,Provinsi Sulawesi Barat,04,Kab. Mamasa
+2021,20213305,33,Provinsi Sulawesi Barat,05,Kab. Mamuju Utara
+2021,20213306,33,Provinsi Sulawesi Barat,06,Kab. Mamuju Tengah
+2021,202133--,33,Provinsi Sulawesi Barat,--,Semua pemda
+2021,20213400,34,Provinsi Kalimantan Utara,00,Prov. Kalimantan Utara
+2021,20213401,34,Provinsi Kalimantan Utara,01,Kab. Bulungan
+2021,20213402,34,Provinsi Kalimantan Utara,02,Kab. Malinau
+2021,20213403,34,Provinsi Kalimantan Utara,03,Kab. Nunukan
+2021,20213404,34,Provinsi Kalimantan Utara,04,Kota Tarakan
+2021,20213405,34,Provinsi Kalimantan Utara,05,Kab. Tana Tidung
+2021,202134--,34,Provinsi Kalimantan Utara,--,Semua pemda

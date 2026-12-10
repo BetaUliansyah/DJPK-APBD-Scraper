@@ -1,0 +1,585 @@
+tahun,helper,kode_provinsi,nama_provinsi,kode_pemda,nama_pemda
+2023,20230100,01,Provinsi Aceh,00,Provinsi Aceh
+2023,20230101,01,Provinsi Aceh,01,Kab. Aceh Barat
+2023,20230102,01,Provinsi Aceh,02,Kab. Aceh Besar
+2023,20230103,01,Provinsi Aceh,03,Kab. Aceh Selatan
+2023,20230104,01,Provinsi Aceh,04,Kab. Aceh Singkil
+2023,20230105,01,Provinsi Aceh,05,Kab. Aceh Tengah
+2023,20230106,01,Provinsi Aceh,06,Kab. Aceh Tenggara
+2023,20230107,01,Provinsi Aceh,07,Kab. Aceh Timur
+2023,20230108,01,Provinsi Aceh,08,Kab. Aceh Utara
+2023,20230109,01,Provinsi Aceh,09,Kab. Bireuen
+2023,20230110,01,Provinsi Aceh,10,Kab. Pidie
+2023,20230111,01,Provinsi Aceh,11,Kab. Simeulue
+2023,20230112,01,Provinsi Aceh,12,Kota Banda Aceh
+2023,20230113,01,Provinsi Aceh,13,Kota Sabang
+2023,20230114,01,Provinsi Aceh,14,Kota Langsa
+2023,20230115,01,Provinsi Aceh,15,Kota Lhokseumawe
+2023,20230116,01,Provinsi Aceh,16,Kab. Gayo Lues
+2023,20230117,01,Provinsi Aceh,17,Kab. Aceh Barat Daya
+2023,20230118,01,Provinsi Aceh,18,Kab. Aceh Jaya
+2023,20230119,01,Provinsi Aceh,19,Kab. Nagan Raya
+2023,20230120,01,Provinsi Aceh,20,Kab. Aceh Tamiang
+2023,20230121,01,Provinsi Aceh,21,Kab. Bener Meriah
+2023,20230122,01,Provinsi Aceh,22,Kab. Pidie Jaya
+2023,20230123,01,Provinsi Aceh,23,Kota Subulussalam
+2023,202301--,01,Provinsi Aceh,--,Semua pemda
+2023,20230200,02,Provinsi Sumatera Utara,00,Provinsi Sumatera Utara
+2023,20230201,02,Provinsi Sumatera Utara,01,Kab. Asahan
+2023,20230202,02,Provinsi Sumatera Utara,02,Kab. Dairi
+2023,20230203,02,Provinsi Sumatera Utara,03,Kab. Deli Serdang
+2023,20230204,02,Provinsi Sumatera Utara,04,Kab. Karo
+2023,20230205,02,Provinsi Sumatera Utara,05,Kab. Labuhanbatu
+2023,20230206,02,Provinsi Sumatera Utara,06,Kab. Langkat
+2023,20230207,02,Provinsi Sumatera Utara,07,Kab. Mandailing Natal
+2023,20230208,02,Provinsi Sumatera Utara,08,Kab. Nias
+2023,20230209,02,Provinsi Sumatera Utara,09,Kab. Simalungun
+2023,20230210,02,Provinsi Sumatera Utara,10,Kab. Tapanuli Selatan
+2023,20230211,02,Provinsi Sumatera Utara,11,Kab. Tapanuli Tengah
+2023,20230212,02,Provinsi Sumatera Utara,12,Kab. Tapanuli Utara
+2023,20230213,02,Provinsi Sumatera Utara,13,Kab. Toba Samosir
+2023,20230214,02,Provinsi Sumatera Utara,14,Kota Binjai
+2023,20230215,02,Provinsi Sumatera Utara,15,Kota Medan
+2023,20230216,02,Provinsi Sumatera Utara,16,Kota Pematang Siantar
+2023,20230217,02,Provinsi Sumatera Utara,17,Kota Sibolga
+2023,20230218,02,Provinsi Sumatera Utara,18,Kota Tanjung Balai
+2023,20230219,02,Provinsi Sumatera Utara,19,Kota Tebing Tinggi
+2023,20230220,02,Provinsi Sumatera Utara,20,Kota Padang Sidempuan
+2023,20230221,02,Provinsi Sumatera Utara,21,Kab. Pakpak Bharat
+2023,20230222,02,Provinsi Sumatera Utara,22,Kab. Nias Selatan
+2023,20230223,02,Provinsi Sumatera Utara,23,Kab. Humbang Hasundutan
+2023,20230224,02,Provinsi Sumatera Utara,24,Kab. Serdang Bedagai
+2023,20230225,02,Provinsi Sumatera Utara,25,Kab. Samosir
+2023,20230226,02,Provinsi Sumatera Utara,26,Kab. Batu Bara
+2023,20230227,02,Provinsi Sumatera Utara,27,Kab. Padang Lawas
+2023,20230228,02,Provinsi Sumatera Utara,28,Kab. Padang Lawas Utara
+2023,20230229,02,Provinsi Sumatera Utara,29,Kab. Labuhanbatu Selatan
+2023,20230230,02,Provinsi Sumatera Utara,30,Kab. Labuhanbatu Utara
+2023,20230231,02,Provinsi Sumatera Utara,31,Kab. Nias Utara
+2023,20230232,02,Provinsi Sumatera Utara,32,Kab. Nias Barat
+2023,20230233,02,Provinsi Sumatera Utara,33,Kota Gunungsitoli
+2023,202302--,02,Provinsi Sumatera Utara,--,Semua pemda
+2023,20230300,03,Provinsi Sumatera Barat,00,Provinsi Sumatera Barat
+2023,20230301,03,Provinsi Sumatera Barat,01,Kab. Limapuluh Kota
+2023,20230302,03,Provinsi Sumatera Barat,02,Kab. Agam
+2023,20230303,03,Provinsi Sumatera Barat,03,Kab. Kepulauan Mentawai
+2023,20230304,03,Provinsi Sumatera Barat,04,Kab. Padang Pariaman
+2023,20230305,03,Provinsi Sumatera Barat,05,Kab. Pasaman
+2023,20230306,03,Provinsi Sumatera Barat,06,Kab. Pesisir Selatan
+2023,20230307,03,Provinsi Sumatera Barat,07,Kab. Sijunjung
+2023,20230308,03,Provinsi Sumatera Barat,08,Kab. Solok
+2023,20230309,03,Provinsi Sumatera Barat,09,Kab. Tanah Datar
+2023,20230310,03,Provinsi Sumatera Barat,10,Kota Bukit Tinggi
+2023,20230311,03,Provinsi Sumatera Barat,11,Kota Padang Panjang
+2023,20230312,03,Provinsi Sumatera Barat,12,Kota Padang
+2023,20230313,03,Provinsi Sumatera Barat,13,Kota Payakumbuh
+2023,20230314,03,Provinsi Sumatera Barat,14,Kota Sawahlunto
+2023,20230315,03,Provinsi Sumatera Barat,15,Kota Solok
+2023,20230316,03,Provinsi Sumatera Barat,16,Kota Pariaman
+2023,20230317,03,Provinsi Sumatera Barat,17,Kab. Pasaman Barat
+2023,20230318,03,Provinsi Sumatera Barat,18,Kab. Dharmasraya
+2023,20230319,03,Provinsi Sumatera Barat,19,Kab. Solok Selatan
+2023,202303--,03,Provinsi Sumatera Barat,--,Semua pemda
+2023,20230400,04,Provinsi Riau,00,Provinsi Riau
+2023,20230401,04,Provinsi Riau,01,Kab. Bengkalis
+2023,20230402,04,Provinsi Riau,02,Kab. Indragiri Hilir
+2023,20230403,04,Provinsi Riau,03,Kab. Indragiri Hulu
+2023,20230404,04,Provinsi Riau,04,Kab. Kampar
+2023,20230405,04,Provinsi Riau,05,Kab. Kuantan Singingi
+2023,20230406,04,Provinsi Riau,06,Kab. Pelalawan
+2023,20230407,04,Provinsi Riau,07,Kab. Rokan Hilir
+2023,20230408,04,Provinsi Riau,08,Kab. Rokan Hulu
+2023,20230409,04,Provinsi Riau,09,Kab. Siak
+2023,20230410,04,Provinsi Riau,10,Kota Dumai
+2023,20230411,04,Provinsi Riau,11,Kota Pekanbaru
+2023,20230412,04,Provinsi Riau,12,Kab. Kepulauan Meranti
+2023,202304--,04,Provinsi Riau,--,Semua pemda
+2023,20230500,05,Provinsi Jambi,00,Provinsi Jambi
+2023,20230501,05,Provinsi Jambi,01,Kab. Batanghari
+2023,20230502,05,Provinsi Jambi,02,Kab. Bungo
+2023,20230503,05,Provinsi Jambi,03,Kab. Kerinci
+2023,20230504,05,Provinsi Jambi,04,Kab. Merangin
+2023,20230505,05,Provinsi Jambi,05,Kab. Muaro Jambi
+2023,20230506,05,Provinsi Jambi,06,Kab. Sarolangun
+2023,20230507,05,Provinsi Jambi,07,Kab. Tanjung Jabung Barat
+2023,20230508,05,Provinsi Jambi,08,Kab. Tanjung Jabung Timur
+2023,20230509,05,Provinsi Jambi,09,Kab. Tebo
+2023,20230510,05,Provinsi Jambi,10,Kota Jambi
+2023,20230511,05,Provinsi Jambi,11,Kota Sungai Penuh
+2023,202305--,05,Provinsi Jambi,--,Semua pemda
+2023,20230600,06,Provinsi Sumatera Selatan,00,Provinsi Sumatera Selatan
+2023,20230601,06,Provinsi Sumatera Selatan,01,Kab. Lahat
+2023,20230602,06,Provinsi Sumatera Selatan,02,Kab. Musi Banyuasin
+2023,20230603,06,Provinsi Sumatera Selatan,03,Kab. Musi Rawas
+2023,20230604,06,Provinsi Sumatera Selatan,04,Kab. Muara Enim
+2023,20230605,06,Provinsi Sumatera Selatan,05,Kab. Ogan Komering Ilir
+2023,20230606,06,Provinsi Sumatera Selatan,06,Kab. Ogan Komering Ulu
+2023,20230607,06,Provinsi Sumatera Selatan,07,Kota Palembang
+2023,20230608,06,Provinsi Sumatera Selatan,08,Kota Prabumulih
+2023,20230609,06,Provinsi Sumatera Selatan,09,Kota Pagar Alam
+2023,20230610,06,Provinsi Sumatera Selatan,10,Kota Lubuk Linggau
+2023,20230611,06,Provinsi Sumatera Selatan,11,Kab. Banyuasin
+2023,20230612,06,Provinsi Sumatera Selatan,12,Kab. Ogan Ilir
+2023,20230613,06,Provinsi Sumatera Selatan,13,Kab. OKU Timur
+2023,20230614,06,Provinsi Sumatera Selatan,14,Kab. OKU Selatan
+2023,20230615,06,Provinsi Sumatera Selatan,15,Kab. Empat Lawang
+2023,20230616,06,Provinsi Sumatera Selatan,16,Kab. Penukal Abab Lematang Ilir
+2023,20230617,06,Provinsi Sumatera Selatan,17,Kab Musi Rawas Utara
+2023,202306--,06,Provinsi Sumatera Selatan,--,Semua pemda
+2023,20230700,07,Provinsi Bengkulu,00,Provinsi Bengkulu
+2023,20230701,07,Provinsi Bengkulu,01,Kab. Bengkulu Selatan
+2023,20230702,07,Provinsi Bengkulu,02,Kab. Bengkulu Utara
+2023,20230703,07,Provinsi Bengkulu,03,Kab. Rejang Lebong
+2023,20230704,07,Provinsi Bengkulu,04,Kota Bengkulu
+2023,20230705,07,Provinsi Bengkulu,05,Kab. Kaur
+2023,20230706,07,Provinsi Bengkulu,06,Kab. Seluma
+2023,20230707,07,Provinsi Bengkulu,07,Kab. Mukomuko
+2023,20230708,07,Provinsi Bengkulu,08,Kab. Lebong
+2023,20230709,07,Provinsi Bengkulu,09,Kab. Kepahiang
+2023,20230710,07,Provinsi Bengkulu,10,Kab. Bengkulu Tengah
+2023,202307--,07,Provinsi Bengkulu,--,Semua pemda
+2023,20230800,08,Provinsi Lampung,00,Provinsi Lampung
+2023,20230801,08,Provinsi Lampung,01,Kab. Lampung Barat
+2023,20230802,08,Provinsi Lampung,02,Kab. Lampung Selatan
+2023,20230803,08,Provinsi Lampung,03,Kab. Lampung Tengah
+2023,20230804,08,Provinsi Lampung,04,Kab. Lampung Utara
+2023,20230805,08,Provinsi Lampung,05,Kab. Lampung Timur
+2023,20230806,08,Provinsi Lampung,06,Kab. Tanggamus
+2023,20230807,08,Provinsi Lampung,07,Kab. Tulang Bawang
+2023,20230808,08,Provinsi Lampung,08,Kab. Way Kanan
+2023,20230809,08,Provinsi Lampung,09,Kota Bandar Lampung
+2023,20230810,08,Provinsi Lampung,10,Kota Metro
+2023,20230811,08,Provinsi Lampung,11,Kab. Pesawaran
+2023,20230812,08,Provinsi Lampung,12,Kab. Pringsewu
+2023,20230813,08,Provinsi Lampung,13,Kab. Mesuji
+2023,20230814,08,Provinsi Lampung,14,Kab. Tulang Bawang Barat
+2023,20230815,08,Provinsi Lampung,15,Kab. Pesisir Barat
+2023,202308--,08,Provinsi Lampung,--,Semua pemda
+2023,20230900,09,Provinsi DKI Jakarta,00,Provinsi DKI Jakarta
+2023,202309--,09,Provinsi DKI Jakarta,--,Semua pemda
+2023,20231000,10,Provinsi Jawa Barat,00,Provinsi Jawa Barat
+2023,20231001,10,Provinsi Jawa Barat,01,Kab. Bandung
+2023,20231002,10,Provinsi Jawa Barat,02,Kab. Bekasi
+2023,20231003,10,Provinsi Jawa Barat,03,Kab. Bogor
+2023,20231004,10,Provinsi Jawa Barat,04,Kab. Ciamis
+2023,20231005,10,Provinsi Jawa Barat,05,Kab. Cianjur
+2023,20231006,10,Provinsi Jawa Barat,06,Kab. Cirebon
+2023,20231007,10,Provinsi Jawa Barat,07,Kab. Garut
+2023,20231008,10,Provinsi Jawa Barat,08,Kab. Indramayu
+2023,20231009,10,Provinsi Jawa Barat,09,Kab. Karawang
+2023,20231010,10,Provinsi Jawa Barat,10,Kab. Kuningan
+2023,20231011,10,Provinsi Jawa Barat,11,Kab. Majalengka
+2023,20231012,10,Provinsi Jawa Barat,12,Kab. Purwakarta
+2023,20231013,10,Provinsi Jawa Barat,13,Kab. Subang
+2023,20231014,10,Provinsi Jawa Barat,14,Kab. Sukabumi
+2023,20231015,10,Provinsi Jawa Barat,15,Kab. Sumedang
+2023,20231016,10,Provinsi Jawa Barat,16,Kab. Tasikmalaya
+2023,20231017,10,Provinsi Jawa Barat,17,Kota Bandung
+2023,20231018,10,Provinsi Jawa Barat,18,Kota Bekasi
+2023,20231019,10,Provinsi Jawa Barat,19,Kota Bogor
+2023,20231020,10,Provinsi Jawa Barat,20,Kota Cirebon
+2023,20231021,10,Provinsi Jawa Barat,21,Kota Depok
+2023,20231022,10,Provinsi Jawa Barat,22,Kota Sukabumi
+2023,20231023,10,Provinsi Jawa Barat,23,Kota Tasikmalaya
+2023,20231024,10,Provinsi Jawa Barat,24,Kota Cimahi
+2023,20231025,10,Provinsi Jawa Barat,25,Kota Banjar
+2023,20231026,10,Provinsi Jawa Barat,26,Kab. Bandung Barat
+2023,20231027,10,Provinsi Jawa Barat,27,Kab. Pangandaran
+2023,202310--,10,Provinsi Jawa Barat,--,Semua pemda
+2023,20231100,11,Provinsi Jawa Tengah,00,Provinsi Jawa Tengah
+2023,20231101,11,Provinsi Jawa Tengah,01,Kab. Banjarnegara
+2023,20231102,11,Provinsi Jawa Tengah,02,Kab. Banyumas
+2023,20231103,11,Provinsi Jawa Tengah,03,Kab. Batang
+2023,20231104,11,Provinsi Jawa Tengah,04,Kab. Blora
+2023,20231105,11,Provinsi Jawa Tengah,05,Kab. Boyolali
+2023,20231106,11,Provinsi Jawa Tengah,06,Kab. Brebes
+2023,20231107,11,Provinsi Jawa Tengah,07,Kab. Cilacap
+2023,20231108,11,Provinsi Jawa Tengah,08,Kab. Demak
+2023,20231109,11,Provinsi Jawa Tengah,09,Kab. Grobogan
+2023,20231110,11,Provinsi Jawa Tengah,10,Kab. Jepara
+2023,20231111,11,Provinsi Jawa Tengah,11,Kab. Karanganyar
+2023,20231112,11,Provinsi Jawa Tengah,12,Kab. Kebumen
+2023,20231113,11,Provinsi Jawa Tengah,13,Kab. Kendal
+2023,20231114,11,Provinsi Jawa Tengah,14,Kab. Klaten
+2023,20231115,11,Provinsi Jawa Tengah,15,Kab. Kudus
+2023,20231116,11,Provinsi Jawa Tengah,16,Kab. Magelang
+2023,20231117,11,Provinsi Jawa Tengah,17,Kab. Pati
+2023,20231118,11,Provinsi Jawa Tengah,18,Kab. Pekalongan
+2023,20231119,11,Provinsi Jawa Tengah,19,Kab. Pemalang
+2023,20231120,11,Provinsi Jawa Tengah,20,Kab. Purbalingga
+2023,20231121,11,Provinsi Jawa Tengah,21,Kab. Purworejo
+2023,20231122,11,Provinsi Jawa Tengah,22,Kab. Rembang
+2023,20231123,11,Provinsi Jawa Tengah,23,Kab. Semarang
+2023,20231124,11,Provinsi Jawa Tengah,24,Kab. Sragen
+2023,20231125,11,Provinsi Jawa Tengah,25,Kab. Sukoharjo
+2023,20231126,11,Provinsi Jawa Tengah,26,Kab. Tegal
+2023,20231127,11,Provinsi Jawa Tengah,27,Kab. Temanggung
+2023,20231128,11,Provinsi Jawa Tengah,28,Kab. Wonogiri
+2023,20231129,11,Provinsi Jawa Tengah,29,Kab. Wonosobo
+2023,20231130,11,Provinsi Jawa Tengah,30,Kota Magelang
+2023,20231131,11,Provinsi Jawa Tengah,31,Kota Pekalongan
+2023,20231132,11,Provinsi Jawa Tengah,32,Kota Salatiga
+2023,20231133,11,Provinsi Jawa Tengah,33,Kota Semarang
+2023,20231134,11,Provinsi Jawa Tengah,34,Kota Surakarta
+2023,20231135,11,Provinsi Jawa Tengah,35,Kota Tegal
+2023,202311--,11,Provinsi Jawa Tengah,--,Semua pemda
+2023,20231200,12,Provinsi DI Yogyakarta,00,Provinsi DI Yogyakarta
+2023,20231201,12,Provinsi DI Yogyakarta,01,Kab. Bantul
+2023,20231202,12,Provinsi DI Yogyakarta,02,Kab. Gunung Kidul
+2023,20231203,12,Provinsi DI Yogyakarta,03,Kab. Kulon Progo
+2023,20231204,12,Provinsi DI Yogyakarta,04,Kab. Sleman
+2023,20231205,12,Provinsi DI Yogyakarta,05,Kota Yogyakarta
+2023,202312--,12,Provinsi DI Yogyakarta,--,Semua pemda
+2023,20231300,13,Provinsi Jawa Timur,00,Provinsi Jawa Timur
+2023,20231301,13,Provinsi Jawa Timur,01,Kab. Bangkalan
+2023,20231302,13,Provinsi Jawa Timur,02,Kab. Banyuwangi
+2023,20231303,13,Provinsi Jawa Timur,03,Kab. Blitar
+2023,20231304,13,Provinsi Jawa Timur,04,Kab. Bojonegoro
+2023,20231305,13,Provinsi Jawa Timur,05,Kab. Bondowoso
+2023,20231306,13,Provinsi Jawa Timur,06,Kab. Gresik
+2023,20231307,13,Provinsi Jawa Timur,07,Kab. Jember
+2023,20231308,13,Provinsi Jawa Timur,08,Kab. Jombang
+2023,20231309,13,Provinsi Jawa Timur,09,Kab. Kediri
+2023,20231310,13,Provinsi Jawa Timur,10,Kab. Lamongan
+2023,20231311,13,Provinsi Jawa Timur,11,Kab. Lumajang
+2023,20231312,13,Provinsi Jawa Timur,12,Kab. Madiun
+2023,20231313,13,Provinsi Jawa Timur,13,Kab. Magetan
+2023,20231314,13,Provinsi Jawa Timur,14,Kab. Malang
+2023,20231315,13,Provinsi Jawa Timur,15,Kab. Mojokerto
+2023,20231316,13,Provinsi Jawa Timur,16,Kab. Nganjuk
+2023,20231317,13,Provinsi Jawa Timur,17,Kab. Ngawi
+2023,20231318,13,Provinsi Jawa Timur,18,Kab. Pacitan
+2023,20231319,13,Provinsi Jawa Timur,19,Kab. Pamekasan
+2023,20231320,13,Provinsi Jawa Timur,20,Kab. Pasuruan
+2023,20231321,13,Provinsi Jawa Timur,21,Kab. Ponorogo
+2023,20231322,13,Provinsi Jawa Timur,22,Kab. Probolinggo
+2023,20231323,13,Provinsi Jawa Timur,23,Kab. Sampang
+2023,20231324,13,Provinsi Jawa Timur,24,Kab. Sidoarjo
+2023,20231325,13,Provinsi Jawa Timur,25,Kab. Situbondo
+2023,20231326,13,Provinsi Jawa Timur,26,Kab. Sumenep
+2023,20231327,13,Provinsi Jawa Timur,27,Kab. Trenggalek
+2023,20231328,13,Provinsi Jawa Timur,28,Kab. Tuban
+2023,20231329,13,Provinsi Jawa Timur,29,Kab. Tulungagung
+2023,20231330,13,Provinsi Jawa Timur,30,Kota Blitar
+2023,20231331,13,Provinsi Jawa Timur,31,Kota Kediri
+2023,20231332,13,Provinsi Jawa Timur,32,Kota Madiun
+2023,20231333,13,Provinsi Jawa Timur,33,Kota Malang
+2023,20231334,13,Provinsi Jawa Timur,34,Kota Mojokerto
+2023,20231335,13,Provinsi Jawa Timur,35,Kota Pasuruan
+2023,20231336,13,Provinsi Jawa Timur,36,Kota Probolinggo
+2023,20231337,13,Provinsi Jawa Timur,37,Kota Surabaya
+2023,20231338,13,Provinsi Jawa Timur,38,Kota Batu
+2023,202313--,13,Provinsi Jawa Timur,--,Semua pemda
+2023,20231400,14,Provinsi Kalimantan Barat,00,Provinsi Kalimantan Barat
+2023,20231401,14,Provinsi Kalimantan Barat,01,Kab. Bengkayang
+2023,20231402,14,Provinsi Kalimantan Barat,02,Kab. Landak
+2023,20231403,14,Provinsi Kalimantan Barat,03,Kab. Kapuas Hulu
+2023,20231404,14,Provinsi Kalimantan Barat,04,Kab. Ketapang
+2023,20231405,14,Provinsi Kalimantan Barat,05,Kab. Pontianak
+2023,20231406,14,Provinsi Kalimantan Barat,06,Kab. Sambas
+2023,20231407,14,Provinsi Kalimantan Barat,07,Kab. Sanggau
+2023,20231408,14,Provinsi Kalimantan Barat,08,Kab. Sintang
+2023,20231409,14,Provinsi Kalimantan Barat,09,Kota Pontianak
+2023,20231410,14,Provinsi Kalimantan Barat,10,Kota Singkawang
+2023,20231411,14,Provinsi Kalimantan Barat,11,Kab. Sekadau
+2023,20231412,14,Provinsi Kalimantan Barat,12,Kab. Melawi
+2023,20231413,14,Provinsi Kalimantan Barat,13,Kab. Kayong Utara
+2023,20231414,14,Provinsi Kalimantan Barat,14,Kab. Kubu Raya
+2023,202314--,14,Provinsi Kalimantan Barat,--,Semua pemda
+2023,20231500,15,Provinsi Kalimantan Tengah,00,Provinsi Kalimantan Tengah
+2023,20231501,15,Provinsi Kalimantan Tengah,01,Kab. Barito Selatan
+2023,20231502,15,Provinsi Kalimantan Tengah,02,Kab. Barito Utara
+2023,20231503,15,Provinsi Kalimantan Tengah,03,Kab. Kapuas
+2023,20231504,15,Provinsi Kalimantan Tengah,04,Kab. Kotawaringin Barat
+2023,20231505,15,Provinsi Kalimantan Tengah,05,Kab. Kotawaringin Timur
+2023,20231506,15,Provinsi Kalimantan Tengah,06,Kota Palangkaraya
+2023,20231507,15,Provinsi Kalimantan Tengah,07,Kab. Katingan
+2023,20231508,15,Provinsi Kalimantan Tengah,08,Kab. Seruyan
+2023,20231509,15,Provinsi Kalimantan Tengah,09,Kab. Sukamara
+2023,20231510,15,Provinsi Kalimantan Tengah,10,Kab. Lamandau
+2023,20231511,15,Provinsi Kalimantan Tengah,11,Kab. Gunung Mas
+2023,20231512,15,Provinsi Kalimantan Tengah,12,Kab. Pulang Pisau
+2023,20231513,15,Provinsi Kalimantan Tengah,13,Kab. Murung Raya
+2023,20231514,15,Provinsi Kalimantan Tengah,14,Kab. Barito Timur
+2023,202315--,15,Provinsi Kalimantan Tengah,--,Semua pemda
+2023,20231600,16,Provinsi Kalimantan Selatan,00,Provinsi Kalimantan Selatan
+2023,20231601,16,Provinsi Kalimantan Selatan,01,Kab. Banjar
+2023,20231602,16,Provinsi Kalimantan Selatan,02,Kab. Barito Kuala
+2023,20231603,16,Provinsi Kalimantan Selatan,03,Kab. Hulu Sungai Selatan
+2023,20231604,16,Provinsi Kalimantan Selatan,04,Kab. Hulu Sungai Tengah
+2023,20231605,16,Provinsi Kalimantan Selatan,05,Kab. Hulu Sungai Utara
+2023,20231606,16,Provinsi Kalimantan Selatan,06,Kab. Kotabaru
+2023,20231607,16,Provinsi Kalimantan Selatan,07,Kab. Tabalong
+2023,20231608,16,Provinsi Kalimantan Selatan,08,Kab. Tanah Laut
+2023,20231609,16,Provinsi Kalimantan Selatan,09,Kab. Tapin
+2023,20231610,16,Provinsi Kalimantan Selatan,10,Kota Banjarbaru
+2023,20231611,16,Provinsi Kalimantan Selatan,11,Kota Banjarmasin
+2023,20231612,16,Provinsi Kalimantan Selatan,12,Kab. Balangan
+2023,20231613,16,Provinsi Kalimantan Selatan,13,Kab. Tanah Bumbu
+2023,202316--,16,Provinsi Kalimantan Selatan,--,Semua pemda
+2023,20231700,17,Provinsi Kalimantan Timur,00,Provinsi Kalimantan Timur
+2023,20231701,17,Provinsi Kalimantan Timur,01,Kab. Berau
+2023,20231703,17,Provinsi Kalimantan Timur,03,Kab. Kutai Kartanegara
+2023,20231704,17,Provinsi Kalimantan Timur,04,Kab. Kutai Barat
+2023,20231705,17,Provinsi Kalimantan Timur,05,Kab. Kutai Timur
+2023,20231708,17,Provinsi Kalimantan Timur,08,Kab. Paser
+2023,20231709,17,Provinsi Kalimantan Timur,09,Kota Balikpapan
+2023,20231710,17,Provinsi Kalimantan Timur,10,Kota Bontang
+2023,20231711,17,Provinsi Kalimantan Timur,11,Kota Samarinda
+2023,20231713,17,Provinsi Kalimantan Timur,13,Kab. Penajam Paser Utara
+2023,20231715,17,Provinsi Kalimantan Timur,15,Kab. Mahakam Ulu
+2023,202317--,17,Provinsi Kalimantan Timur,--,Semua pemda
+2023,20231800,18,Provinsi Sulawesi Utara,00,Provinsi Sulawesi Utara
+2023,20231801,18,Provinsi Sulawesi Utara,01,Kab. Bolaang Mongondow
+2023,20231802,18,Provinsi Sulawesi Utara,02,Kab. Minahasa
+2023,20231803,18,Provinsi Sulawesi Utara,03,Kab. Sangihe
+2023,20231804,18,Provinsi Sulawesi Utara,04,Kota Bitung
+2023,20231805,18,Provinsi Sulawesi Utara,05,Kota Manado
+2023,20231806,18,Provinsi Sulawesi Utara,06,Kab. Kepulauan Talaud
+2023,20231807,18,Provinsi Sulawesi Utara,07,Kab. Minahasa Selatan
+2023,20231808,18,Provinsi Sulawesi Utara,08,Kota Tomohon
+2023,20231809,18,Provinsi Sulawesi Utara,09,Kab. Minahasa Utara
+2023,20231810,18,Provinsi Sulawesi Utara,10,Kab. Kep. Siau Tagulandang Biaro
+2023,20231811,18,Provinsi Sulawesi Utara,11,Kota Kotamobagu
+2023,20231812,18,Provinsi Sulawesi Utara,12,Kab. Bolaang Mongondow Utara
+2023,20231813,18,Provinsi Sulawesi Utara,13,Kab. Minahasa Tenggara
+2023,20231814,18,Provinsi Sulawesi Utara,14,Kab. Bolaang Mongondow Timur
+2023,20231815,18,Provinsi Sulawesi Utara,15,Kab. Bolaang Mongondow Selatan
+2023,202318--,18,Provinsi Sulawesi Utara,--,Semua pemda
+2023,20231900,19,Provinsi Sulawesi Tengah,00,Provinsi Sulawesi Tengah
+2023,20231901,19,Provinsi Sulawesi Tengah,01,Kab. Banggai
+2023,20231902,19,Provinsi Sulawesi Tengah,02,Kab. Banggai Kepulauan
+2023,20231903,19,Provinsi Sulawesi Tengah,03,Kab. Buol
+2023,20231904,19,Provinsi Sulawesi Tengah,04,Kab. Toli-Toli
+2023,20231905,19,Provinsi Sulawesi Tengah,05,Kab. Donggala
+2023,20231906,19,Provinsi Sulawesi Tengah,06,Kab. Morowali
+2023,20231907,19,Provinsi Sulawesi Tengah,07,Kab. Poso
+2023,20231908,19,Provinsi Sulawesi Tengah,08,Kota Palu
+2023,20231909,19,Provinsi Sulawesi Tengah,09,Kab. Parigi Moutong
+2023,20231910,19,Provinsi Sulawesi Tengah,10,Kab. Tojo Una Una
+2023,20231911,19,Provinsi Sulawesi Tengah,11,Kab. Sigi
+2023,20231912,19,Provinsi Sulawesi Tengah,12,Kab. Banggai Laut
+2023,20231913,19,Provinsi Sulawesi Tengah,13,Kab Morowali Utara
+2023,202319--,19,Provinsi Sulawesi Tengah,--,Semua pemda
+2023,20232000,20,Provinsi Sulawesi Selatan,00,Provinsi Sulawesi Selatan
+2023,20232001,20,Provinsi Sulawesi Selatan,01,Kab. Bantaeng
+2023,20232002,20,Provinsi Sulawesi Selatan,02,Kab. Barru
+2023,20232003,20,Provinsi Sulawesi Selatan,03,Kab. Bone
+2023,20232004,20,Provinsi Sulawesi Selatan,04,Kab. Bulukumba
+2023,20232005,20,Provinsi Sulawesi Selatan,05,Kab. Enrekang
+2023,20232006,20,Provinsi Sulawesi Selatan,06,Kab. Gowa
+2023,20232007,20,Provinsi Sulawesi Selatan,07,Kab. Jeneponto
+2023,20232008,20,Provinsi Sulawesi Selatan,08,Kab. Luwu
+2023,20232009,20,Provinsi Sulawesi Selatan,09,Kab. Luwu Utara
+2023,20232010,20,Provinsi Sulawesi Selatan,10,Kab. Maros
+2023,20232011,20,Provinsi Sulawesi Selatan,11,Kab. Pangkajene Kepulauan
+2023,20232012,20,Provinsi Sulawesi Selatan,12,Kota Palopo
+2023,20232013,20,Provinsi Sulawesi Selatan,13,Kab. Luwu Timur
+2023,20232014,20,Provinsi Sulawesi Selatan,14,Kab. Pinrang
+2023,20232015,20,Provinsi Sulawesi Selatan,15,Kab. Sinjai
+2023,20232016,20,Provinsi Sulawesi Selatan,16,Kab. Kepulauan Selayar
+2023,20232017,20,Provinsi Sulawesi Selatan,17,Kab. Sidenreng Rappang
+2023,20232019,20,Provinsi Sulawesi Selatan,19,Kab. Soppeng
+2023,20232020,20,Provinsi Sulawesi Selatan,20,Kab. Takalar
+2023,20232021,20,Provinsi Sulawesi Selatan,21,Kab. Tana Toraja
+2023,20232022,20,Provinsi Sulawesi Selatan,22,Kab. Wajo
+2023,20232023,20,Provinsi Sulawesi Selatan,23,Kota Pare-pare
+2023,20232024,20,Provinsi Sulawesi Selatan,24,Kota Makassar
+2023,20232025,20,Provinsi Sulawesi Selatan,25,Kab. Toraja Utara
+2023,202320--,20,Provinsi Sulawesi Selatan,--,Semua pemda
+2023,20232100,21,Provinsi Sulawesi Tenggara,00,Provinsi Sulawesi Tenggara
+2023,20232101,21,Provinsi Sulawesi Tenggara,01,Kab. Buton
+2023,20232102,21,Provinsi Sulawesi Tenggara,02,Kab. Konawe
+2023,20232103,21,Provinsi Sulawesi Tenggara,03,Kab. Kolaka
+2023,20232104,21,Provinsi Sulawesi Tenggara,04,Kab. Muna
+2023,20232105,21,Provinsi Sulawesi Tenggara,05,Kota Kendari
+2023,20232106,21,Provinsi Sulawesi Tenggara,06,Kota Bau-bau
+2023,20232107,21,Provinsi Sulawesi Tenggara,07,Kab. Konawe Selatan
+2023,20232108,21,Provinsi Sulawesi Tenggara,08,Kab. Bombana
+2023,20232109,21,Provinsi Sulawesi Tenggara,09,Kab. Wakatobi
+2023,20232110,21,Provinsi Sulawesi Tenggara,10,Kab. Kolaka Utara
+2023,20232111,21,Provinsi Sulawesi Tenggara,11,Kab. Konawe Utara
+2023,20232112,21,Provinsi Sulawesi Tenggara,12,Kab. Buton Utara
+2023,20232113,21,Provinsi Sulawesi Tenggara,13,Kab Konawe Kepulauan
+2023,20232114,21,Provinsi Sulawesi Tenggara,14,Kab. Kolaka Timur
+2023,20232115,21,Provinsi Sulawesi Tenggara,15,Kab. Muna Barat
+2023,20232116,21,Provinsi Sulawesi Tenggara,16,Kab. Buton Tengah
+2023,20232117,21,Provinsi Sulawesi Tenggara,17,Kab. Buton Selatan
+2023,202321--,21,Provinsi Sulawesi Tenggara,--,Semua pemda
+2023,20232200,22,Provinsi Bali,00,Provinsi Bali
+2023,20232201,22,Provinsi Bali,01,Kab. Badung
+2023,20232202,22,Provinsi Bali,02,Kab. Bangli
+2023,20232203,22,Provinsi Bali,03,Kab. Buleleng
+2023,20232204,22,Provinsi Bali,04,Kab. Gianyar
+2023,20232205,22,Provinsi Bali,05,Kab. Jembrana
+2023,20232206,22,Provinsi Bali,06,Kab. Karangasem
+2023,20232207,22,Provinsi Bali,07,Kab. Klungkung
+2023,20232208,22,Provinsi Bali,08,Kab. Tabanan
+2023,20232209,22,Provinsi Bali,09,Kota Denpasar
+2023,202322--,22,Provinsi Bali,--,Semua pemda
+2023,20232300,23,Provinsi Nusa Tenggara Barat,00,Provinsi Nusa Tenggara Barat
+2023,20232301,23,Provinsi Nusa Tenggara Barat,01,Kab. Bima
+2023,20232302,23,Provinsi Nusa Tenggara Barat,02,Kab. Dompu
+2023,20232303,23,Provinsi Nusa Tenggara Barat,03,Kab. Lombok Barat
+2023,20232304,23,Provinsi Nusa Tenggara Barat,04,Kab. Lombok Tengah
+2023,20232305,23,Provinsi Nusa Tenggara Barat,05,Kab. Lombok Timur
+2023,20232306,23,Provinsi Nusa Tenggara Barat,06,Kab. Sumbawa
+2023,20232307,23,Provinsi Nusa Tenggara Barat,07,Kota Mataram
+2023,20232308,23,Provinsi Nusa Tenggara Barat,08,Kota Bima
+2023,20232309,23,Provinsi Nusa Tenggara Barat,09,Kab. Sumbawa Barat
+2023,20232310,23,Provinsi Nusa Tenggara Barat,10,Kab. Lombok Utara
+2023,202323--,23,Provinsi Nusa Tenggara Barat,--,Semua pemda
+2023,20232400,24,Provinsi Nusa Tenggara Timur,00,Provinsi Nusa Tenggara Timur
+2023,20232401,24,Provinsi Nusa Tenggara Timur,01,Kab. Alor
+2023,20232402,24,Provinsi Nusa Tenggara Timur,02,Kab. Belu
+2023,20232403,24,Provinsi Nusa Tenggara Timur,03,Kab. Ende
+2023,20232404,24,Provinsi Nusa Tenggara Timur,04,Kab. Flores Timur
+2023,20232405,24,Provinsi Nusa Tenggara Timur,05,Kab. Kupang
+2023,20232406,24,Provinsi Nusa Tenggara Timur,06,Kab. Lembata
+2023,20232407,24,Provinsi Nusa Tenggara Timur,07,Kab. Manggarai
+2023,20232408,24,Provinsi Nusa Tenggara Timur,08,Kab. Ngada
+2023,20232409,24,Provinsi Nusa Tenggara Timur,09,Kab. Sikka
+2023,20232410,24,Provinsi Nusa Tenggara Timur,10,Kab. Sumba Barat
+2023,20232411,24,Provinsi Nusa Tenggara Timur,11,Kab. Sumba Timur
+2023,20232412,24,Provinsi Nusa Tenggara Timur,12,Kab. Timor Tengah Selatan
+2023,20232413,24,Provinsi Nusa Tenggara Timur,13,Kab. Timor Tengah Utara
+2023,20232414,24,Provinsi Nusa Tenggara Timur,14,Kota Kupang
+2023,20232415,24,Provinsi Nusa Tenggara Timur,15,Kab. Rote Ndao
+2023,20232416,24,Provinsi Nusa Tenggara Timur,16,Kab. Manggarai Barat
+2023,20232417,24,Provinsi Nusa Tenggara Timur,17,Kab. Nagekeo
+2023,20232418,24,Provinsi Nusa Tenggara Timur,18,Kab. Sumba Barat Daya
+2023,20232419,24,Provinsi Nusa Tenggara Timur,19,Kab. Sumba Tengah
+2023,20232420,24,Provinsi Nusa Tenggara Timur,20,Kab. Manggarai Timur
+2023,20232421,24,Provinsi Nusa Tenggara Timur,21,Kab. Sabu Raijua
+2023,20232422,24,Provinsi Nusa Tenggara Timur,22,Kab. Malaka
+2023,202324--,24,Provinsi Nusa Tenggara Timur,--,Semua pemda
+2023,20232500,25,Provinsi Maluku,00,Provinsi Maluku
+2023,20232501,25,Provinsi Maluku,01,Kab. Maluku Tenggara Barat
+2023,20232502,25,Provinsi Maluku,02,Kab. Maluku Tengah
+2023,20232503,25,Provinsi Maluku,03,Kab. Maluku Tenggara
+2023,20232504,25,Provinsi Maluku,04,Kab. Buru
+2023,20232505,25,Provinsi Maluku,05,Kota Ambon
+2023,20232506,25,Provinsi Maluku,06,Kab. Seram Bagian Barat
+2023,20232507,25,Provinsi Maluku,07,Kab. Seram Bagian Timur
+2023,20232508,25,Provinsi Maluku,08,Kab. Kepulauan Aru
+2023,20232509,25,Provinsi Maluku,09,Kota Tual
+2023,20232510,25,Provinsi Maluku,10,Kab. Maluku Barat Daya
+2023,20232511,25,Provinsi Maluku,11,Kab. Buru Selatan
+2023,202325--,25,Provinsi Maluku,--,Semua pemda
+2023,20232600,26,Provinsi Papua,00,Provinsi Papua
+2023,20232601,26,Provinsi Papua,01,Kab. Biak Numfor
+2023,20232602,26,Provinsi Papua,02,Kab. Jayapura
+2023,20232609,26,Provinsi Papua,09,Kab. Kepulauan Yapen
+2023,20232610,26,Provinsi Papua,10,Kota Jayapura
+2023,20232611,26,Provinsi Papua,11,Kab. Sarmi
+2023,20232612,26,Provinsi Papua,12,Kab. Keerom
+2023,20232619,26,Provinsi Papua,19,Kab. Waropen
+2023,20232620,26,Provinsi Papua,20,Kab. Supiori
+2023,20232621,26,Provinsi Papua,21,Kab. Mamberamo Raya
+2023,202326--,26,Provinsi Papua,--,Semua pemda
+2023,20232700,27,Provinsi Maluku Utara,00,Provinsi Maluku Utara
+2023,20232701,27,Provinsi Maluku Utara,01,Kab. Halmahera Tengah
+2023,20232702,27,Provinsi Maluku Utara,02,Kota Ternate
+2023,20232703,27,Provinsi Maluku Utara,03,Kab. Halmahera Barat
+2023,20232704,27,Provinsi Maluku Utara,04,Kab. Halmahera Timur
+2023,20232705,27,Provinsi Maluku Utara,05,Kab. Halmahera Selatan
+2023,20232706,27,Provinsi Maluku Utara,06,Kab. Halmahera Utara
+2023,20232707,27,Provinsi Maluku Utara,07,Kab. Kepulauan Sula
+2023,20232708,27,Provinsi Maluku Utara,08,Kota Tidore Kepulauan
+2023,20232709,27,Provinsi Maluku Utara,09,Kab. Pulau Morotai
+2023,20232710,27,Provinsi Maluku Utara,10,Kab. Pulau Taliabu
+2023,202327--,27,Provinsi Maluku Utara,--,Semua pemda
+2023,20232800,28,Provinsi Banten,00,Provinsi Banten
+2023,20232801,28,Provinsi Banten,01,Kab. Lebak
+2023,20232802,28,Provinsi Banten,02,Kab. Pandeglang
+2023,20232803,28,Provinsi Banten,03,Kab. Serang
+2023,20232804,28,Provinsi Banten,04,Kab. Tangerang
+2023,20232805,28,Provinsi Banten,05,Kota Cilegon
+2023,20232806,28,Provinsi Banten,06,Kota Tangerang
+2023,20232807,28,Provinsi Banten,07,Kota Serang
+2023,20232808,28,Provinsi Banten,08,Kota Tangerang Selatan
+2023,202328--,28,Provinsi Banten,--,Semua pemda
+2023,20232900,29,Provinsi Bangka Belitung,00,Provinsi Bangka Belitung
+2023,20232901,29,Provinsi Bangka Belitung,01,Kab. Bangka
+2023,20232902,29,Provinsi Bangka Belitung,02,Kab. Belitung
+2023,20232903,29,Provinsi Bangka Belitung,03,Kota Pangkal Pinang
+2023,20232904,29,Provinsi Bangka Belitung,04,Kab. Bangka Selatan
+2023,20232905,29,Provinsi Bangka Belitung,05,Kab. Bangka Tengah
+2023,20232906,29,Provinsi Bangka Belitung,06,Kab. Bangka Barat
+2023,20232907,29,Provinsi Bangka Belitung,07,Kab. Belitung Timur
+2023,202329--,29,Provinsi Bangka Belitung,--,Semua pemda
+2023,20233000,30,Provinsi Gorontalo,00,Provinsi Gorontalo
+2023,20233001,30,Provinsi Gorontalo,01,Kab. Boalemo
+2023,20233002,30,Provinsi Gorontalo,02,Kab. Gorontalo
+2023,20233003,30,Provinsi Gorontalo,03,Kota Gorontalo
+2023,20233004,30,Provinsi Gorontalo,04,Kab. Pohuwato
+2023,20233005,30,Provinsi Gorontalo,05,Kab. Bone Bolango
+2023,20233006,30,Provinsi Gorontalo,06,Kab. Gorontalo Utara
+2023,202330--,30,Provinsi Gorontalo,--,Semua pemda
+2023,20233100,31,Provinsi Kepulauan Riau,00,Provinsi Kepulauan Riau
+2023,20233101,31,Provinsi Kepulauan Riau,01,Kab. Natuna
+2023,20233102,31,Provinsi Kepulauan Riau,02,Kab. Kepulauan Anambas
+2023,20233103,31,Provinsi Kepulauan Riau,03,Kab. Karimun
+2023,20233104,31,Provinsi Kepulauan Riau,04,Kota Batam
+2023,20233105,31,Provinsi Kepulauan Riau,05,Kota Tanjung Pinang
+2023,20233106,31,Provinsi Kepulauan Riau,06,Kab. Lingga
+2023,20233107,31,Provinsi Kepulauan Riau,07,Kab. Bintan
+2023,202331--,31,Provinsi Kepulauan Riau,--,Semua pemda
+2023,20233200,32,Provinsi Papua Barat,00,Provinsi Papua Barat
+2023,20233201,32,Provinsi Papua Barat,01,Kab. Fak Fak
+2023,20233202,32,Provinsi Papua Barat,02,Kab. Manokwari
+2023,20233207,32,Provinsi Papua Barat,07,Kab. Teluk Bintuni
+2023,20233208,32,Provinsi Papua Barat,08,Kab. Teluk Wondama
+2023,20233209,32,Provinsi Papua Barat,09,Kab. Kaimana
+2023,20233212,32,Provinsi Papua Barat,12,Kab. Manokwari Selatan
+2023,20233213,32,Provinsi Papua Barat,13,Kab. Pegunungan Arfak
+2023,202332--,32,Provinsi Papua Barat,--,Semua pemda
+2023,20233300,33,Provinsi Sulawesi Barat,00,Provinsi Sulawesi Barat
+2023,20233301,33,Provinsi Sulawesi Barat,01,Kab. Majene
+2023,20233302,33,Provinsi Sulawesi Barat,02,Kab. Mamuju
+2023,20233303,33,Provinsi Sulawesi Barat,03,Kab. Polewali Mandar
+2023,20233304,33,Provinsi Sulawesi Barat,04,Kab. Mamasa
+2023,20233305,33,Provinsi Sulawesi Barat,05,Kab. Pasangkayu
+2023,20233306,33,Provinsi Sulawesi Barat,06,Kab. Mamuju Tengah
+2023,202333--,33,Provinsi Sulawesi Barat,--,Semua pemda
+2023,20233400,34,Provinsi Kalimantan Utara,00,Provinsi Kalimantan Utara
+2023,20233401,34,Provinsi Kalimantan Utara,01,Kab. Bulungan
+2023,20233402,34,Provinsi Kalimantan Utara,02,Kab. Malinau
+2023,20233403,34,Provinsi Kalimantan Utara,03,Kab. Nunukan
+2023,20233404,34,Provinsi Kalimantan Utara,04,Kota Tarakan
+2023,20233405,34,Provinsi Kalimantan Utara,05,Kab. Tana Tidung
+2023,202334--,34,Provinsi Kalimantan Utara,--,Semua pemda
+2023,20233500,35,Provinsi Papua Selatan,00,Provinsi Papua Selatan
+2023,20233501,35,Provinsi Papua Selatan,01,Kab. Merauke
+2023,20233502,35,Provinsi Papua Selatan,02,Kab. Boven Digoel
+2023,20233503,35,Provinsi Papua Selatan,03,Kab. Mappi
+2023,20233504,35,Provinsi Papua Selatan,04,Kab. Asmat
+2023,202335--,35,Provinsi Papua Selatan,--,Semua pemda
+2023,20233600,36,Provinsi Papua Tengah,00,Provinsi Papua Tengah
+2023,20233601,36,Provinsi Papua Tengah,01,Kab. Mimika
+2023,20233602,36,Provinsi Papua Tengah,02,Kab. Nabire
+2023,20233603,36,Provinsi Papua Tengah,03,Kab. Paniai
+2023,20233604,36,Provinsi Papua Tengah,04,Kab. Puncak Jaya
+2023,20233605,36,Provinsi Papua Tengah,05,Kab. Dogiyai
+2023,20233606,36,Provinsi Papua Tengah,06,Kab. Puncak
+2023,20233607,36,Provinsi Papua Tengah,07,Kab. Intan Jaya
+2023,20233608,36,Provinsi Papua Tengah,08,Kab. Deiyai
+2023,202336--,36,Provinsi Papua Tengah,--,Semua pemda
+2023,20233700,37,Provinsi Papua Pegunungan,00,Provinsi Papua Pegunungan
+2023,20233701,37,Provinsi Papua Pegunungan,01,Kab. Jayawijaya
+2023,20233702,37,Provinsi Papua Pegunungan,02,Kab. Yahukimo
+2023,20233703,37,Provinsi Papua Pegunungan,03,Kab. Pegunungan Bintang
+2023,20233704,37,Provinsi Papua Pegunungan,04,Kab. Tolikara
+2023,20233705,37,Provinsi Papua Pegunungan,05,Kab. Mamberamo Tengah
+2023,20233706,37,Provinsi Papua Pegunungan,06,Kab. Yalimo
+2023,20233707,37,Provinsi Papua Pegunungan,07,Kab. Lanny Jaya
+2023,20233708,37,Provinsi Papua Pegunungan,08,Kab. Nduga
+2023,202337--,37,Provinsi Papua Pegunungan,--,Semua pemda
+2023,20233800,38,Provinsi Papua Barat Daya,00,Provinsi Papua Barat Daya
+2023,20233801,38,Provinsi Papua Barat Daya,01,Kab. Sorong
+2023,20233802,38,Provinsi Papua Barat Daya,02,Kota Sorong
+2023,20233803,38,Provinsi Papua Barat Daya,03,Kab. Raja Ampat
+2023,20233804,38,Provinsi Papua Barat Daya,04,Kab. Sorong Selatan
+2023,20233805,38,Provinsi Papua Barat Daya,05,Kab. Maybrat
+2023,20233806,38,Provinsi Papua Barat Daya,06,Kab. Tambrauw
+2023,202338--,38,Provinsi Papua Barat Daya,--,Semua pemda

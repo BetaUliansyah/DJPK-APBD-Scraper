@@ -1,0 +1,585 @@
+tahun,helper,kode_provinsi,nama_provinsi,kode_pemda,nama_pemda
+2026,20260100,01,Provinsi Aceh,00,Provinsi Aceh
+2026,20260101,01,Provinsi Aceh,01,Kab. Aceh Barat
+2026,20260102,01,Provinsi Aceh,02,Kab. Aceh Besar
+2026,20260103,01,Provinsi Aceh,03,Kab. Aceh Selatan
+2026,20260104,01,Provinsi Aceh,04,Kab. Aceh Singkil
+2026,20260105,01,Provinsi Aceh,05,Kab. Aceh Tengah
+2026,20260106,01,Provinsi Aceh,06,Kab. Aceh Tenggara
+2026,20260107,01,Provinsi Aceh,07,Kab. Aceh Timur
+2026,20260108,01,Provinsi Aceh,08,Kab. Aceh Utara
+2026,20260109,01,Provinsi Aceh,09,Kab. Bireuen
+2026,20260110,01,Provinsi Aceh,10,Kab. Pidie
+2026,20260111,01,Provinsi Aceh,11,Kab. Simeulue
+2026,20260112,01,Provinsi Aceh,12,Kota Banda Aceh
+2026,20260113,01,Provinsi Aceh,13,Kota Sabang
+2026,20260114,01,Provinsi Aceh,14,Kota Langsa
+2026,20260115,01,Provinsi Aceh,15,Kota Lhokseumawe
+2026,20260116,01,Provinsi Aceh,16,Kab. Gayo Lues
+2026,20260117,01,Provinsi Aceh,17,Kab. Aceh Barat Daya
+2026,20260118,01,Provinsi Aceh,18,Kab. Aceh Jaya
+2026,20260119,01,Provinsi Aceh,19,Kab. Nagan Raya
+2026,20260120,01,Provinsi Aceh,20,Kab. Aceh Tamiang
+2026,20260121,01,Provinsi Aceh,21,Kab. Bener Meriah
+2026,20260122,01,Provinsi Aceh,22,Kab. Pidie Jaya
+2026,20260123,01,Provinsi Aceh,23,Kota Subulussalam
+2026,202601--,01,Provinsi Aceh,--,Semua pemda
+2026,20260200,02,Provinsi Sumatera Utara,00,Provinsi Sumatera Utara
+2026,20260201,02,Provinsi Sumatera Utara,01,Kab. Asahan
+2026,20260202,02,Provinsi Sumatera Utara,02,Kab. Dairi
+2026,20260203,02,Provinsi Sumatera Utara,03,Kab. Deli Serdang
+2026,20260204,02,Provinsi Sumatera Utara,04,Kab. Karo
+2026,20260205,02,Provinsi Sumatera Utara,05,Kab. Labuhanbatu
+2026,20260206,02,Provinsi Sumatera Utara,06,Kab. Langkat
+2026,20260207,02,Provinsi Sumatera Utara,07,Kab. Mandailing Natal
+2026,20260208,02,Provinsi Sumatera Utara,08,Kab. Nias
+2026,20260209,02,Provinsi Sumatera Utara,09,Kab. Simalungun
+2026,20260210,02,Provinsi Sumatera Utara,10,Kab. Tapanuli Selatan
+2026,20260211,02,Provinsi Sumatera Utara,11,Kab. Tapanuli Tengah
+2026,20260212,02,Provinsi Sumatera Utara,12,Kab. Tapanuli Utara
+2026,20260213,02,Provinsi Sumatera Utara,13,Kab. Toba Samosir
+2026,20260214,02,Provinsi Sumatera Utara,14,Kota Binjai
+2026,20260215,02,Provinsi Sumatera Utara,15,Kota Medan
+2026,20260216,02,Provinsi Sumatera Utara,16,Kota Pematang Siantar
+2026,20260217,02,Provinsi Sumatera Utara,17,Kota Sibolga
+2026,20260218,02,Provinsi Sumatera Utara,18,Kota Tanjung Balai
+2026,20260219,02,Provinsi Sumatera Utara,19,Kota Tebing Tinggi
+2026,20260220,02,Provinsi Sumatera Utara,20,Kota Padang Sidempuan
+2026,20260221,02,Provinsi Sumatera Utara,21,Kab. Pakpak Bharat
+2026,20260222,02,Provinsi Sumatera Utara,22,Kab. Nias Selatan
+2026,20260223,02,Provinsi Sumatera Utara,23,Kab. Humbang Hasundutan
+2026,20260224,02,Provinsi Sumatera Utara,24,Kab. Serdang Bedagai
+2026,20260225,02,Provinsi Sumatera Utara,25,Kab. Samosir
+2026,20260226,02,Provinsi Sumatera Utara,26,Kab. Batu Bara
+2026,20260227,02,Provinsi Sumatera Utara,27,Kab. Padang Lawas
+2026,20260228,02,Provinsi Sumatera Utara,28,Kab. Padang Lawas Utara
+2026,20260229,02,Provinsi Sumatera Utara,29,Kab. Labuhanbatu Selatan
+2026,20260230,02,Provinsi Sumatera Utara,30,Kab. Labuhanbatu Utara
+2026,20260231,02,Provinsi Sumatera Utara,31,Kab. Nias Utara
+2026,20260232,02,Provinsi Sumatera Utara,32,Kab. Nias Barat
+2026,20260233,02,Provinsi Sumatera Utara,33,Kota Gunungsitoli
+2026,202602--,02,Provinsi Sumatera Utara,--,Semua pemda
+2026,20260300,03,Provinsi Sumatera Barat,00,Provinsi Sumatera Barat
+2026,20260301,03,Provinsi Sumatera Barat,01,Kab. Limapuluh Kota
+2026,20260302,03,Provinsi Sumatera Barat,02,Kab. Agam
+2026,20260303,03,Provinsi Sumatera Barat,03,Kab. Kepulauan Mentawai
+2026,20260304,03,Provinsi Sumatera Barat,04,Kab. Padang Pariaman
+2026,20260305,03,Provinsi Sumatera Barat,05,Kab. Pasaman
+2026,20260306,03,Provinsi Sumatera Barat,06,Kab. Pesisir Selatan
+2026,20260307,03,Provinsi Sumatera Barat,07,Kab. Sijunjung
+2026,20260308,03,Provinsi Sumatera Barat,08,Kab. Solok
+2026,20260309,03,Provinsi Sumatera Barat,09,Kab. Tanah Datar
+2026,20260310,03,Provinsi Sumatera Barat,10,Kota Bukit Tinggi
+2026,20260311,03,Provinsi Sumatera Barat,11,Kota Padang Panjang
+2026,20260312,03,Provinsi Sumatera Barat,12,Kota Padang
+2026,20260313,03,Provinsi Sumatera Barat,13,Kota Payakumbuh
+2026,20260314,03,Provinsi Sumatera Barat,14,Kota Sawahlunto
+2026,20260315,03,Provinsi Sumatera Barat,15,Kota Solok
+2026,20260316,03,Provinsi Sumatera Barat,16,Kota Pariaman
+2026,20260317,03,Provinsi Sumatera Barat,17,Kab. Pasaman Barat
+2026,20260318,03,Provinsi Sumatera Barat,18,Kab. Dharmasraya
+2026,20260319,03,Provinsi Sumatera Barat,19,Kab. Solok Selatan
+2026,202603--,03,Provinsi Sumatera Barat,--,Semua pemda
+2026,20260400,04,Provinsi Riau,00,Provinsi Riau
+2026,20260401,04,Provinsi Riau,01,Kab. Bengkalis
+2026,20260402,04,Provinsi Riau,02,Kab. Indragiri Hilir
+2026,20260403,04,Provinsi Riau,03,Kab. Indragiri Hulu
+2026,20260404,04,Provinsi Riau,04,Kab. Kampar
+2026,20260405,04,Provinsi Riau,05,Kab. Kuantan Singingi
+2026,20260406,04,Provinsi Riau,06,Kab. Pelalawan
+2026,20260407,04,Provinsi Riau,07,Kab. Rokan Hilir
+2026,20260408,04,Provinsi Riau,08,Kab. Rokan Hulu
+2026,20260409,04,Provinsi Riau,09,Kab. Siak
+2026,20260410,04,Provinsi Riau,10,Kota Dumai
+2026,20260411,04,Provinsi Riau,11,Kota Pekanbaru
+2026,20260412,04,Provinsi Riau,12,Kab. Kepulauan Meranti
+2026,202604--,04,Provinsi Riau,--,Semua pemda
+2026,20260500,05,Provinsi Jambi,00,Provinsi Jambi
+2026,20260501,05,Provinsi Jambi,01,Kab. Batanghari
+2026,20260502,05,Provinsi Jambi,02,Kab. Bungo
+2026,20260503,05,Provinsi Jambi,03,Kab. Kerinci
+2026,20260504,05,Provinsi Jambi,04,Kab. Merangin
+2026,20260505,05,Provinsi Jambi,05,Kab. Muaro Jambi
+2026,20260506,05,Provinsi Jambi,06,Kab. Sarolangun
+2026,20260507,05,Provinsi Jambi,07,Kab. Tanjung Jabung Barat
+2026,20260508,05,Provinsi Jambi,08,Kab. Tanjung Jabung Timur
+2026,20260509,05,Provinsi Jambi,09,Kab. Tebo
+2026,20260510,05,Provinsi Jambi,10,Kota Jambi
+2026,20260511,05,Provinsi Jambi,11,Kota Sungai Penuh
+2026,202605--,05,Provinsi Jambi,--,Semua pemda
+2026,20260600,06,Provinsi Sumatera Selatan,00,Provinsi Sumatera Selatan
+2026,20260601,06,Provinsi Sumatera Selatan,01,Kab. Lahat
+2026,20260602,06,Provinsi Sumatera Selatan,02,Kab. Musi Banyuasin
+2026,20260603,06,Provinsi Sumatera Selatan,03,Kab. Musi Rawas
+2026,20260604,06,Provinsi Sumatera Selatan,04,Kab. Muara Enim
+2026,20260605,06,Provinsi Sumatera Selatan,05,Kab. Ogan Komering Ilir
+2026,20260606,06,Provinsi Sumatera Selatan,06,Kab. Ogan Komering Ulu
+2026,20260607,06,Provinsi Sumatera Selatan,07,Kota Palembang
+2026,20260608,06,Provinsi Sumatera Selatan,08,Kota Prabumulih
+2026,20260609,06,Provinsi Sumatera Selatan,09,Kota Pagar Alam
+2026,20260610,06,Provinsi Sumatera Selatan,10,Kota Lubuk Linggau
+2026,20260611,06,Provinsi Sumatera Selatan,11,Kab. Banyuasin
+2026,20260612,06,Provinsi Sumatera Selatan,12,Kab. Ogan Ilir
+2026,20260613,06,Provinsi Sumatera Selatan,13,Kab. OKU Timur
+2026,20260614,06,Provinsi Sumatera Selatan,14,Kab. OKU Selatan
+2026,20260615,06,Provinsi Sumatera Selatan,15,Kab. Empat Lawang
+2026,20260616,06,Provinsi Sumatera Selatan,16,Kab. Penukal Abab Lematang Ilir
+2026,20260617,06,Provinsi Sumatera Selatan,17,Kab Musi Rawas Utara
+2026,202606--,06,Provinsi Sumatera Selatan,--,Semua pemda
+2026,20260700,07,Provinsi Bengkulu,00,Provinsi Bengkulu
+2026,20260701,07,Provinsi Bengkulu,01,Kab. Bengkulu Selatan
+2026,20260702,07,Provinsi Bengkulu,02,Kab. Bengkulu Utara
+2026,20260703,07,Provinsi Bengkulu,03,Kab. Rejang Lebong
+2026,20260704,07,Provinsi Bengkulu,04,Kota Bengkulu
+2026,20260705,07,Provinsi Bengkulu,05,Kab. Kaur
+2026,20260706,07,Provinsi Bengkulu,06,Kab. Seluma
+2026,20260707,07,Provinsi Bengkulu,07,Kab. Mukomuko
+2026,20260708,07,Provinsi Bengkulu,08,Kab. Lebong
+2026,20260709,07,Provinsi Bengkulu,09,Kab. Kepahiang
+2026,20260710,07,Provinsi Bengkulu,10,Kab. Bengkulu Tengah
+2026,202607--,07,Provinsi Bengkulu,--,Semua pemda
+2026,20260800,08,Provinsi Lampung,00,Provinsi Lampung
+2026,20260801,08,Provinsi Lampung,01,Kab. Lampung Barat
+2026,20260802,08,Provinsi Lampung,02,Kab. Lampung Selatan
+2026,20260803,08,Provinsi Lampung,03,Kab. Lampung Tengah
+2026,20260804,08,Provinsi Lampung,04,Kab. Lampung Utara
+2026,20260805,08,Provinsi Lampung,05,Kab. Lampung Timur
+2026,20260806,08,Provinsi Lampung,06,Kab. Tanggamus
+2026,20260807,08,Provinsi Lampung,07,Kab. Tulang Bawang
+2026,20260808,08,Provinsi Lampung,08,Kab. Way Kanan
+2026,20260809,08,Provinsi Lampung,09,Kota Bandar Lampung
+2026,20260810,08,Provinsi Lampung,10,Kota Metro
+2026,20260811,08,Provinsi Lampung,11,Kab. Pesawaran
+2026,20260812,08,Provinsi Lampung,12,Kab. Pringsewu
+2026,20260813,08,Provinsi Lampung,13,Kab. Mesuji
+2026,20260814,08,Provinsi Lampung,14,Kab. Tulang Bawang Barat
+2026,20260815,08,Provinsi Lampung,15,Kab. Pesisir Barat
+2026,202608--,08,Provinsi Lampung,--,Semua pemda
+2026,20260900,09,Provinsi DKI Jakarta,00,Provinsi DKI Jakarta
+2026,202609--,09,Provinsi DKI Jakarta,--,Semua pemda
+2026,20261000,10,Provinsi Jawa Barat,00,Provinsi Jawa Barat
+2026,20261001,10,Provinsi Jawa Barat,01,Kab. Bandung
+2026,20261002,10,Provinsi Jawa Barat,02,Kab. Bekasi
+2026,20261003,10,Provinsi Jawa Barat,03,Kab. Bogor
+2026,20261004,10,Provinsi Jawa Barat,04,Kab. Ciamis
+2026,20261005,10,Provinsi Jawa Barat,05,Kab. Cianjur
+2026,20261006,10,Provinsi Jawa Barat,06,Kab. Cirebon
+2026,20261007,10,Provinsi Jawa Barat,07,Kab. Garut
+2026,20261008,10,Provinsi Jawa Barat,08,Kab. Indramayu
+2026,20261009,10,Provinsi Jawa Barat,09,Kab. Karawang
+2026,20261010,10,Provinsi Jawa Barat,10,Kab. Kuningan
+2026,20261011,10,Provinsi Jawa Barat,11,Kab. Majalengka
+2026,20261012,10,Provinsi Jawa Barat,12,Kab. Purwakarta
+2026,20261013,10,Provinsi Jawa Barat,13,Kab. Subang
+2026,20261014,10,Provinsi Jawa Barat,14,Kab. Sukabumi
+2026,20261015,10,Provinsi Jawa Barat,15,Kab. Sumedang
+2026,20261016,10,Provinsi Jawa Barat,16,Kab. Tasikmalaya
+2026,20261017,10,Provinsi Jawa Barat,17,Kota Bandung
+2026,20261018,10,Provinsi Jawa Barat,18,Kota Bekasi
+2026,20261019,10,Provinsi Jawa Barat,19,Kota Bogor
+2026,20261020,10,Provinsi Jawa Barat,20,Kota Cirebon
+2026,20261021,10,Provinsi Jawa Barat,21,Kota Depok
+2026,20261022,10,Provinsi Jawa Barat,22,Kota Sukabumi
+2026,20261023,10,Provinsi Jawa Barat,23,Kota Tasikmalaya
+2026,20261024,10,Provinsi Jawa Barat,24,Kota Cimahi
+2026,20261025,10,Provinsi Jawa Barat,25,Kota Banjar
+2026,20261026,10,Provinsi Jawa Barat,26,Kab. Bandung Barat
+2026,20261027,10,Provinsi Jawa Barat,27,Kab. Pangandaran
+2026,202610--,10,Provinsi Jawa Barat,--,Semua pemda
+2026,20261100,11,Provinsi Jawa Tengah,00,Provinsi Jawa Tengah
+2026,20261101,11,Provinsi Jawa Tengah,01,Kab. Banjarnegara
+2026,20261102,11,Provinsi Jawa Tengah,02,Kab. Banyumas
+2026,20261103,11,Provinsi Jawa Tengah,03,Kab. Batang
+2026,20261104,11,Provinsi Jawa Tengah,04,Kab. Blora
+2026,20261105,11,Provinsi Jawa Tengah,05,Kab. Boyolali
+2026,20261106,11,Provinsi Jawa Tengah,06,Kab. Brebes
+2026,20261107,11,Provinsi Jawa Tengah,07,Kab. Cilacap
+2026,20261108,11,Provinsi Jawa Tengah,08,Kab. Demak
+2026,20261109,11,Provinsi Jawa Tengah,09,Kab. Grobogan
+2026,20261110,11,Provinsi Jawa Tengah,10,Kab. Jepara
+2026,20261111,11,Provinsi Jawa Tengah,11,Kab. Karanganyar
+2026,20261112,11,Provinsi Jawa Tengah,12,Kab. Kebumen
+2026,20261113,11,Provinsi Jawa Tengah,13,Kab. Kendal
+2026,20261114,11,Provinsi Jawa Tengah,14,Kab. Klaten
+2026,20261115,11,Provinsi Jawa Tengah,15,Kab. Kudus
+2026,20261116,11,Provinsi Jawa Tengah,16,Kab. Magelang
+2026,20261117,11,Provinsi Jawa Tengah,17,Kab. Pati
+2026,20261118,11,Provinsi Jawa Tengah,18,Kab. Pekalongan
+2026,20261119,11,Provinsi Jawa Tengah,19,Kab. Pemalang
+2026,20261120,11,Provinsi Jawa Tengah,20,Kab. Purbalingga
+2026,20261121,11,Provinsi Jawa Tengah,21,Kab. Purworejo
+2026,20261122,11,Provinsi Jawa Tengah,22,Kab. Rembang
+2026,20261123,11,Provinsi Jawa Tengah,23,Kab. Semarang
+2026,20261124,11,Provinsi Jawa Tengah,24,Kab. Sragen
+2026,20261125,11,Provinsi Jawa Tengah,25,Kab. Sukoharjo
+2026,20261126,11,Provinsi Jawa Tengah,26,Kab. Tegal
+2026,20261127,11,Provinsi Jawa Tengah,27,Kab. Temanggung
+2026,20261128,11,Provinsi Jawa Tengah,28,Kab. Wonogiri
+2026,20261129,11,Provinsi Jawa Tengah,29,Kab. Wonosobo
+2026,20261130,11,Provinsi Jawa Tengah,30,Kota Magelang
+2026,20261131,11,Provinsi Jawa Tengah,31,Kota Pekalongan
+2026,20261132,11,Provinsi Jawa Tengah,32,Kota Salatiga
+2026,20261133,11,Provinsi Jawa Tengah,33,Kota Semarang
+2026,20261134,11,Provinsi Jawa Tengah,34,Kota Surakarta
+2026,20261135,11,Provinsi Jawa Tengah,35,Kota Tegal
+2026,202611--,11,Provinsi Jawa Tengah,--,Semua pemda
+2026,20261200,12,Provinsi DI Yogyakarta,00,Provinsi DI Yogyakarta
+2026,20261201,12,Provinsi DI Yogyakarta,01,Kab. Bantul
+2026,20261202,12,Provinsi DI Yogyakarta,02,Kab. Gunung Kidul
+2026,20261203,12,Provinsi DI Yogyakarta,03,Kab. Kulon Progo
+2026,20261204,12,Provinsi DI Yogyakarta,04,Kab. Sleman
+2026,20261205,12,Provinsi DI Yogyakarta,05,Kota Yogyakarta
+2026,202612--,12,Provinsi DI Yogyakarta,--,Semua pemda
+2026,20261300,13,Provinsi Jawa Timur,00,Provinsi Jawa Timur
+2026,20261301,13,Provinsi Jawa Timur,01,Kab. Bangkalan
+2026,20261302,13,Provinsi Jawa Timur,02,Kab. Banyuwangi
+2026,20261303,13,Provinsi Jawa Timur,03,Kab. Blitar
+2026,20261304,13,Provinsi Jawa Timur,04,Kab. Bojonegoro
+2026,20261305,13,Provinsi Jawa Timur,05,Kab. Bondowoso
+2026,20261306,13,Provinsi Jawa Timur,06,Kab. Gresik
+2026,20261307,13,Provinsi Jawa Timur,07,Kab. Jember
+2026,20261308,13,Provinsi Jawa Timur,08,Kab. Jombang
+2026,20261309,13,Provinsi Jawa Timur,09,Kab. Kediri
+2026,20261310,13,Provinsi Jawa Timur,10,Kab. Lamongan
+2026,20261311,13,Provinsi Jawa Timur,11,Kab. Lumajang
+2026,20261312,13,Provinsi Jawa Timur,12,Kab. Madiun
+2026,20261313,13,Provinsi Jawa Timur,13,Kab. Magetan
+2026,20261314,13,Provinsi Jawa Timur,14,Kab. Malang
+2026,20261315,13,Provinsi Jawa Timur,15,Kab. Mojokerto
+2026,20261316,13,Provinsi Jawa Timur,16,Kab. Nganjuk
+2026,20261317,13,Provinsi Jawa Timur,17,Kab. Ngawi
+2026,20261318,13,Provinsi Jawa Timur,18,Kab. Pacitan
+2026,20261319,13,Provinsi Jawa Timur,19,Kab. Pamekasan
+2026,20261320,13,Provinsi Jawa Timur,20,Kab. Pasuruan
+2026,20261321,13,Provinsi Jawa Timur,21,Kab. Ponorogo
+2026,20261322,13,Provinsi Jawa Timur,22,Kab. Probolinggo
+2026,20261323,13,Provinsi Jawa Timur,23,Kab. Sampang
+2026,20261324,13,Provinsi Jawa Timur,24,Kab. Sidoarjo
+2026,20261325,13,Provinsi Jawa Timur,25,Kab. Situbondo
+2026,20261326,13,Provinsi Jawa Timur,26,Kab. Sumenep
+2026,20261327,13,Provinsi Jawa Timur,27,Kab. Trenggalek
+2026,20261328,13,Provinsi Jawa Timur,28,Kab. Tuban
+2026,20261329,13,Provinsi Jawa Timur,29,Kab. Tulungagung
+2026,20261330,13,Provinsi Jawa Timur,30,Kota Blitar
+2026,20261331,13,Provinsi Jawa Timur,31,Kota Kediri
+2026,20261332,13,Provinsi Jawa Timur,32,Kota Madiun
+2026,20261333,13,Provinsi Jawa Timur,33,Kota Malang
+2026,20261334,13,Provinsi Jawa Timur,34,Kota Mojokerto
+2026,20261335,13,Provinsi Jawa Timur,35,Kota Pasuruan
+2026,20261336,13,Provinsi Jawa Timur,36,Kota Probolinggo
+2026,20261337,13,Provinsi Jawa Timur,37,Kota Surabaya
+2026,20261338,13,Provinsi Jawa Timur,38,Kota Batu
+2026,202613--,13,Provinsi Jawa Timur,--,Semua pemda
+2026,20261400,14,Provinsi Kalimantan Barat,00,Provinsi Kalimantan Barat
+2026,20261401,14,Provinsi Kalimantan Barat,01,Kab. Bengkayang
+2026,20261402,14,Provinsi Kalimantan Barat,02,Kab. Landak
+2026,20261403,14,Provinsi Kalimantan Barat,03,Kab. Kapuas Hulu
+2026,20261404,14,Provinsi Kalimantan Barat,04,Kab. Ketapang
+2026,20261405,14,Provinsi Kalimantan Barat,05,Kab. Pontianak
+2026,20261406,14,Provinsi Kalimantan Barat,06,Kab. Sambas
+2026,20261407,14,Provinsi Kalimantan Barat,07,Kab. Sanggau
+2026,20261408,14,Provinsi Kalimantan Barat,08,Kab. Sintang
+2026,20261409,14,Provinsi Kalimantan Barat,09,Kota Pontianak
+2026,20261410,14,Provinsi Kalimantan Barat,10,Kota Singkawang
+2026,20261411,14,Provinsi Kalimantan Barat,11,Kab. Sekadau
+2026,20261412,14,Provinsi Kalimantan Barat,12,Kab. Melawi
+2026,20261413,14,Provinsi Kalimantan Barat,13,Kab. Kayong Utara
+2026,20261414,14,Provinsi Kalimantan Barat,14,Kab. Kubu Raya
+2026,202614--,14,Provinsi Kalimantan Barat,--,Semua pemda
+2026,20261500,15,Provinsi Kalimantan Tengah,00,Provinsi Kalimantan Tengah
+2026,20261501,15,Provinsi Kalimantan Tengah,01,Kab. Barito Selatan
+2026,20261502,15,Provinsi Kalimantan Tengah,02,Kab. Barito Utara
+2026,20261503,15,Provinsi Kalimantan Tengah,03,Kab. Kapuas
+2026,20261504,15,Provinsi Kalimantan Tengah,04,Kab. Kotawaringin Barat
+2026,20261505,15,Provinsi Kalimantan Tengah,05,Kab. Kotawaringin Timur
+2026,20261506,15,Provinsi Kalimantan Tengah,06,Kota Palangkaraya
+2026,20261507,15,Provinsi Kalimantan Tengah,07,Kab. Katingan
+2026,20261508,15,Provinsi Kalimantan Tengah,08,Kab. Seruyan
+2026,20261509,15,Provinsi Kalimantan Tengah,09,Kab. Sukamara
+2026,20261510,15,Provinsi Kalimantan Tengah,10,Kab. Lamandau
+2026,20261511,15,Provinsi Kalimantan Tengah,11,Kab. Gunung Mas
+2026,20261512,15,Provinsi Kalimantan Tengah,12,Kab. Pulang Pisau
+2026,20261513,15,Provinsi Kalimantan Tengah,13,Kab. Murung Raya
+2026,20261514,15,Provinsi Kalimantan Tengah,14,Kab. Barito Timur
+2026,202615--,15,Provinsi Kalimantan Tengah,--,Semua pemda
+2026,20261600,16,Provinsi Kalimantan Selatan,00,Provinsi Kalimantan Selatan
+2026,20261601,16,Provinsi Kalimantan Selatan,01,Kab. Banjar
+2026,20261602,16,Provinsi Kalimantan Selatan,02,Kab. Barito Kuala
+2026,20261603,16,Provinsi Kalimantan Selatan,03,Kab. Hulu Sungai Selatan
+2026,20261604,16,Provinsi Kalimantan Selatan,04,Kab. Hulu Sungai Tengah
+2026,20261605,16,Provinsi Kalimantan Selatan,05,Kab. Hulu Sungai Utara
+2026,20261606,16,Provinsi Kalimantan Selatan,06,Kab. Kotabaru
+2026,20261607,16,Provinsi Kalimantan Selatan,07,Kab. Tabalong
+2026,20261608,16,Provinsi Kalimantan Selatan,08,Kab. Tanah Laut
+2026,20261609,16,Provinsi Kalimantan Selatan,09,Kab. Tapin
+2026,20261610,16,Provinsi Kalimantan Selatan,10,Kota Banjarbaru
+2026,20261611,16,Provinsi Kalimantan Selatan,11,Kota Banjarmasin
+2026,20261612,16,Provinsi Kalimantan Selatan,12,Kab. Balangan
+2026,20261613,16,Provinsi Kalimantan Selatan,13,Kab. Tanah Bumbu
+2026,202616--,16,Provinsi Kalimantan Selatan,--,Semua pemda
+2026,20261700,17,Provinsi Kalimantan Timur,00,Provinsi Kalimantan Timur
+2026,20261701,17,Provinsi Kalimantan Timur,01,Kab. Berau
+2026,20261703,17,Provinsi Kalimantan Timur,03,Kab. Kutai Kartanegara
+2026,20261704,17,Provinsi Kalimantan Timur,04,Kab. Kutai Barat
+2026,20261705,17,Provinsi Kalimantan Timur,05,Kab. Kutai Timur
+2026,20261708,17,Provinsi Kalimantan Timur,08,Kab. Paser
+2026,20261709,17,Provinsi Kalimantan Timur,09,Kota Balikpapan
+2026,20261710,17,Provinsi Kalimantan Timur,10,Kota Bontang
+2026,20261711,17,Provinsi Kalimantan Timur,11,Kota Samarinda
+2026,20261713,17,Provinsi Kalimantan Timur,13,Kab. Penajam Paser Utara
+2026,20261715,17,Provinsi Kalimantan Timur,15,Kab. Mahakam Ulu
+2026,202617--,17,Provinsi Kalimantan Timur,--,Semua pemda
+2026,20261800,18,Provinsi Sulawesi Utara,00,Provinsi Sulawesi Utara
+2026,20261801,18,Provinsi Sulawesi Utara,01,Kab. Bolaang Mongondow
+2026,20261802,18,Provinsi Sulawesi Utara,02,Kab. Minahasa
+2026,20261803,18,Provinsi Sulawesi Utara,03,Kab. Sangihe
+2026,20261804,18,Provinsi Sulawesi Utara,04,Kota Bitung
+2026,20261805,18,Provinsi Sulawesi Utara,05,Kota Manado
+2026,20261806,18,Provinsi Sulawesi Utara,06,Kab. Kepulauan Talaud
+2026,20261807,18,Provinsi Sulawesi Utara,07,Kab. Minahasa Selatan
+2026,20261808,18,Provinsi Sulawesi Utara,08,Kota Tomohon
+2026,20261809,18,Provinsi Sulawesi Utara,09,Kab. Minahasa Utara
+2026,20261810,18,Provinsi Sulawesi Utara,10,Kab. Kep. Siau Tagulandang Biaro
+2026,20261811,18,Provinsi Sulawesi Utara,11,Kota Kotamobagu
+2026,20261812,18,Provinsi Sulawesi Utara,12,Kab. Bolaang Mongondow Utara
+2026,20261813,18,Provinsi Sulawesi Utara,13,Kab. Minahasa Tenggara
+2026,20261814,18,Provinsi Sulawesi Utara,14,Kab. Bolaang Mongondow Timur
+2026,20261815,18,Provinsi Sulawesi Utara,15,Kab. Bolaang Mongondow Selatan
+2026,202618--,18,Provinsi Sulawesi Utara,--,Semua pemda
+2026,20261900,19,Provinsi Sulawesi Tengah,00,Provinsi Sulawesi Tengah
+2026,20261901,19,Provinsi Sulawesi Tengah,01,Kab. Banggai
+2026,20261902,19,Provinsi Sulawesi Tengah,02,Kab. Banggai Kepulauan
+2026,20261903,19,Provinsi Sulawesi Tengah,03,Kab. Buol
+2026,20261904,19,Provinsi Sulawesi Tengah,04,Kab. Toli-Toli
+2026,20261905,19,Provinsi Sulawesi Tengah,05,Kab. Donggala
+2026,20261906,19,Provinsi Sulawesi Tengah,06,Kab. Morowali
+2026,20261907,19,Provinsi Sulawesi Tengah,07,Kab. Poso
+2026,20261908,19,Provinsi Sulawesi Tengah,08,Kota Palu
+2026,20261909,19,Provinsi Sulawesi Tengah,09,Kab. Parigi Moutong
+2026,20261910,19,Provinsi Sulawesi Tengah,10,Kab. Tojo Una Una
+2026,20261911,19,Provinsi Sulawesi Tengah,11,Kab. Sigi
+2026,20261912,19,Provinsi Sulawesi Tengah,12,Kab. Banggai Laut
+2026,20261913,19,Provinsi Sulawesi Tengah,13,Kab Morowali Utara
+2026,202619--,19,Provinsi Sulawesi Tengah,--,Semua pemda
+2026,20262000,20,Provinsi Sulawesi Selatan,00,Provinsi Sulawesi Selatan
+2026,20262001,20,Provinsi Sulawesi Selatan,01,Kab. Bantaeng
+2026,20262002,20,Provinsi Sulawesi Selatan,02,Kab. Barru
+2026,20262003,20,Provinsi Sulawesi Selatan,03,Kab. Bone
+2026,20262004,20,Provinsi Sulawesi Selatan,04,Kab. Bulukumba
+2026,20262005,20,Provinsi Sulawesi Selatan,05,Kab. Enrekang
+2026,20262006,20,Provinsi Sulawesi Selatan,06,Kab. Gowa
+2026,20262007,20,Provinsi Sulawesi Selatan,07,Kab. Jeneponto
+2026,20262008,20,Provinsi Sulawesi Selatan,08,Kab. Luwu
+2026,20262009,20,Provinsi Sulawesi Selatan,09,Kab. Luwu Utara
+2026,20262010,20,Provinsi Sulawesi Selatan,10,Kab. Maros
+2026,20262011,20,Provinsi Sulawesi Selatan,11,Kab. Pangkajene Kepulauan
+2026,20262012,20,Provinsi Sulawesi Selatan,12,Kota Palopo
+2026,20262013,20,Provinsi Sulawesi Selatan,13,Kab. Luwu Timur
+2026,20262014,20,Provinsi Sulawesi Selatan,14,Kab. Pinrang
+2026,20262015,20,Provinsi Sulawesi Selatan,15,Kab. Sinjai
+2026,20262016,20,Provinsi Sulawesi Selatan,16,Kab. Kepulauan Selayar
+2026,20262017,20,Provinsi Sulawesi Selatan,17,Kab. Sidenreng Rappang
+2026,20262019,20,Provinsi Sulawesi Selatan,19,Kab. Soppeng
+2026,20262020,20,Provinsi Sulawesi Selatan,20,Kab. Takalar
+2026,20262021,20,Provinsi Sulawesi Selatan,21,Kab. Tana Toraja
+2026,20262022,20,Provinsi Sulawesi Selatan,22,Kab. Wajo
+2026,20262023,20,Provinsi Sulawesi Selatan,23,Kota Pare-pare
+2026,20262024,20,Provinsi Sulawesi Selatan,24,Kota Makassar
+2026,20262025,20,Provinsi Sulawesi Selatan,25,Kab. Toraja Utara
+2026,202620--,20,Provinsi Sulawesi Selatan,--,Semua pemda
+2026,20262100,21,Provinsi Sulawesi Tenggara,00,Provinsi Sulawesi Tenggara
+2026,20262101,21,Provinsi Sulawesi Tenggara,01,Kab. Buton
+2026,20262102,21,Provinsi Sulawesi Tenggara,02,Kab. Konawe
+2026,20262103,21,Provinsi Sulawesi Tenggara,03,Kab. Kolaka
+2026,20262104,21,Provinsi Sulawesi Tenggara,04,Kab. Muna
+2026,20262105,21,Provinsi Sulawesi Tenggara,05,Kota Kendari
+2026,20262106,21,Provinsi Sulawesi Tenggara,06,Kota Bau-bau
+2026,20262107,21,Provinsi Sulawesi Tenggara,07,Kab. Konawe Selatan
+2026,20262108,21,Provinsi Sulawesi Tenggara,08,Kab. Bombana
+2026,20262109,21,Provinsi Sulawesi Tenggara,09,Kab. Wakatobi
+2026,20262110,21,Provinsi Sulawesi Tenggara,10,Kab. Kolaka Utara
+2026,20262111,21,Provinsi Sulawesi Tenggara,11,Kab. Konawe Utara
+2026,20262112,21,Provinsi Sulawesi Tenggara,12,Kab. Buton Utara
+2026,20262113,21,Provinsi Sulawesi Tenggara,13,Kab Konawe Kepulauan
+2026,20262114,21,Provinsi Sulawesi Tenggara,14,Kab. Kolaka Timur
+2026,20262115,21,Provinsi Sulawesi Tenggara,15,Kab. Muna Barat
+2026,20262116,21,Provinsi Sulawesi Tenggara,16,Kab. Buton Tengah
+2026,20262117,21,Provinsi Sulawesi Tenggara,17,Kab. Buton Selatan
+2026,202621--,21,Provinsi Sulawesi Tenggara,--,Semua pemda
+2026,20262200,22,Provinsi Bali,00,Provinsi Bali
+2026,20262201,22,Provinsi Bali,01,Kab. Badung
+2026,20262202,22,Provinsi Bali,02,Kab. Bangli
+2026,20262203,22,Provinsi Bali,03,Kab. Buleleng
+2026,20262204,22,Provinsi Bali,04,Kab. Gianyar
+2026,20262205,22,Provinsi Bali,05,Kab. Jembrana
+2026,20262206,22,Provinsi Bali,06,Kab. Karangasem
+2026,20262207,22,Provinsi Bali,07,Kab. Klungkung
+2026,20262208,22,Provinsi Bali,08,Kab. Tabanan
+2026,20262209,22,Provinsi Bali,09,Kota Denpasar
+2026,202622--,22,Provinsi Bali,--,Semua pemda
+2026,20262300,23,Provinsi Nusa Tenggara Barat,00,Provinsi Nusa Tenggara Barat
+2026,20262301,23,Provinsi Nusa Tenggara Barat,01,Kab. Bima
+2026,20262302,23,Provinsi Nusa Tenggara Barat,02,Kab. Dompu
+2026,20262303,23,Provinsi Nusa Tenggara Barat,03,Kab. Lombok Barat
+2026,20262304,23,Provinsi Nusa Tenggara Barat,04,Kab. Lombok Tengah
+2026,20262305,23,Provinsi Nusa Tenggara Barat,05,Kab. Lombok Timur
+2026,20262306,23,Provinsi Nusa Tenggara Barat,06,Kab. Sumbawa
+2026,20262307,23,Provinsi Nusa Tenggara Barat,07,Kota Mataram
+2026,20262308,23,Provinsi Nusa Tenggara Barat,08,Kota Bima
+2026,20262309,23,Provinsi Nusa Tenggara Barat,09,Kab. Sumbawa Barat
+2026,20262310,23,Provinsi Nusa Tenggara Barat,10,Kab. Lombok Utara
+2026,202623--,23,Provinsi Nusa Tenggara Barat,--,Semua pemda
+2026,20262400,24,Provinsi Nusa Tenggara Timur,00,Provinsi Nusa Tenggara Timur
+2026,20262401,24,Provinsi Nusa Tenggara Timur,01,Kab. Alor
+2026,20262402,24,Provinsi Nusa Tenggara Timur,02,Kab. Belu
+2026,20262403,24,Provinsi Nusa Tenggara Timur,03,Kab. Ende
+2026,20262404,24,Provinsi Nusa Tenggara Timur,04,Kab. Flores Timur
+2026,20262405,24,Provinsi Nusa Tenggara Timur,05,Kab. Kupang
+2026,20262406,24,Provinsi Nusa Tenggara Timur,06,Kab. Lembata
+2026,20262407,24,Provinsi Nusa Tenggara Timur,07,Kab. Manggarai
+2026,20262408,24,Provinsi Nusa Tenggara Timur,08,Kab. Ngada
+2026,20262409,24,Provinsi Nusa Tenggara Timur,09,Kab. Sikka
+2026,20262410,24,Provinsi Nusa Tenggara Timur,10,Kab. Sumba Barat
+2026,20262411,24,Provinsi Nusa Tenggara Timur,11,Kab. Sumba Timur
+2026,20262412,24,Provinsi Nusa Tenggara Timur,12,Kab. Timor Tengah Selatan
+2026,20262413,24,Provinsi Nusa Tenggara Timur,13,Kab. Timor Tengah Utara
+2026,20262414,24,Provinsi Nusa Tenggara Timur,14,Kota Kupang
+2026,20262415,24,Provinsi Nusa Tenggara Timur,15,Kab. Rote Ndao
+2026,20262416,24,Provinsi Nusa Tenggara Timur,16,Kab. Manggarai Barat
+2026,20262417,24,Provinsi Nusa Tenggara Timur,17,Kab. Nagekeo
+2026,20262418,24,Provinsi Nusa Tenggara Timur,18,Kab. Sumba Barat Daya
+2026,20262419,24,Provinsi Nusa Tenggara Timur,19,Kab. Sumba Tengah
+2026,20262420,24,Provinsi Nusa Tenggara Timur,20,Kab. Manggarai Timur
+2026,20262421,24,Provinsi Nusa Tenggara Timur,21,Kab. Sabu Raijua
+2026,20262422,24,Provinsi Nusa Tenggara Timur,22,Kab. Malaka
+2026,202624--,24,Provinsi Nusa Tenggara Timur,--,Semua pemda
+2026,20262500,25,Provinsi Maluku,00,Provinsi Maluku
+2026,20262501,25,Provinsi Maluku,01,Kab. Maluku Tenggara Barat
+2026,20262502,25,Provinsi Maluku,02,Kab. Maluku Tengah
+2026,20262503,25,Provinsi Maluku,03,Kab. Maluku Tenggara
+2026,20262504,25,Provinsi Maluku,04,Kab. Buru
+2026,20262505,25,Provinsi Maluku,05,Kota Ambon
+2026,20262506,25,Provinsi Maluku,06,Kab. Seram Bagian Barat
+2026,20262507,25,Provinsi Maluku,07,Kab. Seram Bagian Timur
+2026,20262508,25,Provinsi Maluku,08,Kab. Kepulauan Aru
+2026,20262509,25,Provinsi Maluku,09,Kota Tual
+2026,20262510,25,Provinsi Maluku,10,Kab. Maluku Barat Daya
+2026,20262511,25,Provinsi Maluku,11,Kab. Buru Selatan
+2026,202625--,25,Provinsi Maluku,--,Semua pemda
+2026,20262600,26,Provinsi Papua,00,Provinsi Papua
+2026,20262601,26,Provinsi Papua,01,Kab. Biak Numfor
+2026,20262602,26,Provinsi Papua,02,Kab. Jayapura
+2026,20262609,26,Provinsi Papua,09,Kab. Kepulauan Yapen
+2026,20262610,26,Provinsi Papua,10,Kota Jayapura
+2026,20262611,26,Provinsi Papua,11,Kab. Sarmi
+2026,20262612,26,Provinsi Papua,12,Kab. Keerom
+2026,20262619,26,Provinsi Papua,19,Kab. Waropen
+2026,20262620,26,Provinsi Papua,20,Kab. Supiori
+2026,20262621,26,Provinsi Papua,21,Kab. Mamberamo Raya
+2026,202626--,26,Provinsi Papua,--,Semua pemda
+2026,20262700,27,Provinsi Maluku Utara,00,Provinsi Maluku Utara
+2026,20262701,27,Provinsi Maluku Utara,01,Kab. Halmahera Tengah
+2026,20262702,27,Provinsi Maluku Utara,02,Kota Ternate
+2026,20262703,27,Provinsi Maluku Utara,03,Kab. Halmahera Barat
+2026,20262704,27,Provinsi Maluku Utara,04,Kab. Halmahera Timur
+2026,20262705,27,Provinsi Maluku Utara,05,Kab. Halmahera Selatan
+2026,20262706,27,Provinsi Maluku Utara,06,Kab. Halmahera Utara
+2026,20262707,27,Provinsi Maluku Utara,07,Kab. Kepulauan Sula
+2026,20262708,27,Provinsi Maluku Utara,08,Kota Tidore Kepulauan
+2026,20262709,27,Provinsi Maluku Utara,09,Kab. Pulau Morotai
+2026,20262710,27,Provinsi Maluku Utara,10,Kab. Pulau Taliabu
+2026,202627--,27,Provinsi Maluku Utara,--,Semua pemda
+2026,20262800,28,Provinsi Banten,00,Provinsi Banten
+2026,20262801,28,Provinsi Banten,01,Kab. Lebak
+2026,20262802,28,Provinsi Banten,02,Kab. Pandeglang
+2026,20262803,28,Provinsi Banten,03,Kab. Serang
+2026,20262804,28,Provinsi Banten,04,Kab. Tangerang
+2026,20262805,28,Provinsi Banten,05,Kota Cilegon
+2026,20262806,28,Provinsi Banten,06,Kota Tangerang
+2026,20262807,28,Provinsi Banten,07,Kota Serang
+2026,20262808,28,Provinsi Banten,08,Kota Tangerang Selatan
+2026,202628--,28,Provinsi Banten,--,Semua pemda
+2026,20262900,29,Provinsi Bangka Belitung,00,Provinsi Bangka Belitung
+2026,20262901,29,Provinsi Bangka Belitung,01,Kab. Bangka
+2026,20262902,29,Provinsi Bangka Belitung,02,Kab. Belitung
+2026,20262903,29,Provinsi Bangka Belitung,03,Kota Pangkal Pinang
+2026,20262904,29,Provinsi Bangka Belitung,04,Kab. Bangka Selatan
+2026,20262905,29,Provinsi Bangka Belitung,05,Kab. Bangka Tengah
+2026,20262906,29,Provinsi Bangka Belitung,06,Kab. Bangka Barat
+2026,20262907,29,Provinsi Bangka Belitung,07,Kab. Belitung Timur
+2026,202629--,29,Provinsi Bangka Belitung,--,Semua pemda
+2026,20263000,30,Provinsi Gorontalo,00,Provinsi Gorontalo
+2026,20263001,30,Provinsi Gorontalo,01,Kab. Boalemo
+2026,20263002,30,Provinsi Gorontalo,02,Kab. Gorontalo
+2026,20263003,30,Provinsi Gorontalo,03,Kota Gorontalo
+2026,20263004,30,Provinsi Gorontalo,04,Kab. Pohuwato
+2026,20263005,30,Provinsi Gorontalo,05,Kab. Bone Bolango
+2026,20263006,30,Provinsi Gorontalo,06,Kab. Gorontalo Utara
+2026,202630--,30,Provinsi Gorontalo,--,Semua pemda
+2026,20263100,31,Provinsi Kepulauan Riau,00,Provinsi Kepulauan Riau
+2026,20263101,31,Provinsi Kepulauan Riau,01,Kab. Natuna
+2026,20263102,31,Provinsi Kepulauan Riau,02,Kab. Kepulauan Anambas
+2026,20263103,31,Provinsi Kepulauan Riau,03,Kab. Karimun
+2026,20263104,31,Provinsi Kepulauan Riau,04,Kota Batam
+2026,20263105,31,Provinsi Kepulauan Riau,05,Kota Tanjung Pinang
+2026,20263106,31,Provinsi Kepulauan Riau,06,Kab. Lingga
+2026,20263107,31,Provinsi Kepulauan Riau,07,Kab. Bintan
+2026,202631--,31,Provinsi Kepulauan Riau,--,Semua pemda
+2026,20263200,32,Provinsi Papua Barat,00,Provinsi Papua Barat
+2026,20263201,32,Provinsi Papua Barat,01,Kab. Fak Fak
+2026,20263202,32,Provinsi Papua Barat,02,Kab. Manokwari
+2026,20263207,32,Provinsi Papua Barat,07,Kab. Teluk Bintuni
+2026,20263208,32,Provinsi Papua Barat,08,Kab. Teluk Wondama
+2026,20263209,32,Provinsi Papua Barat,09,Kab. Kaimana
+2026,20263212,32,Provinsi Papua Barat,12,Kab. Manokwari Selatan
+2026,20263213,32,Provinsi Papua Barat,13,Kab. Pegunungan Arfak
+2026,202632--,32,Provinsi Papua Barat,--,Semua pemda
+2026,20263300,33,Provinsi Sulawesi Barat,00,Provinsi Sulawesi Barat
+2026,20263301,33,Provinsi Sulawesi Barat,01,Kab. Majene
+2026,20263302,33,Provinsi Sulawesi Barat,02,Kab. Mamuju
+2026,20263303,33,Provinsi Sulawesi Barat,03,Kab. Polewali Mandar
+2026,20263304,33,Provinsi Sulawesi Barat,04,Kab. Mamasa
+2026,20263305,33,Provinsi Sulawesi Barat,05,Kab. Pasangkayu
+2026,20263306,33,Provinsi Sulawesi Barat,06,Kab. Mamuju Tengah
+2026,202633--,33,Provinsi Sulawesi Barat,--,Semua pemda
+2026,20263400,34,Provinsi Kalimantan Utara,00,Provinsi Kalimantan Utara
+2026,20263401,34,Provinsi Kalimantan Utara,01,Kab. Bulungan
+2026,20263402,34,Provinsi Kalimantan Utara,02,Kab. Malinau
+2026,20263403,34,Provinsi Kalimantan Utara,03,Kab. Nunukan
+2026,20263404,34,Provinsi Kalimantan Utara,04,Kota Tarakan
+2026,20263405,34,Provinsi Kalimantan Utara,05,Kab. Tana Tidung
+2026,202634--,34,Provinsi Kalimantan Utara,--,Semua pemda
+2026,20263500,35,Provinsi Papua Selatan,00,Provinsi Papua Selatan
+2026,20263501,35,Provinsi Papua Selatan,01,Kab. Merauke
+2026,20263502,35,Provinsi Papua Selatan,02,Kab. Boven Digoel
+2026,20263503,35,Provinsi Papua Selatan,03,Kab. Mappi
+2026,20263504,35,Provinsi Papua Selatan,04,Kab. Asmat
+2026,202635--,35,Provinsi Papua Selatan,--,Semua pemda
+2026,20263600,36,Provinsi Papua Tengah,00,Provinsi Papua Tengah
+2026,20263601,36,Provinsi Papua Tengah,01,Kab. Mimika
+2026,20263602,36,Provinsi Papua Tengah,02,Kab. Nabire
+2026,20263603,36,Provinsi Papua Tengah,03,Kab. Paniai
+2026,20263604,36,Provinsi Papua Tengah,04,Kab. Puncak Jaya
+2026,20263605,36,Provinsi Papua Tengah,05,Kab. Dogiyai
+2026,20263606,36,Provinsi Papua Tengah,06,Kab. Puncak
+2026,20263607,36,Provinsi Papua Tengah,07,Kab. Intan Jaya
+2026,20263608,36,Provinsi Papua Tengah,08,Kab. Deiyai
+2026,202636--,36,Provinsi Papua Tengah,--,Semua pemda
+2026,20263700,37,Provinsi Papua Pegunungan,00,Provinsi Papua Pegunungan
+2026,20263701,37,Provinsi Papua Pegunungan,01,Kab. Jayawijaya
+2026,20263702,37,Provinsi Papua Pegunungan,02,Kab. Yahukimo
+2026,20263703,37,Provinsi Papua Pegunungan,03,Kab. Pegunungan Bintang
+2026,20263704,37,Provinsi Papua Pegunungan,04,Kab. Tolikara
+2026,20263705,37,Provinsi Papua Pegunungan,05,Kab. Mamberamo Tengah
+2026,20263706,37,Provinsi Papua Pegunungan,06,Kab. Yalimo
+2026,20263707,37,Provinsi Papua Pegunungan,07,Kab. Lanny Jaya
+2026,20263708,37,Provinsi Papua Pegunungan,08,Kab. Nduga
+2026,202637--,37,Provinsi Papua Pegunungan,--,Semua pemda
+2026,20263800,38,Provinsi Papua Barat Daya,00,Provinsi Papua Barat Daya
+2026,20263801,38,Provinsi Papua Barat Daya,01,Kab. Sorong
+2026,20263802,38,Provinsi Papua Barat Daya,02,Kota Sorong
+2026,20263803,38,Provinsi Papua Barat Daya,03,Kab. Raja Ampat
+2026,20263804,38,Provinsi Papua Barat Daya,04,Kab. Sorong Selatan
+2026,20263805,38,Provinsi Papua Barat Daya,05,Kab. Maybrat
+2026,20263806,38,Provinsi Papua Barat Daya,06,Kab. Tambrauw
+2026,202638--,38,Provinsi Papua Barat Daya,--,Semua pemda

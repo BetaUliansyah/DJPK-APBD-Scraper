@@ -1,0 +1,577 @@
+tahun,helper,kode_provinsi,nama_provinsi,kode_pemda,nama_pemda
+2022,20220100,01,Provinsi Aceh,00,Prov. Aceh
+2022,20220101,01,Provinsi Aceh,01,Kab. Aceh Barat
+2022,20220102,01,Provinsi Aceh,02,Kab. Aceh Besar
+2022,20220103,01,Provinsi Aceh,03,Kab. Aceh Selatan
+2022,20220104,01,Provinsi Aceh,04,Kab. Aceh Singkil
+2022,20220105,01,Provinsi Aceh,05,Kab. Aceh Tengah
+2022,20220106,01,Provinsi Aceh,06,Kab. Aceh Tenggara
+2022,20220107,01,Provinsi Aceh,07,Kab. Aceh Timur
+2022,20220108,01,Provinsi Aceh,08,Kab. Aceh Utara
+2022,20220109,01,Provinsi Aceh,09,Kab. Bireuen
+2022,20220110,01,Provinsi Aceh,10,Kab. Pidie
+2022,20220111,01,Provinsi Aceh,11,Kab. Simeulue
+2022,20220112,01,Provinsi Aceh,12,Kota Banda Aceh
+2022,20220113,01,Provinsi Aceh,13,Kota Sabang
+2022,20220114,01,Provinsi Aceh,14,Kota Langsa
+2022,20220115,01,Provinsi Aceh,15,Kota Lhokseumawe
+2022,20220116,01,Provinsi Aceh,16,Kab. Gayo Lues
+2022,20220117,01,Provinsi Aceh,17,Kab. Aceh Barat Daya
+2022,20220118,01,Provinsi Aceh,18,Kab. Aceh Jaya
+2022,20220119,01,Provinsi Aceh,19,Kab. Nagan Raya
+2022,20220120,01,Provinsi Aceh,20,Kab. Aceh Tamiang
+2022,20220121,01,Provinsi Aceh,21,Kab. Bener Meriah
+2022,20220122,01,Provinsi Aceh,22,Kab. Pidie Jaya
+2022,20220123,01,Provinsi Aceh,23,Kota Subulussalam
+2022,202201--,01,Provinsi Aceh,--,Semua pemda
+2022,20220200,02,Provinsi Sumatera Utara,00,Prov. Sumatera Utara
+2022,20220201,02,Provinsi Sumatera Utara,01,Kab. Asahan
+2022,20220202,02,Provinsi Sumatera Utara,02,Kab. Dairi
+2022,20220203,02,Provinsi Sumatera Utara,03,Kab. Deli Serdang
+2022,20220204,02,Provinsi Sumatera Utara,04,Kab. Karo
+2022,20220205,02,Provinsi Sumatera Utara,05,Kab. Labuhanbatu
+2022,20220206,02,Provinsi Sumatera Utara,06,Kab. Langkat
+2022,20220207,02,Provinsi Sumatera Utara,07,Kab. Mandailing Natal
+2022,20220208,02,Provinsi Sumatera Utara,08,Kab. Nias
+2022,20220209,02,Provinsi Sumatera Utara,09,Kab. Simalungun
+2022,20220210,02,Provinsi Sumatera Utara,10,Kab. Tapanuli Selatan
+2022,20220211,02,Provinsi Sumatera Utara,11,Kab. Tapanuli Tengah
+2022,20220212,02,Provinsi Sumatera Utara,12,Kab. Tapanuli Utara
+2022,20220213,02,Provinsi Sumatera Utara,13,Kab. Toba Samosir
+2022,20220214,02,Provinsi Sumatera Utara,14,Kota Binjai
+2022,20220215,02,Provinsi Sumatera Utara,15,Kota Medan
+2022,20220216,02,Provinsi Sumatera Utara,16,Kota Pematang Siantar
+2022,20220217,02,Provinsi Sumatera Utara,17,Kota Sibolga
+2022,20220218,02,Provinsi Sumatera Utara,18,Kota Tanjung Balai
+2022,20220219,02,Provinsi Sumatera Utara,19,Kota Tebing Tinggi
+2022,20220220,02,Provinsi Sumatera Utara,20,Kota Padang Sidempuan
+2022,20220221,02,Provinsi Sumatera Utara,21,Kab. Pakpak Bharat
+2022,20220222,02,Provinsi Sumatera Utara,22,Kab. Nias Selatan
+2022,20220223,02,Provinsi Sumatera Utara,23,Kab. Humbang Hasundutan
+2022,20220224,02,Provinsi Sumatera Utara,24,Kab. Serdang Bedagai
+2022,20220225,02,Provinsi Sumatera Utara,25,Kab. Samosir
+2022,20220226,02,Provinsi Sumatera Utara,26,Kab. Batu Bara
+2022,20220227,02,Provinsi Sumatera Utara,27,Kab. Padang Lawas
+2022,20220228,02,Provinsi Sumatera Utara,28,Kab. Padang Lawas Utara
+2022,20220229,02,Provinsi Sumatera Utara,29,Kab. Labuhanbatu Selatan
+2022,20220230,02,Provinsi Sumatera Utara,30,Kab. Labuhanbatu Utara
+2022,20220231,02,Provinsi Sumatera Utara,31,Kab. Nias Utara
+2022,20220232,02,Provinsi Sumatera Utara,32,Kab. Nias Barat
+2022,20220233,02,Provinsi Sumatera Utara,33,Kota Gunungsitoli
+2022,202202--,02,Provinsi Sumatera Utara,--,Semua pemda
+2022,20220300,03,Provinsi Sumatera Barat,00,Prov. Sumatera Barat
+2022,20220301,03,Provinsi Sumatera Barat,01,Kab. Limapuluh Kota
+2022,20220302,03,Provinsi Sumatera Barat,02,Kab. Agam
+2022,20220303,03,Provinsi Sumatera Barat,03,Kab. Kepulauan Mentawai
+2022,20220304,03,Provinsi Sumatera Barat,04,Kab. Padang Pariaman
+2022,20220305,03,Provinsi Sumatera Barat,05,Kab. Pasaman
+2022,20220306,03,Provinsi Sumatera Barat,06,Kab. Pesisir Selatan
+2022,20220307,03,Provinsi Sumatera Barat,07,Kab. Sijunjung
+2022,20220308,03,Provinsi Sumatera Barat,08,Kab. Solok
+2022,20220309,03,Provinsi Sumatera Barat,09,Kab. Tanah Datar
+2022,20220310,03,Provinsi Sumatera Barat,10,Kota Bukit Tinggi
+2022,20220311,03,Provinsi Sumatera Barat,11,Kota Padang Panjang
+2022,20220312,03,Provinsi Sumatera Barat,12,Kota Padang
+2022,20220313,03,Provinsi Sumatera Barat,13,Kota Payakumbuh
+2022,20220314,03,Provinsi Sumatera Barat,14,Kota Sawahlunto
+2022,20220315,03,Provinsi Sumatera Barat,15,Kota Solok
+2022,20220316,03,Provinsi Sumatera Barat,16,Kota Pariaman
+2022,20220317,03,Provinsi Sumatera Barat,17,Kab. Pasaman Barat
+2022,20220318,03,Provinsi Sumatera Barat,18,Kab. Dharmasraya
+2022,20220319,03,Provinsi Sumatera Barat,19,Kab. Solok Selatan
+2022,202203--,03,Provinsi Sumatera Barat,--,Semua pemda
+2022,20220400,04,Provinsi Riau,00,Prov. Riau
+2022,20220401,04,Provinsi Riau,01,Kab. Bengkalis
+2022,20220402,04,Provinsi Riau,02,Kab. Indragiri Hilir
+2022,20220403,04,Provinsi Riau,03,Kab. Indragiri Hulu
+2022,20220404,04,Provinsi Riau,04,Kab. Kampar
+2022,20220405,04,Provinsi Riau,05,Kab. Kuantan Singingi
+2022,20220406,04,Provinsi Riau,06,Kab. Pelalawan
+2022,20220407,04,Provinsi Riau,07,Kab. Rokan Hilir
+2022,20220408,04,Provinsi Riau,08,Kab. Rokan Hulu
+2022,20220409,04,Provinsi Riau,09,Kab. Siak
+2022,20220410,04,Provinsi Riau,10,Kota Dumai
+2022,20220411,04,Provinsi Riau,11,Kota Pekanbaru
+2022,20220412,04,Provinsi Riau,12,Kab. Kepulauan Meranti
+2022,202204--,04,Provinsi Riau,--,Semua pemda
+2022,20220500,05,Provinsi Jambi,00,Prov. Jambi
+2022,20220501,05,Provinsi Jambi,01,Kab. Batang Hari
+2022,20220502,05,Provinsi Jambi,02,Kab. Bungo
+2022,20220503,05,Provinsi Jambi,03,Kab. Kerinci
+2022,20220504,05,Provinsi Jambi,04,Kab. Merangin
+2022,20220505,05,Provinsi Jambi,05,Kab. Muaro Jambi
+2022,20220506,05,Provinsi Jambi,06,Kab. Sarolangun
+2022,20220507,05,Provinsi Jambi,07,Kab. Tanjung Jabung Barat
+2022,20220508,05,Provinsi Jambi,08,Kab. Tanjung Jabung Timur
+2022,20220509,05,Provinsi Jambi,09,Kab. Tebo
+2022,20220510,05,Provinsi Jambi,10,Kota Jambi
+2022,20220511,05,Provinsi Jambi,11,Kota Sungai Penuh
+2022,202205--,05,Provinsi Jambi,--,Semua pemda
+2022,20220600,06,Provinsi Sumatera Selatan,00,Prov. Sumatera Selatan
+2022,20220601,06,Provinsi Sumatera Selatan,01,Kab. Lahat
+2022,20220602,06,Provinsi Sumatera Selatan,02,Kab. Musi Banyuasin
+2022,20220603,06,Provinsi Sumatera Selatan,03,Kab. Musi Rawas
+2022,20220604,06,Provinsi Sumatera Selatan,04,Kab. Muara Enim
+2022,20220605,06,Provinsi Sumatera Selatan,05,Kab. Ogan Komering Ilir
+2022,20220606,06,Provinsi Sumatera Selatan,06,Kab. Ogan Komering Ulu
+2022,20220607,06,Provinsi Sumatera Selatan,07,Kota Palembang
+2022,20220608,06,Provinsi Sumatera Selatan,08,Kota Prabumulih
+2022,20220609,06,Provinsi Sumatera Selatan,09,Kota Pagar Alam
+2022,20220610,06,Provinsi Sumatera Selatan,10,Kota Lubuk Linggau
+2022,20220611,06,Provinsi Sumatera Selatan,11,Kab. Banyuasin
+2022,20220612,06,Provinsi Sumatera Selatan,12,Kab. Ogan Ilir
+2022,20220613,06,Provinsi Sumatera Selatan,13,Kab. OKU Timur
+2022,20220614,06,Provinsi Sumatera Selatan,14,Kab. OKU Selatan
+2022,20220615,06,Provinsi Sumatera Selatan,15,Kab. Empat Lawang
+2022,20220616,06,Provinsi Sumatera Selatan,16,Kab. Penukal Abab Lematang Ilir
+2022,20220617,06,Provinsi Sumatera Selatan,17,Kab. Musi Rawas Utara
+2022,202206--,06,Provinsi Sumatera Selatan,--,Semua pemda
+2022,20220700,07,Provinsi Bengkulu,00,Prov. Bengkulu
+2022,20220701,07,Provinsi Bengkulu,01,Kab. Bengkulu Selatan
+2022,20220702,07,Provinsi Bengkulu,02,Kab. Bengkulu Utara
+2022,20220703,07,Provinsi Bengkulu,03,Kab. Rejang Lebong
+2022,20220704,07,Provinsi Bengkulu,04,Kota Bengkulu
+2022,20220705,07,Provinsi Bengkulu,05,Kab. Kaur
+2022,20220706,07,Provinsi Bengkulu,06,Kab. Seluma
+2022,20220707,07,Provinsi Bengkulu,07,Kab. Mukomuko
+2022,20220708,07,Provinsi Bengkulu,08,Kab. Lebong
+2022,20220709,07,Provinsi Bengkulu,09,Kab. Kepahiang
+2022,20220710,07,Provinsi Bengkulu,10,Kab. Bengkulu Tengah
+2022,202207--,07,Provinsi Bengkulu,--,Semua pemda
+2022,20220800,08,Provinsi Lampung,00,Prov. Lampung
+2022,20220801,08,Provinsi Lampung,01,Kab. Lampung Barat
+2022,20220802,08,Provinsi Lampung,02,Kab. Lampung Selatan
+2022,20220803,08,Provinsi Lampung,03,Kab. Lampung Tengah
+2022,20220804,08,Provinsi Lampung,04,Kab. Lampung Utara
+2022,20220805,08,Provinsi Lampung,05,Kab. Lampung Timur
+2022,20220806,08,Provinsi Lampung,06,Kab. Tanggamus
+2022,20220807,08,Provinsi Lampung,07,Kab. Tulang Bawang
+2022,20220808,08,Provinsi Lampung,08,Kab. Way Kanan
+2022,20220809,08,Provinsi Lampung,09,Kota Bandar Lampung
+2022,20220810,08,Provinsi Lampung,10,Kota Metro
+2022,20220811,08,Provinsi Lampung,11,Kab. Pesawaran
+2022,20220812,08,Provinsi Lampung,12,Kab. Pringsewu
+2022,20220813,08,Provinsi Lampung,13,Kab. Mesuji
+2022,20220814,08,Provinsi Lampung,14,Kab. Tulang Bawang Barat
+2022,20220815,08,Provinsi Lampung,15,Kab. Pesisir Barat
+2022,202208--,08,Provinsi Lampung,--,Semua pemda
+2022,20220900,09,Provinsi DKI Jakarta,00,Prov. DKI Jakarta
+2022,202209--,09,Provinsi DKI Jakarta,--,Semua pemda
+2022,20221000,10,Provinsi Jawa Barat,00,Prov. Jawa Barat
+2022,20221001,10,Provinsi Jawa Barat,01,Kab. Bandung
+2022,20221002,10,Provinsi Jawa Barat,02,Kab. Bekasi
+2022,20221003,10,Provinsi Jawa Barat,03,Kab. Bogor
+2022,20221004,10,Provinsi Jawa Barat,04,Kab. Ciamis
+2022,20221005,10,Provinsi Jawa Barat,05,Kab. Cianjur
+2022,20221006,10,Provinsi Jawa Barat,06,Kab. Cirebon
+2022,20221007,10,Provinsi Jawa Barat,07,Kab. Garut
+2022,20221008,10,Provinsi Jawa Barat,08,Kab. Indramayu
+2022,20221009,10,Provinsi Jawa Barat,09,Kab. Karawang
+2022,20221010,10,Provinsi Jawa Barat,10,Kab. Kuningan
+2022,20221011,10,Provinsi Jawa Barat,11,Kab. Majalengka
+2022,20221012,10,Provinsi Jawa Barat,12,Kab. Purwakarta
+2022,20221013,10,Provinsi Jawa Barat,13,Kab. Subang
+2022,20221014,10,Provinsi Jawa Barat,14,Kab. Sukabumi
+2022,20221015,10,Provinsi Jawa Barat,15,Kab. Sumedang
+2022,20221016,10,Provinsi Jawa Barat,16,Kab. Tasikmalaya
+2022,20221017,10,Provinsi Jawa Barat,17,Kota Bandung
+2022,20221018,10,Provinsi Jawa Barat,18,Kota Bekasi
+2022,20221019,10,Provinsi Jawa Barat,19,Kota Bogor
+2022,20221020,10,Provinsi Jawa Barat,20,Kota Cirebon
+2022,20221021,10,Provinsi Jawa Barat,21,Kota Depok
+2022,20221022,10,Provinsi Jawa Barat,22,Kota Sukabumi
+2022,20221023,10,Provinsi Jawa Barat,23,Kota Tasikmalaya
+2022,20221024,10,Provinsi Jawa Barat,24,Kota Cimahi
+2022,20221025,10,Provinsi Jawa Barat,25,Kota Banjar
+2022,20221026,10,Provinsi Jawa Barat,26,Kab. Bandung Barat
+2022,20221027,10,Provinsi Jawa Barat,27,Kab. Pangandaran
+2022,202210--,10,Provinsi Jawa Barat,--,Semua pemda
+2022,20221100,11,Provinsi Jawa Tengah,00,Prov. Jawa Tengah
+2022,20221101,11,Provinsi Jawa Tengah,01,Kab. Banjarnegara
+2022,20221102,11,Provinsi Jawa Tengah,02,Kab. Banyumas
+2022,20221103,11,Provinsi Jawa Tengah,03,Kab. Batang
+2022,20221104,11,Provinsi Jawa Tengah,04,Kab. Blora
+2022,20221105,11,Provinsi Jawa Tengah,05,Kab. Boyolali
+2022,20221106,11,Provinsi Jawa Tengah,06,Kab. Brebes
+2022,20221107,11,Provinsi Jawa Tengah,07,Kab. Cilacap
+2022,20221108,11,Provinsi Jawa Tengah,08,Kab. Demak
+2022,20221109,11,Provinsi Jawa Tengah,09,Kab. Grobogan
+2022,20221110,11,Provinsi Jawa Tengah,10,Kab. Jepara
+2022,20221111,11,Provinsi Jawa Tengah,11,Kab. Karanganyar
+2022,20221112,11,Provinsi Jawa Tengah,12,Kab. Kebumen
+2022,20221113,11,Provinsi Jawa Tengah,13,Kab. Kendal
+2022,20221114,11,Provinsi Jawa Tengah,14,Kab. Klaten
+2022,20221115,11,Provinsi Jawa Tengah,15,Kab. Kudus
+2022,20221116,11,Provinsi Jawa Tengah,16,Kab. Magelang
+2022,20221117,11,Provinsi Jawa Tengah,17,Kab. Pati
+2022,20221118,11,Provinsi Jawa Tengah,18,Kab. Pekalongan
+2022,20221119,11,Provinsi Jawa Tengah,19,Kab. Pemalang
+2022,20221120,11,Provinsi Jawa Tengah,20,Kab. Purbalingga
+2022,20221121,11,Provinsi Jawa Tengah,21,Kab. Purworejo
+2022,20221122,11,Provinsi Jawa Tengah,22,Kab. Rembang
+2022,20221123,11,Provinsi Jawa Tengah,23,Kab. Semarang
+2022,20221124,11,Provinsi Jawa Tengah,24,Kab. Sragen
+2022,20221125,11,Provinsi Jawa Tengah,25,Kab. Sukoharjo
+2022,20221126,11,Provinsi Jawa Tengah,26,Kab. Tegal
+2022,20221127,11,Provinsi Jawa Tengah,27,Kab. Temanggung
+2022,20221128,11,Provinsi Jawa Tengah,28,Kab. Wonogiri
+2022,20221129,11,Provinsi Jawa Tengah,29,Kab. Wonosobo
+2022,20221130,11,Provinsi Jawa Tengah,30,Kota Magelang
+2022,20221131,11,Provinsi Jawa Tengah,31,Kota Pekalongan
+2022,20221132,11,Provinsi Jawa Tengah,32,Kota Salatiga
+2022,20221133,11,Provinsi Jawa Tengah,33,Kota Semarang
+2022,20221134,11,Provinsi Jawa Tengah,34,Kota Surakarta
+2022,20221135,11,Provinsi Jawa Tengah,35,Kota Tegal
+2022,202211--,11,Provinsi Jawa Tengah,--,Semua pemda
+2022,20221200,12,Provinsi DI Yogyakarta,00,Prov. DI Yogyakarta
+2022,20221201,12,Provinsi DI Yogyakarta,01,Kab. Bantul
+2022,20221202,12,Provinsi DI Yogyakarta,02,Kab. Gunung Kidul
+2022,20221203,12,Provinsi DI Yogyakarta,03,Kab. Kulon Progo
+2022,20221204,12,Provinsi DI Yogyakarta,04,Kab. Sleman
+2022,20221205,12,Provinsi DI Yogyakarta,05,Kota Yogyakarta
+2022,202212--,12,Provinsi DI Yogyakarta,--,Semua pemda
+2022,20221300,13,Provinsi Jawa Timur,00,Prov. Jawa Timur
+2022,20221301,13,Provinsi Jawa Timur,01,Kab. Bangkalan
+2022,20221302,13,Provinsi Jawa Timur,02,Kab. Banyuwangi
+2022,20221303,13,Provinsi Jawa Timur,03,Kab. Blitar
+2022,20221304,13,Provinsi Jawa Timur,04,Kab. Bojonegoro
+2022,20221305,13,Provinsi Jawa Timur,05,Kab. Bondowoso
+2022,20221306,13,Provinsi Jawa Timur,06,Kab. Gresik
+2022,20221307,13,Provinsi Jawa Timur,07,Kab. Jember
+2022,20221308,13,Provinsi Jawa Timur,08,Kab. Jombang
+2022,20221309,13,Provinsi Jawa Timur,09,Kab. Kediri
+2022,20221310,13,Provinsi Jawa Timur,10,Kab. Lamongan
+2022,20221311,13,Provinsi Jawa Timur,11,Kab. Lumajang
+2022,20221312,13,Provinsi Jawa Timur,12,Kab. Madiun
+2022,20221313,13,Provinsi Jawa Timur,13,Kab. Magetan
+2022,20221314,13,Provinsi Jawa Timur,14,Kab. Malang
+2022,20221315,13,Provinsi Jawa Timur,15,Kab. Mojokerto
+2022,20221316,13,Provinsi Jawa Timur,16,Kab. Nganjuk
+2022,20221317,13,Provinsi Jawa Timur,17,Kab. Ngawi
+2022,20221318,13,Provinsi Jawa Timur,18,Kab. Pacitan
+2022,20221319,13,Provinsi Jawa Timur,19,Kab. Pamekasan
+2022,20221320,13,Provinsi Jawa Timur,20,Kab. Pasuruan
+2022,20221321,13,Provinsi Jawa Timur,21,Kab. Ponorogo
+2022,20221322,13,Provinsi Jawa Timur,22,Kab. Probolinggo
+2022,20221323,13,Provinsi Jawa Timur,23,Kab. Sampang
+2022,20221324,13,Provinsi Jawa Timur,24,Kab. Sidoarjo
+2022,20221325,13,Provinsi Jawa Timur,25,Kab. Situbondo
+2022,20221326,13,Provinsi Jawa Timur,26,Kab. Sumenep
+2022,20221327,13,Provinsi Jawa Timur,27,Kab. Trenggalek
+2022,20221328,13,Provinsi Jawa Timur,28,Kab. Tuban
+2022,20221329,13,Provinsi Jawa Timur,29,Kab. Tulungagung
+2022,20221330,13,Provinsi Jawa Timur,30,Kota Blitar
+2022,20221331,13,Provinsi Jawa Timur,31,Kota Kediri
+2022,20221332,13,Provinsi Jawa Timur,32,Kota Madiun
+2022,20221333,13,Provinsi Jawa Timur,33,Kota Malang
+2022,20221334,13,Provinsi Jawa Timur,34,Kota Mojokerto
+2022,20221335,13,Provinsi Jawa Timur,35,Kota Pasuruan
+2022,20221336,13,Provinsi Jawa Timur,36,Kota Probolinggo
+2022,20221337,13,Provinsi Jawa Timur,37,Kota Surabaya
+2022,20221338,13,Provinsi Jawa Timur,38,Kota Batu
+2022,202213--,13,Provinsi Jawa Timur,--,Semua pemda
+2022,20221400,14,Provinsi Kalimantan Barat,00,Prov. Kalimantan Barat
+2022,20221401,14,Provinsi Kalimantan Barat,01,Kab. Bengkayang
+2022,20221402,14,Provinsi Kalimantan Barat,02,Kab. Landak
+2022,20221403,14,Provinsi Kalimantan Barat,03,Kab. Kapuas Hulu
+2022,20221404,14,Provinsi Kalimantan Barat,04,Kab. Ketapang
+2022,20221405,14,Provinsi Kalimantan Barat,05,Kab. Mempawah
+2022,20221406,14,Provinsi Kalimantan Barat,06,Kab. Sambas
+2022,20221407,14,Provinsi Kalimantan Barat,07,Kab. Sanggau
+2022,20221408,14,Provinsi Kalimantan Barat,08,Kab. Sintang
+2022,20221409,14,Provinsi Kalimantan Barat,09,Kota Pontianak
+2022,20221410,14,Provinsi Kalimantan Barat,10,Kota Singkawang
+2022,20221411,14,Provinsi Kalimantan Barat,11,Kab. Sekadau
+2022,20221412,14,Provinsi Kalimantan Barat,12,Kab. Melawi
+2022,20221413,14,Provinsi Kalimantan Barat,13,Kab. Kayong Utara
+2022,20221414,14,Provinsi Kalimantan Barat,14,Kab. Kubu Raya
+2022,202214--,14,Provinsi Kalimantan Barat,--,Semua pemda
+2022,20221500,15,Provinsi Kalimantan Tengah,00,Prov. Kalimantan Tengah
+2022,20221501,15,Provinsi Kalimantan Tengah,01,Kab. Barito Selatan
+2022,20221502,15,Provinsi Kalimantan Tengah,02,Kab. Barito Utara
+2022,20221503,15,Provinsi Kalimantan Tengah,03,Kab. Kapuas
+2022,20221504,15,Provinsi Kalimantan Tengah,04,Kab. Kotawaringin Barat
+2022,20221505,15,Provinsi Kalimantan Tengah,05,Kab. Kotawaringin Timur
+2022,20221506,15,Provinsi Kalimantan Tengah,06,Kota Palangkaraya
+2022,20221507,15,Provinsi Kalimantan Tengah,07,Kab. Katingan
+2022,20221508,15,Provinsi Kalimantan Tengah,08,Kab. Seruyan
+2022,20221509,15,Provinsi Kalimantan Tengah,09,Kab. Sukamara
+2022,20221510,15,Provinsi Kalimantan Tengah,10,Kab. Lamandau
+2022,20221511,15,Provinsi Kalimantan Tengah,11,Kab. Gunung Mas
+2022,20221512,15,Provinsi Kalimantan Tengah,12,Kab. Pulang Pisau
+2022,20221513,15,Provinsi Kalimantan Tengah,13,Kab. Murung Raya
+2022,20221514,15,Provinsi Kalimantan Tengah,14,Kab. Barito Timur
+2022,202215--,15,Provinsi Kalimantan Tengah,--,Semua pemda
+2022,20221600,16,Provinsi Kalimantan Selatan,00,Prov. Kalimantan Selatan
+2022,20221601,16,Provinsi Kalimantan Selatan,01,Kab. Banjar
+2022,20221602,16,Provinsi Kalimantan Selatan,02,Kab. Barito Kuala
+2022,20221603,16,Provinsi Kalimantan Selatan,03,Kab. Hulu Sungai Selatan
+2022,20221604,16,Provinsi Kalimantan Selatan,04,Kab. Hulu Sungai Tengah
+2022,20221605,16,Provinsi Kalimantan Selatan,05,Kab. Hulu Sungai Utara
+2022,20221606,16,Provinsi Kalimantan Selatan,06,Kab. Kotabaru
+2022,20221607,16,Provinsi Kalimantan Selatan,07,Kab. Tabalong
+2022,20221608,16,Provinsi Kalimantan Selatan,08,Kab. Tanah Laut
+2022,20221609,16,Provinsi Kalimantan Selatan,09,Kab. Tapin
+2022,20221610,16,Provinsi Kalimantan Selatan,10,Kota Banjarbaru
+2022,20221611,16,Provinsi Kalimantan Selatan,11,Kota Banjarmasin
+2022,20221612,16,Provinsi Kalimantan Selatan,12,Kab. Balangan
+2022,20221613,16,Provinsi Kalimantan Selatan,13,Kab. Tanah Bumbu
+2022,202216--,16,Provinsi Kalimantan Selatan,--,Semua pemda
+2022,20221700,17,Provinsi Kalimantan Timur,00,Prov. Kalimantan Timur
+2022,20221701,17,Provinsi Kalimantan Timur,01,Kab. Berau
+2022,20221703,17,Provinsi Kalimantan Timur,03,Kab. Kutai Kartanegara
+2022,20221704,17,Provinsi Kalimantan Timur,04,Kab. Kutai Barat
+2022,20221705,17,Provinsi Kalimantan Timur,05,Kab. Kutai Timur
+2022,20221708,17,Provinsi Kalimantan Timur,08,Kab. Paser
+2022,20221709,17,Provinsi Kalimantan Timur,09,Kota Balikpapan
+2022,20221710,17,Provinsi Kalimantan Timur,10,Kota Bontang
+2022,20221711,17,Provinsi Kalimantan Timur,11,Kota Samarinda
+2022,20221713,17,Provinsi Kalimantan Timur,13,Kab. Penajam Paser Utara
+2022,20221715,17,Provinsi Kalimantan Timur,15,Kab. Mahakam Ulu
+2022,202217--,17,Provinsi Kalimantan Timur,--,Semua pemda
+2022,20221800,18,Provinsi Sulawesi Utara,00,Prov. Sulawesi Utara
+2022,20221801,18,Provinsi Sulawesi Utara,01,Kab. Bolaang Mongondow
+2022,20221802,18,Provinsi Sulawesi Utara,02,Kab. Minahasa
+2022,20221803,18,Provinsi Sulawesi Utara,03,Kab. Kepulauan Sangihe
+2022,20221804,18,Provinsi Sulawesi Utara,04,Kota Bitung
+2022,20221805,18,Provinsi Sulawesi Utara,05,Kota Manado
+2022,20221806,18,Provinsi Sulawesi Utara,06,Kab. Kepulauan Talaud
+2022,20221807,18,Provinsi Sulawesi Utara,07,Kab. Minahasa Selatan
+2022,20221808,18,Provinsi Sulawesi Utara,08,Kota Tomohon
+2022,20221809,18,Provinsi Sulawesi Utara,09,Kab. Minahasa Utara
+2022,20221810,18,Provinsi Sulawesi Utara,10,Kab. Kep. Siau Tagulandang Biaro
+2022,20221811,18,Provinsi Sulawesi Utara,11,Kota Kotamobagu
+2022,20221812,18,Provinsi Sulawesi Utara,12,Kab. Bolaang Mongondow Utara
+2022,20221813,18,Provinsi Sulawesi Utara,13,Kab. Minahasa Tenggara
+2022,20221814,18,Provinsi Sulawesi Utara,14,Kab. Bolaang Mongondow Timur
+2022,20221815,18,Provinsi Sulawesi Utara,15,Kab. Bolaang Mongondow Selatan
+2022,202218--,18,Provinsi Sulawesi Utara,--,Semua pemda
+2022,20221900,19,Provinsi Sulawesi Tengah,00,Prov. Sulawesi Tengah
+2022,20221901,19,Provinsi Sulawesi Tengah,01,Kab. Banggai
+2022,20221902,19,Provinsi Sulawesi Tengah,02,Kab. Banggai Kepulauan
+2022,20221903,19,Provinsi Sulawesi Tengah,03,Kab. Buol
+2022,20221904,19,Provinsi Sulawesi Tengah,04,Kab. Toli-Toli
+2022,20221905,19,Provinsi Sulawesi Tengah,05,Kab. Donggala
+2022,20221906,19,Provinsi Sulawesi Tengah,06,Kab. Morowali
+2022,20221907,19,Provinsi Sulawesi Tengah,07,Kab. Poso
+2022,20221908,19,Provinsi Sulawesi Tengah,08,Kota Palu
+2022,20221909,19,Provinsi Sulawesi Tengah,09,Kab. Parigi Moutong
+2022,20221910,19,Provinsi Sulawesi Tengah,10,Kab. Tojo Una Una
+2022,20221911,19,Provinsi Sulawesi Tengah,11,Kab. Sigi
+2022,20221912,19,Provinsi Sulawesi Tengah,12,Kab. Banggai Laut
+2022,20221913,19,Provinsi Sulawesi Tengah,13,Kab. Morowali Utara
+2022,202219--,19,Provinsi Sulawesi Tengah,--,Semua pemda
+2022,20222000,20,Provinsi Sulawesi Selatan,00,Prov. Sulawesi Selatan
+2022,20222001,20,Provinsi Sulawesi Selatan,01,Kab. Bantaeng
+2022,20222002,20,Provinsi Sulawesi Selatan,02,Kab. Barru
+2022,20222003,20,Provinsi Sulawesi Selatan,03,Kab. Bone
+2022,20222004,20,Provinsi Sulawesi Selatan,04,Kab. Bulukumba
+2022,20222005,20,Provinsi Sulawesi Selatan,05,Kab. Enrekang
+2022,20222006,20,Provinsi Sulawesi Selatan,06,Kab. Gowa
+2022,20222007,20,Provinsi Sulawesi Selatan,07,Kab. Jeneponto
+2022,20222008,20,Provinsi Sulawesi Selatan,08,Kab. Luwu
+2022,20222009,20,Provinsi Sulawesi Selatan,09,Kab. Luwu Utara
+2022,20222010,20,Provinsi Sulawesi Selatan,10,Kab. Maros
+2022,20222011,20,Provinsi Sulawesi Selatan,11,Kab. Pangkajene Kepulauan
+2022,20222012,20,Provinsi Sulawesi Selatan,12,Kota Palopo
+2022,20222013,20,Provinsi Sulawesi Selatan,13,Kab. Luwu Timur
+2022,20222014,20,Provinsi Sulawesi Selatan,14,Kab. Pinrang
+2022,20222015,20,Provinsi Sulawesi Selatan,15,Kab. Sinjai
+2022,20222016,20,Provinsi Sulawesi Selatan,16,Kab. Kepulauan Selayar
+2022,20222017,20,Provinsi Sulawesi Selatan,17,Kab. Sidenreng Rappang
+2022,20222019,20,Provinsi Sulawesi Selatan,19,Kab. Soppeng
+2022,20222020,20,Provinsi Sulawesi Selatan,20,Kab. Takalar
+2022,20222021,20,Provinsi Sulawesi Selatan,21,Kab. Tana Toraja
+2022,20222022,20,Provinsi Sulawesi Selatan,22,Kab. Wajo
+2022,20222023,20,Provinsi Sulawesi Selatan,23,Kota Pare-pare
+2022,20222024,20,Provinsi Sulawesi Selatan,24,Kota Makassar
+2022,20222025,20,Provinsi Sulawesi Selatan,25,Kab. Toraja Utara
+2022,202220--,20,Provinsi Sulawesi Selatan,--,Semua pemda
+2022,20222100,21,Provinsi Sulawesi Tenggara,00,Prov. Sulawesi Tenggara
+2022,20222101,21,Provinsi Sulawesi Tenggara,01,Kab. Buton
+2022,20222102,21,Provinsi Sulawesi Tenggara,02,Kab. Konawe
+2022,20222103,21,Provinsi Sulawesi Tenggara,03,Kab. Kolaka
+2022,20222104,21,Provinsi Sulawesi Tenggara,04,Kab. Muna
+2022,20222105,21,Provinsi Sulawesi Tenggara,05,Kota Kendari
+2022,20222106,21,Provinsi Sulawesi Tenggara,06,Kota Bau-bau
+2022,20222107,21,Provinsi Sulawesi Tenggara,07,Kab. Konawe Selatan
+2022,20222108,21,Provinsi Sulawesi Tenggara,08,Kab. Bombana
+2022,20222109,21,Provinsi Sulawesi Tenggara,09,Kab. Wakatobi
+2022,20222110,21,Provinsi Sulawesi Tenggara,10,Kab. Kolaka Utara
+2022,20222111,21,Provinsi Sulawesi Tenggara,11,Kab. Konawe Utara
+2022,20222112,21,Provinsi Sulawesi Tenggara,12,Kab. Buton Utara
+2022,20222113,21,Provinsi Sulawesi Tenggara,13,Kab. Konawe Kepulauan
+2022,20222114,21,Provinsi Sulawesi Tenggara,14,Kab. Kolaka Timur
+2022,20222115,21,Provinsi Sulawesi Tenggara,15,Kab. Muna Barat
+2022,20222116,21,Provinsi Sulawesi Tenggara,16,Kab. Buton Tengah
+2022,20222117,21,Provinsi Sulawesi Tenggara,17,Kab. Buton Selatan
+2022,202221--,21,Provinsi Sulawesi Tenggara,--,Semua pemda
+2022,20222200,22,Provinsi Bali,00,Prov. Bali
+2022,20222201,22,Provinsi Bali,01,Kab. Badung
+2022,20222202,22,Provinsi Bali,02,Kab. Bangli
+2022,20222203,22,Provinsi Bali,03,Kab. Buleleng
+2022,20222204,22,Provinsi Bali,04,Kab. Gianyar
+2022,20222205,22,Provinsi Bali,05,Kab. Jembrana
+2022,20222206,22,Provinsi Bali,06,Kab. Karangasem
+2022,20222207,22,Provinsi Bali,07,Kab. Klungkung
+2022,20222208,22,Provinsi Bali,08,Kab. Tabanan
+2022,20222209,22,Provinsi Bali,09,Kota Denpasar
+2022,202222--,22,Provinsi Bali,--,Semua pemda
+2022,20222300,23,Provinsi Nusa Tenggara Barat,00,Prov. Nusa Tenggara Barat
+2022,20222301,23,Provinsi Nusa Tenggara Barat,01,Kab. Bima
+2022,20222302,23,Provinsi Nusa Tenggara Barat,02,Kab. Dompu
+2022,20222303,23,Provinsi Nusa Tenggara Barat,03,Kab. Lombok Barat
+2022,20222304,23,Provinsi Nusa Tenggara Barat,04,Kab. Lombok Tengah
+2022,20222305,23,Provinsi Nusa Tenggara Barat,05,Kab. Lombok Timur
+2022,20222306,23,Provinsi Nusa Tenggara Barat,06,Kab. Sumbawa
+2022,20222307,23,Provinsi Nusa Tenggara Barat,07,Kota Mataram
+2022,20222308,23,Provinsi Nusa Tenggara Barat,08,Kota Bima
+2022,20222309,23,Provinsi Nusa Tenggara Barat,09,Kab. Sumbawa Barat
+2022,20222310,23,Provinsi Nusa Tenggara Barat,10,Kab. Lombok Utara
+2022,202223--,23,Provinsi Nusa Tenggara Barat,--,Semua pemda
+2022,20222400,24,Provinsi Nusa Tenggara Timur,00,Prov. Nusa Tenggara Timur
+2022,20222401,24,Provinsi Nusa Tenggara Timur,01,Kab. Alor
+2022,20222402,24,Provinsi Nusa Tenggara Timur,02,Kab. Belu
+2022,20222403,24,Provinsi Nusa Tenggara Timur,03,Kab. Ende
+2022,20222404,24,Provinsi Nusa Tenggara Timur,04,Kab. Flores Timur
+2022,20222405,24,Provinsi Nusa Tenggara Timur,05,Kab. Kupang
+2022,20222406,24,Provinsi Nusa Tenggara Timur,06,Kab. Lembata
+2022,20222407,24,Provinsi Nusa Tenggara Timur,07,Kab. Manggarai
+2022,20222408,24,Provinsi Nusa Tenggara Timur,08,Kab. Ngada
+2022,20222409,24,Provinsi Nusa Tenggara Timur,09,Kab. Sikka
+2022,20222410,24,Provinsi Nusa Tenggara Timur,10,Kab. Sumba Barat
+2022,20222411,24,Provinsi Nusa Tenggara Timur,11,Kab. Sumba Timur
+2022,20222412,24,Provinsi Nusa Tenggara Timur,12,Kab. Timor Tengah Selatan
+2022,20222413,24,Provinsi Nusa Tenggara Timur,13,Kab. Timor Tengah Utara
+2022,20222414,24,Provinsi Nusa Tenggara Timur,14,Kota Kupang
+2022,20222415,24,Provinsi Nusa Tenggara Timur,15,Kab. Rote Ndao
+2022,20222416,24,Provinsi Nusa Tenggara Timur,16,Kab. Manggarai Barat
+2022,20222417,24,Provinsi Nusa Tenggara Timur,17,Kab. Nagekeo
+2022,20222418,24,Provinsi Nusa Tenggara Timur,18,Kab. Sumba Barat Daya
+2022,20222419,24,Provinsi Nusa Tenggara Timur,19,Kab. Sumba Tengah
+2022,20222420,24,Provinsi Nusa Tenggara Timur,20,Kab. Manggarai Timur
+2022,20222421,24,Provinsi Nusa Tenggara Timur,21,Kab. Sabu Raijua
+2022,20222422,24,Provinsi Nusa Tenggara Timur,22,Kab. Malaka
+2022,202224--,24,Provinsi Nusa Tenggara Timur,--,Semua pemda
+2022,20222500,25,Provinsi Maluku,00,Prov. Maluku
+2022,20222501,25,Provinsi Maluku,01,Kab. Maluku Tenggara Barat
+2022,20222502,25,Provinsi Maluku,02,Kab. Maluku Tengah
+2022,20222503,25,Provinsi Maluku,03,Kab. Maluku Tenggara
+2022,20222504,25,Provinsi Maluku,04,Kab. Buru
+2022,20222505,25,Provinsi Maluku,05,Kota Ambon
+2022,20222506,25,Provinsi Maluku,06,Kab. Seram Bagian Barat
+2022,20222507,25,Provinsi Maluku,07,Kab. Seram Bagian Timur
+2022,20222508,25,Provinsi Maluku,08,Kab. Kepulauan Aru
+2022,20222509,25,Provinsi Maluku,09,Kota Tual
+2022,20222510,25,Provinsi Maluku,10,Kab. Maluku Barat Daya
+2022,20222511,25,Provinsi Maluku,11,Kab. Buru Selatan
+2022,202225--,25,Provinsi Maluku,--,Semua pemda
+2022,20222600,26,Provinsi Papua,00,Prov. Papua
+2022,20222601,26,Provinsi Papua,01,Kab. Biak Numfor
+2022,20222602,26,Provinsi Papua,02,Kab. Jayapura
+2022,20222603,26,Provinsi Papua,03,Kab. Jayawijaya
+2022,20222604,26,Provinsi Papua,04,Kab. Merauke
+2022,20222605,26,Provinsi Papua,05,Kab. Mimika
+2022,20222606,26,Provinsi Papua,06,Kab. Nabire
+2022,20222607,26,Provinsi Papua,07,Kab. Paniai
+2022,20222608,26,Provinsi Papua,08,Kab. Puncak Jaya
+2022,20222609,26,Provinsi Papua,09,Kab. Kepulauan Yapen
+2022,20222610,26,Provinsi Papua,10,Kota Jayapura
+2022,20222611,26,Provinsi Papua,11,Kab. Sarmi
+2022,20222612,26,Provinsi Papua,12,Kab. Keerom
+2022,20222613,26,Provinsi Papua,13,Kab. Yahukimo
+2022,20222614,26,Provinsi Papua,14,Kab. Pegunungan Bintang
+2022,20222615,26,Provinsi Papua,15,Kab. Tolikara
+2022,20222616,26,Provinsi Papua,16,Kab. Boven Digoel
+2022,20222617,26,Provinsi Papua,17,Kab. Mappi
+2022,20222618,26,Provinsi Papua,18,Kab. Asmat
+2022,20222619,26,Provinsi Papua,19,Kab. Waropen
+2022,20222620,26,Provinsi Papua,20,Kab. Supiori
+2022,20222621,26,Provinsi Papua,21,Kab. Mamberamo Raya
+2022,20222622,26,Provinsi Papua,22,Kab. Mamberamo Tengah
+2022,20222623,26,Provinsi Papua,23,Kab. Yalimo
+2022,20222624,26,Provinsi Papua,24,Kab. Lanny Jaya
+2022,20222625,26,Provinsi Papua,25,Kab. Nduga
+2022,20222626,26,Provinsi Papua,26,Kab. Dogiyai
+2022,20222627,26,Provinsi Papua,27,Kab. Puncak
+2022,20222628,26,Provinsi Papua,28,Kab. Intan Jaya
+2022,20222629,26,Provinsi Papua,29,Kab. Deiyai
+2022,202226--,26,Provinsi Papua,--,Semua pemda
+2022,20222700,27,Provinsi Maluku Utara,00,Prov. Maluku Utara
+2022,20222701,27,Provinsi Maluku Utara,01,Kab. Halmahera Tengah
+2022,20222702,27,Provinsi Maluku Utara,02,Kota Ternate
+2022,20222703,27,Provinsi Maluku Utara,03,Kab. Halmahera Barat
+2022,20222704,27,Provinsi Maluku Utara,04,Kab. Halmahera Timur
+2022,20222705,27,Provinsi Maluku Utara,05,Kab. Halmahera Selatan
+2022,20222706,27,Provinsi Maluku Utara,06,Kab. Halmahera Utara
+2022,20222707,27,Provinsi Maluku Utara,07,Kab. Kepulauan Sula
+2022,20222708,27,Provinsi Maluku Utara,08,Kota Tidore Kepulauan
+2022,20222709,27,Provinsi Maluku Utara,09,Kab. Pulau Morotai
+2022,20222710,27,Provinsi Maluku Utara,10,Kab. Pulau Taliabu
+2022,202227--,27,Provinsi Maluku Utara,--,Semua pemda
+2022,20222800,28,Provinsi Banten,00,Prov. Banten
+2022,20222801,28,Provinsi Banten,01,Kab. Lebak
+2022,20222802,28,Provinsi Banten,02,Kab. Pandeglang
+2022,20222803,28,Provinsi Banten,03,Kab. Serang
+2022,20222804,28,Provinsi Banten,04,Kab. Tangerang
+2022,20222805,28,Provinsi Banten,05,Kota Cilegon
+2022,20222806,28,Provinsi Banten,06,Kota Tangerang
+2022,20222807,28,Provinsi Banten,07,Kota Serang
+2022,20222808,28,Provinsi Banten,08,Kota Tangerang Selatan
+2022,202228--,28,Provinsi Banten,--,Semua pemda
+2022,20222900,29,Provinsi Bangka Belitung,00,Prov. Bangka Belitung
+2022,20222901,29,Provinsi Bangka Belitung,01,Kab. Bangka
+2022,20222902,29,Provinsi Bangka Belitung,02,Kab. Belitung
+2022,20222903,29,Provinsi Bangka Belitung,03,Kota Pangkal Pinang
+2022,20222904,29,Provinsi Bangka Belitung,04,Kab. Bangka Selatan
+2022,20222905,29,Provinsi Bangka Belitung,05,Kab. Bangka Tengah
+2022,20222906,29,Provinsi Bangka Belitung,06,Kab. Bangka Barat
+2022,20222907,29,Provinsi Bangka Belitung,07,Kab. Belitung Timur
+2022,202229--,29,Provinsi Bangka Belitung,--,Semua pemda
+2022,20223000,30,Provinsi Gorontalo,00,Prov. Gorontalo
+2022,20223001,30,Provinsi Gorontalo,01,Kab. Boalemo
+2022,20223002,30,Provinsi Gorontalo,02,Kab. Gorontalo
+2022,20223003,30,Provinsi Gorontalo,03,Kota Gorontalo
+2022,20223004,30,Provinsi Gorontalo,04,Kab. Pohuwato
+2022,20223005,30,Provinsi Gorontalo,05,Kab. Bone Bolango
+2022,20223006,30,Provinsi Gorontalo,06,Kab. Gorontalo Utara
+2022,202230--,30,Provinsi Gorontalo,--,Semua pemda
+2022,20223100,31,Provinsi Kepulauan Riau,00,Prov. Kepulauan Riau
+2022,20223101,31,Provinsi Kepulauan Riau,01,Kab. Natuna
+2022,20223102,31,Provinsi Kepulauan Riau,02,Kab. Kepulauan Anambas
+2022,20223103,31,Provinsi Kepulauan Riau,03,Kab. Karimun
+2022,20223104,31,Provinsi Kepulauan Riau,04,Kota Batam
+2022,20223105,31,Provinsi Kepulauan Riau,05,Kota Tanjung Pinang
+2022,20223106,31,Provinsi Kepulauan Riau,06,Kab. Lingga
+2022,20223107,31,Provinsi Kepulauan Riau,07,Kab. Bintan
+2022,202231--,31,Provinsi Kepulauan Riau,--,Semua pemda
+2022,20223200,32,Provinsi Papua Barat,00,Prov. Papua Barat
+2022,20223201,32,Provinsi Papua Barat,01,Kab. Fak Fak
+2022,20223202,32,Provinsi Papua Barat,02,Kab. Manokwari
+2022,20223203,32,Provinsi Papua Barat,03,Kab. Sorong
+2022,20223204,32,Provinsi Papua Barat,04,Kota Sorong
+2022,20223205,32,Provinsi Papua Barat,05,Kab. Raja Ampat
+2022,20223206,32,Provinsi Papua Barat,06,Kab. Sorong Selatan
+2022,20223207,32,Provinsi Papua Barat,07,Kab. Teluk Bintuni
+2022,20223208,32,Provinsi Papua Barat,08,Kab. Teluk Wondama
+2022,20223209,32,Provinsi Papua Barat,09,Kab. Kaimana
+2022,20223210,32,Provinsi Papua Barat,10,Kab. Maybrat
+2022,20223211,32,Provinsi Papua Barat,11,Kab. Tambrauw
+2022,20223212,32,Provinsi Papua Barat,12,Kab. Manokwari Selatan
+2022,20223213,32,Provinsi Papua Barat,13,Kab. Pegunungan Arfak
+2022,202232--,32,Provinsi Papua Barat,--,Semua pemda
+2022,20223300,33,Provinsi Sulawesi Barat,00,Prov. Sulawesi Barat
+2022,20223301,33,Provinsi Sulawesi Barat,01,Kab. Majene
+2022,20223302,33,Provinsi Sulawesi Barat,02,Kab. Mamuju
+2022,20223303,33,Provinsi Sulawesi Barat,03,Kab. Polewali Mandar
+2022,20223304,33,Provinsi Sulawesi Barat,04,Kab. Mamasa
+2022,20223305,33,Provinsi Sulawesi Barat,05,Kab. Mamuju Utara
+2022,20223306,33,Provinsi Sulawesi Barat,06,Kab. Mamuju Tengah
+2022,202233--,33,Provinsi Sulawesi Barat,--,Semua pemda
+2022,20223400,34,Provinsi Kalimantan Utara,00,Prov. Kalimantan Utara
+2022,20223401,34,Provinsi Kalimantan Utara,01,Kab. Bulungan
+2022,20223402,34,Provinsi Kalimantan Utara,02,Kab. Malinau
+2022,20223403,34,Provinsi Kalimantan Utara,03,Kab. Nunukan
+2022,20223404,34,Provinsi Kalimantan Utara,04,Kota Tarakan
+2022,20223405,34,Provinsi Kalimantan Utara,05,Kab. Tana Tidung
+2022,202234--,34,Provinsi Kalimantan Utara,--,Semua pemda

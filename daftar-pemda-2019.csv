@@ -1,0 +1,577 @@
+tahun,helper,kode_provinsi,nama_provinsi,kode_pemda,nama_pemda
+2019,20190100,01,Provinsi Aceh,00,Prov. Aceh
+2019,20190101,01,Provinsi Aceh,01,Kab. Aceh Barat
+2019,20190102,01,Provinsi Aceh,02,Kab. Aceh Besar
+2019,20190103,01,Provinsi Aceh,03,Kab. Aceh Selatan
+2019,20190104,01,Provinsi Aceh,04,Kab. Aceh Singkil
+2019,20190105,01,Provinsi Aceh,05,Kab. Aceh Tengah
+2019,20190106,01,Provinsi Aceh,06,Kab. Aceh Tenggara
+2019,20190107,01,Provinsi Aceh,07,Kab. Aceh Timur
+2019,20190108,01,Provinsi Aceh,08,Kab. Aceh Utara
+2019,20190109,01,Provinsi Aceh,09,Kab. Bireuen
+2019,20190110,01,Provinsi Aceh,10,Kab. Pidie
+2019,20190111,01,Provinsi Aceh,11,Kab. Simeulue
+2019,20190112,01,Provinsi Aceh,12,Kota Banda Aceh
+2019,20190113,01,Provinsi Aceh,13,Kota Sabang
+2019,20190114,01,Provinsi Aceh,14,Kota Langsa
+2019,20190115,01,Provinsi Aceh,15,Kota Lhokseumawe
+2019,20190116,01,Provinsi Aceh,16,Kab. Gayo Lues
+2019,20190117,01,Provinsi Aceh,17,Kab. Aceh Barat Daya
+2019,20190118,01,Provinsi Aceh,18,Kab. Aceh Jaya
+2019,20190119,01,Provinsi Aceh,19,Kab. Nagan Raya
+2019,20190120,01,Provinsi Aceh,20,Kab. Aceh Tamiang
+2019,20190121,01,Provinsi Aceh,21,Kab. Bener Meriah
+2019,20190122,01,Provinsi Aceh,22,Kab. Pidie Jaya
+2019,20190123,01,Provinsi Aceh,23,Kota Subulussalam
+2019,201901--,01,Provinsi Aceh,--,Semua pemda
+2019,20190200,02,Provinsi Sumatera Utara,00,Prov. Sumatera Utara
+2019,20190201,02,Provinsi Sumatera Utara,01,Kab. Asahan
+2019,20190202,02,Provinsi Sumatera Utara,02,Kab. Dairi
+2019,20190203,02,Provinsi Sumatera Utara,03,Kab. Deli Serdang
+2019,20190204,02,Provinsi Sumatera Utara,04,Kab. Karo
+2019,20190205,02,Provinsi Sumatera Utara,05,Kab. Labuhanbatu
+2019,20190206,02,Provinsi Sumatera Utara,06,Kab. Langkat
+2019,20190207,02,Provinsi Sumatera Utara,07,Kab. Mandailing Natal
+2019,20190208,02,Provinsi Sumatera Utara,08,Kab. Nias
+2019,20190209,02,Provinsi Sumatera Utara,09,Kab. Simalungun
+2019,20190210,02,Provinsi Sumatera Utara,10,Kab. Tapanuli Selatan
+2019,20190211,02,Provinsi Sumatera Utara,11,Kab. Tapanuli Tengah
+2019,20190212,02,Provinsi Sumatera Utara,12,Kab. Tapanuli Utara
+2019,20190213,02,Provinsi Sumatera Utara,13,Kab. Toba Samosir
+2019,20190214,02,Provinsi Sumatera Utara,14,Kota Binjai
+2019,20190215,02,Provinsi Sumatera Utara,15,Kota Medan
+2019,20190216,02,Provinsi Sumatera Utara,16,Kota Pematang Siantar
+2019,20190217,02,Provinsi Sumatera Utara,17,Kota Sibolga
+2019,20190218,02,Provinsi Sumatera Utara,18,Kota Tanjung Balai
+2019,20190219,02,Provinsi Sumatera Utara,19,Kota Tebing Tinggi
+2019,20190220,02,Provinsi Sumatera Utara,20,Kota Padang Sidempuan
+2019,20190221,02,Provinsi Sumatera Utara,21,Kab. Pakpak Bharat
+2019,20190222,02,Provinsi Sumatera Utara,22,Kab. Nias Selatan
+2019,20190223,02,Provinsi Sumatera Utara,23,Kab. Humbang Hasundutan
+2019,20190224,02,Provinsi Sumatera Utara,24,Kab. Serdang Bedagai
+2019,20190225,02,Provinsi Sumatera Utara,25,Kab. Samosir
+2019,20190226,02,Provinsi Sumatera Utara,26,Kab. Batu Bara
+2019,20190227,02,Provinsi Sumatera Utara,27,Kab. Padang Lawas
+2019,20190228,02,Provinsi Sumatera Utara,28,Kab. Padang Lawas Utara
+2019,20190229,02,Provinsi Sumatera Utara,29,Kab. Labuhanbatu Selatan
+2019,20190230,02,Provinsi Sumatera Utara,30,Kab. Labuhanbatu Utara
+2019,20190231,02,Provinsi Sumatera Utara,31,Kab. Nias Utara
+2019,20190232,02,Provinsi Sumatera Utara,32,Kab. Nias Barat
+2019,20190233,02,Provinsi Sumatera Utara,33,Kota Gunungsitoli
+2019,201902--,02,Provinsi Sumatera Utara,--,Semua pemda
+2019,20190300,03,Provinsi Sumatera Barat,00,Prov. Sumatera Barat
+2019,20190301,03,Provinsi Sumatera Barat,01,Kab. Limapuluh Kota
+2019,20190302,03,Provinsi Sumatera Barat,02,Kab. Agam
+2019,20190303,03,Provinsi Sumatera Barat,03,Kab. Kepulauan Mentawai
+2019,20190304,03,Provinsi Sumatera Barat,04,Kab. Padang Pariaman
+2019,20190305,03,Provinsi Sumatera Barat,05,Kab. Pasaman
+2019,20190306,03,Provinsi Sumatera Barat,06,Kab. Pesisir Selatan
+2019,20190307,03,Provinsi Sumatera Barat,07,Kab. Sijunjung
+2019,20190308,03,Provinsi Sumatera Barat,08,Kab. Solok
+2019,20190309,03,Provinsi Sumatera Barat,09,Kab. Tanah Datar
+2019,20190310,03,Provinsi Sumatera Barat,10,Kota Bukit Tinggi
+2019,20190311,03,Provinsi Sumatera Barat,11,Kota Padang Panjang
+2019,20190312,03,Provinsi Sumatera Barat,12,Kota Padang
+2019,20190313,03,Provinsi Sumatera Barat,13,Kota Payakumbuh
+2019,20190314,03,Provinsi Sumatera Barat,14,Kota Sawahlunto
+2019,20190315,03,Provinsi Sumatera Barat,15,Kota Solok
+2019,20190316,03,Provinsi Sumatera Barat,16,Kota Pariaman
+2019,20190317,03,Provinsi Sumatera Barat,17,Kab. Pasaman Barat
+2019,20190318,03,Provinsi Sumatera Barat,18,Kab. Dharmasraya
+2019,20190319,03,Provinsi Sumatera Barat,19,Kab. Solok Selatan
+2019,201903--,03,Provinsi Sumatera Barat,--,Semua pemda
+2019,20190400,04,Provinsi Riau,00,Prov. Riau
+2019,20190401,04,Provinsi Riau,01,Kab. Bengkalis
+2019,20190402,04,Provinsi Riau,02,Kab. Indragiri Hilir
+2019,20190403,04,Provinsi Riau,03,Kab. Indragiri Hulu
+2019,20190404,04,Provinsi Riau,04,Kab. Kampar
+2019,20190405,04,Provinsi Riau,05,Kab. Kuantan Singingi
+2019,20190406,04,Provinsi Riau,06,Kab. Pelalawan
+2019,20190407,04,Provinsi Riau,07,Kab. Rokan Hilir
+2019,20190408,04,Provinsi Riau,08,Kab. Rokan Hulu
+2019,20190409,04,Provinsi Riau,09,Kab. Siak
+2019,20190410,04,Provinsi Riau,10,Kota Dumai
+2019,20190411,04,Provinsi Riau,11,Kota Pekanbaru
+2019,20190412,04,Provinsi Riau,12,Kab. Kepulauan Meranti
+2019,201904--,04,Provinsi Riau,--,Semua pemda
+2019,20190500,05,Provinsi Jambi,00,Prov. Jambi
+2019,20190501,05,Provinsi Jambi,01,Kab. Batang Hari
+2019,20190502,05,Provinsi Jambi,02,Kab. Bungo
+2019,20190503,05,Provinsi Jambi,03,Kab. Kerinci
+2019,20190504,05,Provinsi Jambi,04,Kab. Merangin
+2019,20190505,05,Provinsi Jambi,05,Kab. Muaro Jambi
+2019,20190506,05,Provinsi Jambi,06,Kab. Sarolangun
+2019,20190507,05,Provinsi Jambi,07,Kab. Tanjung Jabung Barat
+2019,20190508,05,Provinsi Jambi,08,Kab. Tanjung Jabung Timur
+2019,20190509,05,Provinsi Jambi,09,Kab. Tebo
+2019,20190510,05,Provinsi Jambi,10,Kota Jambi
+2019,20190511,05,Provinsi Jambi,11,Kota Sungai Penuh
+2019,201905--,05,Provinsi Jambi,--,Semua pemda
+2019,20190600,06,Provinsi Sumatera Selatan,00,Prov. Sumatera Selatan
+2019,20190601,06,Provinsi Sumatera Selatan,01,Kab. Lahat
+2019,20190602,06,Provinsi Sumatera Selatan,02,Kab. Musi Banyuasin
+2019,20190603,06,Provinsi Sumatera Selatan,03,Kab. Musi Rawas
+2019,20190604,06,Provinsi Sumatera Selatan,04,Kab. Muara Enim
+2019,20190605,06,Provinsi Sumatera Selatan,05,Kab. Ogan Komering Ilir
+2019,20190606,06,Provinsi Sumatera Selatan,06,Kab. Ogan Komering Ulu
+2019,20190607,06,Provinsi Sumatera Selatan,07,Kota Palembang
+2019,20190608,06,Provinsi Sumatera Selatan,08,Kota Prabumulih
+2019,20190609,06,Provinsi Sumatera Selatan,09,Kota Pagar Alam
+2019,20190610,06,Provinsi Sumatera Selatan,10,Kota Lubuk Linggau
+2019,20190611,06,Provinsi Sumatera Selatan,11,Kab. Banyuasin
+2019,20190612,06,Provinsi Sumatera Selatan,12,Kab. Ogan Ilir
+2019,20190613,06,Provinsi Sumatera Selatan,13,Kab. OKU Timur
+2019,20190614,06,Provinsi Sumatera Selatan,14,Kab. OKU Selatan
+2019,20190615,06,Provinsi Sumatera Selatan,15,Kab. Empat Lawang
+2019,20190616,06,Provinsi Sumatera Selatan,16,Kab. Penukal Abab Lematang Ilir
+2019,20190617,06,Provinsi Sumatera Selatan,17,Kab. Musi Rawas Utara
+2019,201906--,06,Provinsi Sumatera Selatan,--,Semua pemda
+2019,20190700,07,Provinsi Bengkulu,00,Prov. Bengkulu
+2019,20190701,07,Provinsi Bengkulu,01,Kab. Bengkulu Selatan
+2019,20190702,07,Provinsi Bengkulu,02,Kab. Bengkulu Utara
+2019,20190703,07,Provinsi Bengkulu,03,Kab. Rejang Lebong
+2019,20190704,07,Provinsi Bengkulu,04,Kota Bengkulu
+2019,20190705,07,Provinsi Bengkulu,05,Kab. Kaur
+2019,20190706,07,Provinsi Bengkulu,06,Kab. Seluma
+2019,20190707,07,Provinsi Bengkulu,07,Kab. Mukomuko
+2019,20190708,07,Provinsi Bengkulu,08,Kab. Lebong
+2019,20190709,07,Provinsi Bengkulu,09,Kab. Kepahiang
+2019,20190710,07,Provinsi Bengkulu,10,Kab. Bengkulu Tengah
+2019,201907--,07,Provinsi Bengkulu,--,Semua pemda
+2019,20190800,08,Provinsi Lampung,00,Prov. Lampung
+2019,20190801,08,Provinsi Lampung,01,Kab. Lampung Barat
+2019,20190802,08,Provinsi Lampung,02,Kab. Lampung Selatan
+2019,20190803,08,Provinsi Lampung,03,Kab. Lampung Tengah
+2019,20190804,08,Provinsi Lampung,04,Kab. Lampung Utara
+2019,20190805,08,Provinsi Lampung,05,Kab. Lampung Timur
+2019,20190806,08,Provinsi Lampung,06,Kab. Tanggamus
+2019,20190807,08,Provinsi Lampung,07,Kab. Tulang Bawang
+2019,20190808,08,Provinsi Lampung,08,Kab. Way Kanan
+2019,20190809,08,Provinsi Lampung,09,Kota Bandar Lampung
+2019,20190810,08,Provinsi Lampung,10,Kota Metro
+2019,20190811,08,Provinsi Lampung,11,Kab. Pesawaran
+2019,20190812,08,Provinsi Lampung,12,Kab. Pringsewu
+2019,20190813,08,Provinsi Lampung,13,Kab. Mesuji
+2019,20190814,08,Provinsi Lampung,14,Kab. Tulang Bawang Barat
+2019,20190815,08,Provinsi Lampung,15,Kab. Pesisir Barat
+2019,201908--,08,Provinsi Lampung,--,Semua pemda
+2019,20190900,09,Provinsi DKI Jakarta,00,Prov. DKI Jakarta
+2019,201909--,09,Provinsi DKI Jakarta,--,Semua pemda
+2019,20191000,10,Provinsi Jawa Barat,00,Prov. Jawa Barat
+2019,20191001,10,Provinsi Jawa Barat,01,Kab. Bandung
+2019,20191002,10,Provinsi Jawa Barat,02,Kab. Bekasi
+2019,20191003,10,Provinsi Jawa Barat,03,Kab. Bogor
+2019,20191004,10,Provinsi Jawa Barat,04,Kab. Ciamis
+2019,20191005,10,Provinsi Jawa Barat,05,Kab. Cianjur
+2019,20191006,10,Provinsi Jawa Barat,06,Kab. Cirebon
+2019,20191007,10,Provinsi Jawa Barat,07,Kab. Garut
+2019,20191008,10,Provinsi Jawa Barat,08,Kab. Indramayu
+2019,20191009,10,Provinsi Jawa Barat,09,Kab. Karawang
+2019,20191010,10,Provinsi Jawa Barat,10,Kab. Kuningan
+2019,20191011,10,Provinsi Jawa Barat,11,Kab. Majalengka
+2019,20191012,10,Provinsi Jawa Barat,12,Kab. Purwakarta
+2019,20191013,10,Provinsi Jawa Barat,13,Kab. Subang
+2019,20191014,10,Provinsi Jawa Barat,14,Kab. Sukabumi
+2019,20191015,10,Provinsi Jawa Barat,15,Kab. Sumedang
+2019,20191016,10,Provinsi Jawa Barat,16,Kab. Tasikmalaya
+2019,20191017,10,Provinsi Jawa Barat,17,Kota Bandung
+2019,20191018,10,Provinsi Jawa Barat,18,Kota Bekasi
+2019,20191019,10,Provinsi Jawa Barat,19,Kota Bogor
+2019,20191020,10,Provinsi Jawa Barat,20,Kota Cirebon
+2019,20191021,10,Provinsi Jawa Barat,21,Kota Depok
+2019,20191022,10,Provinsi Jawa Barat,22,Kota Sukabumi
+2019,20191023,10,Provinsi Jawa Barat,23,Kota Tasikmalaya
+2019,20191024,10,Provinsi Jawa Barat,24,Kota Cimahi
+2019,20191025,10,Provinsi Jawa Barat,25,Kota Banjar
+2019,20191026,10,Provinsi Jawa Barat,26,Kab. Bandung Barat
+2019,20191027,10,Provinsi Jawa Barat,27,Kab. Pangandaran
+2019,201910--,10,Provinsi Jawa Barat,--,Semua pemda
+2019,20191100,11,Provinsi Jawa Tengah,00,Prov. Jawa Tengah
+2019,20191101,11,Provinsi Jawa Tengah,01,Kab. Banjarnegara
+2019,20191102,11,Provinsi Jawa Tengah,02,Kab. Banyumas
+2019,20191103,11,Provinsi Jawa Tengah,03,Kab. Batang
+2019,20191104,11,Provinsi Jawa Tengah,04,Kab. Blora
+2019,20191105,11,Provinsi Jawa Tengah,05,Kab. Boyolali
+2019,20191106,11,Provinsi Jawa Tengah,06,Kab. Brebes
+2019,20191107,11,Provinsi Jawa Tengah,07,Kab. Cilacap
+2019,20191108,11,Provinsi Jawa Tengah,08,Kab. Demak
+2019,20191109,11,Provinsi Jawa Tengah,09,Kab. Grobogan
+2019,20191110,11,Provinsi Jawa Tengah,10,Kab. Jepara
+2019,20191111,11,Provinsi Jawa Tengah,11,Kab. Karanganyar
+2019,20191112,11,Provinsi Jawa Tengah,12,Kab. Kebumen
+2019,20191113,11,Provinsi Jawa Tengah,13,Kab. Kendal
+2019,20191114,11,Provinsi Jawa Tengah,14,Kab. Klaten
+2019,20191115,11,Provinsi Jawa Tengah,15,Kab. Kudus
+2019,20191116,11,Provinsi Jawa Tengah,16,Kab. Magelang
+2019,20191117,11,Provinsi Jawa Tengah,17,Kab. Pati
+2019,20191118,11,Provinsi Jawa Tengah,18,Kab. Pekalongan
+2019,20191119,11,Provinsi Jawa Tengah,19,Kab. Pemalang
+2019,20191120,11,Provinsi Jawa Tengah,20,Kab. Purbalingga
+2019,20191121,11,Provinsi Jawa Tengah,21,Kab. Purworejo
+2019,20191122,11,Provinsi Jawa Tengah,22,Kab. Rembang
+2019,20191123,11,Provinsi Jawa Tengah,23,Kab. Semarang
+2019,20191124,11,Provinsi Jawa Tengah,24,Kab. Sragen
+2019,20191125,11,Provinsi Jawa Tengah,25,Kab. Sukoharjo
+2019,20191126,11,Provinsi Jawa Tengah,26,Kab. Tegal
+2019,20191127,11,Provinsi Jawa Tengah,27,Kab. Temanggung
+2019,20191128,11,Provinsi Jawa Tengah,28,Kab. Wonogiri
+2019,20191129,11,Provinsi Jawa Tengah,29,Kab. Wonosobo
+2019,20191130,11,Provinsi Jawa Tengah,30,Kota Magelang
+2019,20191131,11,Provinsi Jawa Tengah,31,Kota Pekalongan
+2019,20191132,11,Provinsi Jawa Tengah,32,Kota Salatiga
+2019,20191133,11,Provinsi Jawa Tengah,33,Kota Semarang
+2019,20191134,11,Provinsi Jawa Tengah,34,Kota Surakarta
+2019,20191135,11,Provinsi Jawa Tengah,35,Kota Tegal
+2019,201911--,11,Provinsi Jawa Tengah,--,Semua pemda
+2019,20191200,12,Provinsi DI Yogyakarta,00,Prov. DI Yogyakarta
+2019,20191201,12,Provinsi DI Yogyakarta,01,Kab. Bantul
+2019,20191202,12,Provinsi DI Yogyakarta,02,Kab. Gunung Kidul
+2019,20191203,12,Provinsi DI Yogyakarta,03,Kab. Kulon Progo
+2019,20191204,12,Provinsi DI Yogyakarta,04,Kab. Sleman
+2019,20191205,12,Provinsi DI Yogyakarta,05,Kota Yogyakarta
+2019,201912--,12,Provinsi DI Yogyakarta,--,Semua pemda
+2019,20191300,13,Provinsi Jawa Timur,00,Prov. Jawa Timur
+2019,20191301,13,Provinsi Jawa Timur,01,Kab. Bangkalan
+2019,20191302,13,Provinsi Jawa Timur,02,Kab. Banyuwangi
+2019,20191303,13,Provinsi Jawa Timur,03,Kab. Blitar
+2019,20191304,13,Provinsi Jawa Timur,04,Kab. Bojonegoro
+2019,20191305,13,Provinsi Jawa Timur,05,Kab. Bondowoso
+2019,20191306,13,Provinsi Jawa Timur,06,Kab. Gresik
+2019,20191307,13,Provinsi Jawa Timur,07,Kab. Jember
+2019,20191308,13,Provinsi Jawa Timur,08,Kab. Jombang
+2019,20191309,13,Provinsi Jawa Timur,09,Kab. Kediri
+2019,20191310,13,Provinsi Jawa Timur,10,Kab. Lamongan
+2019,20191311,13,Provinsi Jawa Timur,11,Kab. Lumajang
+2019,20191312,13,Provinsi Jawa Timur,12,Kab. Madiun
+2019,20191313,13,Provinsi Jawa Timur,13,Kab. Magetan
+2019,20191314,13,Provinsi Jawa Timur,14,Kab. Malang
+2019,20191315,13,Provinsi Jawa Timur,15,Kab. Mojokerto
+2019,20191316,13,Provinsi Jawa Timur,16,Kab. Nganjuk
+2019,20191317,13,Provinsi Jawa Timur,17,Kab. Ngawi
+2019,20191318,13,Provinsi Jawa Timur,18,Kab. Pacitan
+2019,20191319,13,Provinsi Jawa Timur,19,Kab. Pamekasan
+2019,20191320,13,Provinsi Jawa Timur,20,Kab. Pasuruan
+2019,20191321,13,Provinsi Jawa Timur,21,Kab. Ponorogo
+2019,20191322,13,Provinsi Jawa Timur,22,Kab. Probolinggo
+2019,20191323,13,Provinsi Jawa Timur,23,Kab. Sampang
+2019,20191324,13,Provinsi Jawa Timur,24,Kab. Sidoarjo
+2019,20191325,13,Provinsi Jawa Timur,25,Kab. Situbondo
+2019,20191326,13,Provinsi Jawa Timur,26,Kab. Sumenep
+2019,20191327,13,Provinsi Jawa Timur,27,Kab. Trenggalek
+2019,20191328,13,Provinsi Jawa Timur,28,Kab. Tuban
+2019,20191329,13,Provinsi Jawa Timur,29,Kab. Tulungagung
+2019,20191330,13,Provinsi Jawa Timur,30,Kota Blitar
+2019,20191331,13,Provinsi Jawa Timur,31,Kota Kediri
+2019,20191332,13,Provinsi Jawa Timur,32,Kota Madiun
+2019,20191333,13,Provinsi Jawa Timur,33,Kota Malang
+2019,20191334,13,Provinsi Jawa Timur,34,Kota Mojokerto
+2019,20191335,13,Provinsi Jawa Timur,35,Kota Pasuruan
+2019,20191336,13,Provinsi Jawa Timur,36,Kota Probolinggo
+2019,20191337,13,Provinsi Jawa Timur,37,Kota Surabaya
+2019,20191338,13,Provinsi Jawa Timur,38,Kota Batu
+2019,201913--,13,Provinsi Jawa Timur,--,Semua pemda
+2019,20191400,14,Provinsi Kalimantan Barat,00,Prov. Kalimantan Barat
+2019,20191401,14,Provinsi Kalimantan Barat,01,Kab. Bengkayang
+2019,20191402,14,Provinsi Kalimantan Barat,02,Kab. Landak
+2019,20191403,14,Provinsi Kalimantan Barat,03,Kab. Kapuas Hulu
+2019,20191404,14,Provinsi Kalimantan Barat,04,Kab. Ketapang
+2019,20191405,14,Provinsi Kalimantan Barat,05,Kab. Mempawah
+2019,20191406,14,Provinsi Kalimantan Barat,06,Kab. Sambas
+2019,20191407,14,Provinsi Kalimantan Barat,07,Kab. Sanggau
+2019,20191408,14,Provinsi Kalimantan Barat,08,Kab. Sintang
+2019,20191409,14,Provinsi Kalimantan Barat,09,Kota Pontianak
+2019,20191410,14,Provinsi Kalimantan Barat,10,Kota Singkawang
+2019,20191411,14,Provinsi Kalimantan Barat,11,Kab. Sekadau
+2019,20191412,14,Provinsi Kalimantan Barat,12,Kab. Melawi
+2019,20191413,14,Provinsi Kalimantan Barat,13,Kab. Kayong Utara
+2019,20191414,14,Provinsi Kalimantan Barat,14,Kab. Kubu Raya
+2019,201914--,14,Provinsi Kalimantan Barat,--,Semua pemda
+2019,20191500,15,Provinsi Kalimantan Tengah,00,Prov. Kalimantan Tengah
+2019,20191501,15,Provinsi Kalimantan Tengah,01,Kab. Barito Selatan
+2019,20191502,15,Provinsi Kalimantan Tengah,02,Kab. Barito Utara
+2019,20191503,15,Provinsi Kalimantan Tengah,03,Kab. Kapuas
+2019,20191504,15,Provinsi Kalimantan Tengah,04,Kab. Kotawaringin Barat
+2019,20191505,15,Provinsi Kalimantan Tengah,05,Kab. Kotawaringin Timur
+2019,20191506,15,Provinsi Kalimantan Tengah,06,Kota Palangkaraya
+2019,20191507,15,Provinsi Kalimantan Tengah,07,Kab. Katingan
+2019,20191508,15,Provinsi Kalimantan Tengah,08,Kab. Seruyan
+2019,20191509,15,Provinsi Kalimantan Tengah,09,Kab. Sukamara
+2019,20191510,15,Provinsi Kalimantan Tengah,10,Kab. Lamandau
+2019,20191511,15,Provinsi Kalimantan Tengah,11,Kab. Gunung Mas
+2019,20191512,15,Provinsi Kalimantan Tengah,12,Kab. Pulang Pisau
+2019,20191513,15,Provinsi Kalimantan Tengah,13,Kab. Murung Raya
+2019,20191514,15,Provinsi Kalimantan Tengah,14,Kab. Barito Timur
+2019,201915--,15,Provinsi Kalimantan Tengah,--,Semua pemda
+2019,20191600,16,Provinsi Kalimantan Selatan,00,Prov. Kalimantan Selatan
+2019,20191601,16,Provinsi Kalimantan Selatan,01,Kab. Banjar
+2019,20191602,16,Provinsi Kalimantan Selatan,02,Kab. Barito Kuala
+2019,20191603,16,Provinsi Kalimantan Selatan,03,Kab. Hulu Sungai Selatan
+2019,20191604,16,Provinsi Kalimantan Selatan,04,Kab. Hulu Sungai Tengah
+2019,20191605,16,Provinsi Kalimantan Selatan,05,Kab. Hulu Sungai Utara
+2019,20191606,16,Provinsi Kalimantan Selatan,06,Kab. Kotabaru
+2019,20191607,16,Provinsi Kalimantan Selatan,07,Kab. Tabalong
+2019,20191608,16,Provinsi Kalimantan Selatan,08,Kab. Tanah Laut
+2019,20191609,16,Provinsi Kalimantan Selatan,09,Kab. Tapin
+2019,20191610,16,Provinsi Kalimantan Selatan,10,Kota Banjarbaru
+2019,20191611,16,Provinsi Kalimantan Selatan,11,Kota Banjarmasin
+2019,20191612,16,Provinsi Kalimantan Selatan,12,Kab. Balangan
+2019,20191613,16,Provinsi Kalimantan Selatan,13,Kab. Tanah Bumbu
+2019,201916--,16,Provinsi Kalimantan Selatan,--,Semua pemda
+2019,20191700,17,Provinsi Kalimantan Timur,00,Prov. Kalimantan Timur
+2019,20191701,17,Provinsi Kalimantan Timur,01,Kab. Berau
+2019,20191703,17,Provinsi Kalimantan Timur,03,Kab. Kutai Kartanegara
+2019,20191704,17,Provinsi Kalimantan Timur,04,Kab. Kutai Barat
+2019,20191705,17,Provinsi Kalimantan Timur,05,Kab. Kutai Timur
+2019,20191708,17,Provinsi Kalimantan Timur,08,Kab. Paser
+2019,20191709,17,Provinsi Kalimantan Timur,09,Kota Balikpapan
+2019,20191710,17,Provinsi Kalimantan Timur,10,Kota Bontang
+2019,20191711,17,Provinsi Kalimantan Timur,11,Kota Samarinda
+2019,20191713,17,Provinsi Kalimantan Timur,13,Kab. Penajam Paser Utara
+2019,20191715,17,Provinsi Kalimantan Timur,15,Kab. Mahakam Ulu
+2019,201917--,17,Provinsi Kalimantan Timur,--,Semua pemda
+2019,20191800,18,Provinsi Sulawesi Utara,00,Prov. Sulawesi Utara
+2019,20191801,18,Provinsi Sulawesi Utara,01,Kab. Bolaang Mongondow
+2019,20191802,18,Provinsi Sulawesi Utara,02,Kab. Minahasa
+2019,20191803,18,Provinsi Sulawesi Utara,03,Kab. Kepulauan Sangihe
+2019,20191804,18,Provinsi Sulawesi Utara,04,Kota Bitung
+2019,20191805,18,Provinsi Sulawesi Utara,05,Kota Manado
+2019,20191806,18,Provinsi Sulawesi Utara,06,Kab. Kepulauan Talaud
+2019,20191807,18,Provinsi Sulawesi Utara,07,Kab. Minahasa Selatan
+2019,20191808,18,Provinsi Sulawesi Utara,08,Kota Tomohon
+2019,20191809,18,Provinsi Sulawesi Utara,09,Kab. Minahasa Utara
+2019,20191810,18,Provinsi Sulawesi Utara,10,Kab. Kep. Siau Tagulandang Biaro
+2019,20191811,18,Provinsi Sulawesi Utara,11,Kota Kotamobagu
+2019,20191812,18,Provinsi Sulawesi Utara,12,Kab. Bolaang Mongondow Utara
+2019,20191813,18,Provinsi Sulawesi Utara,13,Kab. Minahasa Tenggara
+2019,20191814,18,Provinsi Sulawesi Utara,14,Kab. Bolaang Mongondow Timur
+2019,20191815,18,Provinsi Sulawesi Utara,15,Kab. Bolaang Mongondow Selatan
+2019,201918--,18,Provinsi Sulawesi Utara,--,Semua pemda
+2019,20191900,19,Provinsi Sulawesi Tengah,00,Prov. Sulawesi Tengah
+2019,20191901,19,Provinsi Sulawesi Tengah,01,Kab. Banggai
+2019,20191902,19,Provinsi Sulawesi Tengah,02,Kab. Banggai Kepulauan
+2019,20191903,19,Provinsi Sulawesi Tengah,03,Kab. Buol
+2019,20191904,19,Provinsi Sulawesi Tengah,04,Kab. Toli-Toli
+2019,20191905,19,Provinsi Sulawesi Tengah,05,Kab. Donggala
+2019,20191906,19,Provinsi Sulawesi Tengah,06,Kab. Morowali
+2019,20191907,19,Provinsi Sulawesi Tengah,07,Kab. Poso
+2019,20191908,19,Provinsi Sulawesi Tengah,08,Kota Palu
+2019,20191909,19,Provinsi Sulawesi Tengah,09,Kab. Parigi Moutong
+2019,20191910,19,Provinsi Sulawesi Tengah,10,Kab. Tojo Una Una
+2019,20191911,19,Provinsi Sulawesi Tengah,11,Kab. Sigi
+2019,20191912,19,Provinsi Sulawesi Tengah,12,Kab. Banggai Laut
+2019,20191913,19,Provinsi Sulawesi Tengah,13,Kab. Morowali Utara
+2019,201919--,19,Provinsi Sulawesi Tengah,--,Semua pemda
+2019,20192000,20,Provinsi Sulawesi Selatan,00,Prov. Sulawesi Selatan
+2019,20192001,20,Provinsi Sulawesi Selatan,01,Kab. Bantaeng
+2019,20192002,20,Provinsi Sulawesi Selatan,02,Kab. Barru
+2019,20192003,20,Provinsi Sulawesi Selatan,03,Kab. Bone
+2019,20192004,20,Provinsi Sulawesi Selatan,04,Kab. Bulukumba
+2019,20192005,20,Provinsi Sulawesi Selatan,05,Kab. Enrekang
+2019,20192006,20,Provinsi Sulawesi Selatan,06,Kab. Gowa
+2019,20192007,20,Provinsi Sulawesi Selatan,07,Kab. Jeneponto
+2019,20192008,20,Provinsi Sulawesi Selatan,08,Kab. Luwu
+2019,20192009,20,Provinsi Sulawesi Selatan,09,Kab. Luwu Utara
+2019,20192010,20,Provinsi Sulawesi Selatan,10,Kab. Maros
+2019,20192011,20,Provinsi Sulawesi Selatan,11,Kab. Pangkajene Kepulauan
+2019,20192012,20,Provinsi Sulawesi Selatan,12,Kota Palopo
+2019,20192013,20,Provinsi Sulawesi Selatan,13,Kab. Luwu Timur
+2019,20192014,20,Provinsi Sulawesi Selatan,14,Kab. Pinrang
+2019,20192015,20,Provinsi Sulawesi Selatan,15,Kab. Sinjai
+2019,20192016,20,Provinsi Sulawesi Selatan,16,Kab. Kepulauan Selayar
+2019,20192017,20,Provinsi Sulawesi Selatan,17,Kab. Sidenreng Rappang
+2019,20192019,20,Provinsi Sulawesi Selatan,19,Kab. Soppeng
+2019,20192020,20,Provinsi Sulawesi Selatan,20,Kab. Takalar
+2019,20192021,20,Provinsi Sulawesi Selatan,21,Kab. Tana Toraja
+2019,20192022,20,Provinsi Sulawesi Selatan,22,Kab. Wajo
+2019,20192023,20,Provinsi Sulawesi Selatan,23,Kota Pare-pare
+2019,20192024,20,Provinsi Sulawesi Selatan,24,Kota Makassar
+2019,20192025,20,Provinsi Sulawesi Selatan,25,Kab. Toraja Utara
+2019,201920--,20,Provinsi Sulawesi Selatan,--,Semua pemda
+2019,20192100,21,Provinsi Sulawesi Tenggara,00,Prov. Sulawesi Tenggara
+2019,20192101,21,Provinsi Sulawesi Tenggara,01,Kab. Buton
+2019,20192102,21,Provinsi Sulawesi Tenggara,02,Kab. Konawe
+2019,20192103,21,Provinsi Sulawesi Tenggara,03,Kab. Kolaka
+2019,20192104,21,Provinsi Sulawesi Tenggara,04,Kab. Muna
+2019,20192105,21,Provinsi Sulawesi Tenggara,05,Kota Kendari
+2019,20192106,21,Provinsi Sulawesi Tenggara,06,Kota Bau-bau
+2019,20192107,21,Provinsi Sulawesi Tenggara,07,Kab. Konawe Selatan
+2019,20192108,21,Provinsi Sulawesi Tenggara,08,Kab. Bombana
+2019,20192109,21,Provinsi Sulawesi Tenggara,09,Kab. Wakatobi
+2019,20192110,21,Provinsi Sulawesi Tenggara,10,Kab. Kolaka Utara
+2019,20192111,21,Provinsi Sulawesi Tenggara,11,Kab. Konawe Utara
+2019,20192112,21,Provinsi Sulawesi Tenggara,12,Kab. Buton Utara
+2019,20192113,21,Provinsi Sulawesi Tenggara,13,Kab. Konawe Kepulauan
+2019,20192114,21,Provinsi Sulawesi Tenggara,14,Kab. Kolaka Timur
+2019,20192115,21,Provinsi Sulawesi Tenggara,15,Kab. Muna Barat
+2019,20192116,21,Provinsi Sulawesi Tenggara,16,Kab. Buton Tengah
+2019,20192117,21,Provinsi Sulawesi Tenggara,17,Kab. Buton Selatan
+2019,201921--,21,Provinsi Sulawesi Tenggara,--,Semua pemda
+2019,20192200,22,Provinsi Bali,00,Prov. Bali
+2019,20192201,22,Provinsi Bali,01,Kab. Badung
+2019,20192202,22,Provinsi Bali,02,Kab. Bangli
+2019,20192203,22,Provinsi Bali,03,Kab. Buleleng
+2019,20192204,22,Provinsi Bali,04,Kab. Gianyar
+2019,20192205,22,Provinsi Bali,05,Kab. Jembrana
+2019,20192206,22,Provinsi Bali,06,Kab. Karangasem
+2019,20192207,22,Provinsi Bali,07,Kab. Klungkung
+2019,20192208,22,Provinsi Bali,08,Kab. Tabanan
+2019,20192209,22,Provinsi Bali,09,Kota Denpasar
+2019,201922--,22,Provinsi Bali,--,Semua pemda
+2019,20192300,23,Provinsi Nusa Tenggara Barat,00,Prov. Nusa Tenggara Barat
+2019,20192301,23,Provinsi Nusa Tenggara Barat,01,Kab. Bima
+2019,20192302,23,Provinsi Nusa Tenggara Barat,02,Kab. Dompu
+2019,20192303,23,Provinsi Nusa Tenggara Barat,03,Kab. Lombok Barat
+2019,20192304,23,Provinsi Nusa Tenggara Barat,04,Kab. Lombok Tengah
+2019,20192305,23,Provinsi Nusa Tenggara Barat,05,Kab. Lombok Timur
+2019,20192306,23,Provinsi Nusa Tenggara Barat,06,Kab. Sumbawa
+2019,20192307,23,Provinsi Nusa Tenggara Barat,07,Kota Mataram
+2019,20192308,23,Provinsi Nusa Tenggara Barat,08,Kota Bima
+2019,20192309,23,Provinsi Nusa Tenggara Barat,09,Kab. Sumbawa Barat
+2019,20192310,23,Provinsi Nusa Tenggara Barat,10,Kab. Lombok Utara
+2019,201923--,23,Provinsi Nusa Tenggara Barat,--,Semua pemda
+2019,20192400,24,Provinsi Nusa Tenggara Timur,00,Prov. Nusa Tenggara Timur
+2019,20192401,24,Provinsi Nusa Tenggara Timur,01,Kab. Alor
+2019,20192402,24,Provinsi Nusa Tenggara Timur,02,Kab. Belu
+2019,20192403,24,Provinsi Nusa Tenggara Timur,03,Kab. Ende
+2019,20192404,24,Provinsi Nusa Tenggara Timur,04,Kab. Flores Timur
+2019,20192405,24,Provinsi Nusa Tenggara Timur,05,Kab. Kupang
+2019,20192406,24,Provinsi Nusa Tenggara Timur,06,Kab. Lembata
+2019,20192407,24,Provinsi Nusa Tenggara Timur,07,Kab. Manggarai
+2019,20192408,24,Provinsi Nusa Tenggara Timur,08,Kab. Ngada
+2019,20192409,24,Provinsi Nusa Tenggara Timur,09,Kab. Sikka
+2019,20192410,24,Provinsi Nusa Tenggara Timur,10,Kab. Sumba Barat
+2019,20192411,24,Provinsi Nusa Tenggara Timur,11,Kab. Sumba Timur
+2019,20192412,24,Provinsi Nusa Tenggara Timur,12,Kab. Timor Tengah Selatan
+2019,20192413,24,Provinsi Nusa Tenggara Timur,13,Kab. Timor Tengah Utara
+2019,20192414,24,Provinsi Nusa Tenggara Timur,14,Kota Kupang
+2019,20192415,24,Provinsi Nusa Tenggara Timur,15,Kab. Rote Ndao
+2019,20192416,24,Provinsi Nusa Tenggara Timur,16,Kab. Manggarai Barat
+2019,20192417,24,Provinsi Nusa Tenggara Timur,17,Kab. Nagekeo
+2019,20192418,24,Provinsi Nusa Tenggara Timur,18,Kab. Sumba Barat Daya
+2019,20192419,24,Provinsi Nusa Tenggara Timur,19,Kab. Sumba Tengah
+2019,20192420,24,Provinsi Nusa Tenggara Timur,20,Kab. Manggarai Timur
+2019,20192421,24,Provinsi Nusa Tenggara Timur,21,Kab. Sabu Raijua
+2019,20192422,24,Provinsi Nusa Tenggara Timur,22,Kab. Malaka
+2019,201924--,24,Provinsi Nusa Tenggara Timur,--,Semua pemda
+2019,20192500,25,Provinsi Maluku,00,Prov. Maluku
+2019,20192501,25,Provinsi Maluku,01,Kab. Maluku Tenggara Barat
+2019,20192502,25,Provinsi Maluku,02,Kab. Maluku Tengah
+2019,20192503,25,Provinsi Maluku,03,Kab. Maluku Tenggara
+2019,20192504,25,Provinsi Maluku,04,Kab. Buru
+2019,20192505,25,Provinsi Maluku,05,Kota Ambon
+2019,20192506,25,Provinsi Maluku,06,Kab. Seram Bagian Barat
+2019,20192507,25,Provinsi Maluku,07,Kab. Seram Bagian Timur
+2019,20192508,25,Provinsi Maluku,08,Kab. Kepulauan Aru
+2019,20192509,25,Provinsi Maluku,09,Kota Tual
+2019,20192510,25,Provinsi Maluku,10,Kab. Maluku Barat Daya
+2019,20192511,25,Provinsi Maluku,11,Kab. Buru Selatan
+2019,201925--,25,Provinsi Maluku,--,Semua pemda
+2019,20192600,26,Provinsi Papua,00,Prov. Papua
+2019,20192601,26,Provinsi Papua,01,Kab. Biak Numfor
+2019,20192602,26,Provinsi Papua,02,Kab. Jayapura
+2019,20192603,26,Provinsi Papua,03,Kab. Jayawijaya
+2019,20192604,26,Provinsi Papua,04,Kab. Merauke
+2019,20192605,26,Provinsi Papua,05,Kab. Mimika
+2019,20192606,26,Provinsi Papua,06,Kab. Nabire
+2019,20192607,26,Provinsi Papua,07,Kab. Paniai
+2019,20192608,26,Provinsi Papua,08,Kab. Puncak Jaya
+2019,20192609,26,Provinsi Papua,09,Kab. Kepulauan Yapen
+2019,20192610,26,Provinsi Papua,10,Kota Jayapura
+2019,20192611,26,Provinsi Papua,11,Kab. Sarmi
+2019,20192612,26,Provinsi Papua,12,Kab. Keerom
+2019,20192613,26,Provinsi Papua,13,Kab. Yahukimo
+2019,20192614,26,Provinsi Papua,14,Kab. Pegunungan Bintang
+2019,20192615,26,Provinsi Papua,15,Kab. Tolikara
+2019,20192616,26,Provinsi Papua,16,Kab. Boven Digoel
+2019,20192617,26,Provinsi Papua,17,Kab. Mappi
+2019,20192618,26,Provinsi Papua,18,Kab. Asmat
+2019,20192619,26,Provinsi Papua,19,Kab. Waropen
+2019,20192620,26,Provinsi Papua,20,Kab. Supiori
+2019,20192621,26,Provinsi Papua,21,Kab. Mamberamo Raya
+2019,20192622,26,Provinsi Papua,22,Kab. Mamberamo Tengah
+2019,20192623,26,Provinsi Papua,23,Kab. Yalimo
+2019,20192624,26,Provinsi Papua,24,Kab. Lanny Jaya
+2019,20192625,26,Provinsi Papua,25,Kab. Nduga
+2019,20192626,26,Provinsi Papua,26,Kab. Dogiyai
+2019,20192627,26,Provinsi Papua,27,Kab. Puncak
+2019,20192628,26,Provinsi Papua,28,Kab. Intan Jaya
+2019,20192629,26,Provinsi Papua,29,Kab. Deiyai
+2019,201926--,26,Provinsi Papua,--,Semua pemda
+2019,20192700,27,Provinsi Maluku Utara,00,Prov. Maluku Utara
+2019,20192701,27,Provinsi Maluku Utara,01,Kab. Halmahera Tengah
+2019,20192702,27,Provinsi Maluku Utara,02,Kota Ternate
+2019,20192703,27,Provinsi Maluku Utara,03,Kab. Halmahera Barat
+2019,20192704,27,Provinsi Maluku Utara,04,Kab. Halmahera Timur
+2019,20192705,27,Provinsi Maluku Utara,05,Kab. Halmahera Selatan
+2019,20192706,27,Provinsi Maluku Utara,06,Kab. Halmahera Utara
+2019,20192707,27,Provinsi Maluku Utara,07,Kab. Kepulauan Sula
+2019,20192708,27,Provinsi Maluku Utara,08,Kota Tidore Kepulauan
+2019,20192709,27,Provinsi Maluku Utara,09,Kab. Pulau Morotai
+2019,20192710,27,Provinsi Maluku Utara,10,Kab. Pulau Taliabu
+2019,201927--,27,Provinsi Maluku Utara,--,Semua pemda
+2019,20192800,28,Provinsi Banten,00,Prov. Banten
+2019,20192801,28,Provinsi Banten,01,Kab. Lebak
+2019,20192802,28,Provinsi Banten,02,Kab. Pandeglang
+2019,20192803,28,Provinsi Banten,03,Kab. Serang
+2019,20192804,28,Provinsi Banten,04,Kab. Tangerang
+2019,20192805,28,Provinsi Banten,05,Kota Cilegon
+2019,20192806,28,Provinsi Banten,06,Kota Tangerang
+2019,20192807,28,Provinsi Banten,07,Kota Serang
+2019,20192808,28,Provinsi Banten,08,Kota Tangerang Selatan
+2019,201928--,28,Provinsi Banten,--,Semua pemda
+2019,20192900,29,Provinsi Bangka Belitung,00,Prov. Bangka Belitung
+2019,20192901,29,Provinsi Bangka Belitung,01,Kab. Bangka
+2019,20192902,29,Provinsi Bangka Belitung,02,Kab. Belitung
+2019,20192903,29,Provinsi Bangka Belitung,03,Kota Pangkal Pinang
+2019,20192904,29,Provinsi Bangka Belitung,04,Kab. Bangka Selatan
+2019,20192905,29,Provinsi Bangka Belitung,05,Kab. Bangka Tengah
+2019,20192906,29,Provinsi Bangka Belitung,06,Kab. Bangka Barat
+2019,20192907,29,Provinsi Bangka Belitung,07,Kab. Belitung Timur
+2019,201929--,29,Provinsi Bangka Belitung,--,Semua pemda
+2019,20193000,30,Provinsi Gorontalo,00,Prov. Gorontalo
+2019,20193001,30,Provinsi Gorontalo,01,Kab. Boalemo
+2019,20193002,30,Provinsi Gorontalo,02,Kab. Gorontalo
+2019,20193003,30,Provinsi Gorontalo,03,Kota Gorontalo
+2019,20193004,30,Provinsi Gorontalo,04,Kab. Pohuwato
+2019,20193005,30,Provinsi Gorontalo,05,Kab. Bone Bolango
+2019,20193006,30,Provinsi Gorontalo,06,Kab. Gorontalo Utara
+2019,201930--,30,Provinsi Gorontalo,--,Semua pemda
+2019,20193100,31,Provinsi Kepulauan Riau,00,Prov. Kepulauan Riau
+2019,20193101,31,Provinsi Kepulauan Riau,01,Kab. Natuna
+2019,20193102,31,Provinsi Kepulauan Riau,02,Kab. Kepulauan Anambas
+2019,20193103,31,Provinsi Kepulauan Riau,03,Kab. Karimun
+2019,20193104,31,Provinsi Kepulauan Riau,04,Kota Batam
+2019,20193105,31,Provinsi Kepulauan Riau,05,Kota Tanjung Pinang
+2019,20193106,31,Provinsi Kepulauan Riau,06,Kab. Lingga
+2019,20193107,31,Provinsi Kepulauan Riau,07,Kab. Bintan
+2019,201931--,31,Provinsi Kepulauan Riau,--,Semua pemda
+2019,20193200,32,Provinsi Papua Barat,00,Prov. Papua Barat
+2019,20193201,32,Provinsi Papua Barat,01,Kab. Fak Fak
+2019,20193202,32,Provinsi Papua Barat,02,Kab. Manokwari
+2019,20193203,32,Provinsi Papua Barat,03,Kab. Sorong
+2019,20193204,32,Provinsi Papua Barat,04,Kota Sorong
+2019,20193205,32,Provinsi Papua Barat,05,Kab. Raja Ampat
+2019,20193206,32,Provinsi Papua Barat,06,Kab. Sorong Selatan
+2019,20193207,32,Provinsi Papua Barat,07,Kab. Teluk Bintuni
+2019,20193208,32,Provinsi Papua Barat,08,Kab. Teluk Wondama
+2019,20193209,32,Provinsi Papua Barat,09,Kab. Kaimana
+2019,20193210,32,Provinsi Papua Barat,10,Kab. Maybrat
+2019,20193211,32,Provinsi Papua Barat,11,Kab. Tambrauw
+2019,20193212,32,Provinsi Papua Barat,12,Kab. Manokwari Selatan
+2019,20193213,32,Provinsi Papua Barat,13,Kab. Pegunungan Arfak
+2019,201932--,32,Provinsi Papua Barat,--,Semua pemda
+2019,20193300,33,Provinsi Sulawesi Barat,00,Prov. Sulawesi Barat
+2019,20193301,33,Provinsi Sulawesi Barat,01,Kab. Majene
+2019,20193302,33,Provinsi Sulawesi Barat,02,Kab. Mamuju
+2019,20193303,33,Provinsi Sulawesi Barat,03,Kab. Polewali Mandar
+2019,20193304,33,Provinsi Sulawesi Barat,04,Kab. Mamasa
+2019,20193305,33,Provinsi Sulawesi Barat,05,Kab. Mamuju Utara
+2019,20193306,33,Provinsi Sulawesi Barat,06,Kab. Mamuju Tengah
+2019,201933--,33,Provinsi Sulawesi Barat,--,Semua pemda
+2019,20193400,34,Provinsi Kalimantan Utara,00,Prov. Kalimantan Utara
+2019,20193401,34,Provinsi Kalimantan Utara,01,Kab. Bulungan
+2019,20193402,34,Provinsi Kalimantan Utara,02,Kab. Malinau
+2019,20193403,34,Provinsi Kalimantan Utara,03,Kab. Nunukan
+2019,20193404,34,Provinsi Kalimantan Utara,04,Kota Tarakan
+2019,20193405,34,Provinsi Kalimantan Utara,05,Kab. Tana Tidung
+2019,201934--,34,Provinsi Kalimantan Utara,--,Semua pemda

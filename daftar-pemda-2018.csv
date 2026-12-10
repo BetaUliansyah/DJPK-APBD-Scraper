@@ -1,0 +1,577 @@
+tahun,helper,kode_provinsi,nama_provinsi,kode_pemda,nama_pemda
+2018,20180100,01,Provinsi Aceh,00,Prov. Aceh
+2018,20180101,01,Provinsi Aceh,01,Kab. Aceh Barat
+2018,20180102,01,Provinsi Aceh,02,Kab. Aceh Besar
+2018,20180103,01,Provinsi Aceh,03,Kab. Aceh Selatan
+2018,20180104,01,Provinsi Aceh,04,Kab. Aceh Singkil
+2018,20180105,01,Provinsi Aceh,05,Kab. Aceh Tengah
+2018,20180106,01,Provinsi Aceh,06,Kab. Aceh Tenggara
+2018,20180107,01,Provinsi Aceh,07,Kab. Aceh Timur
+2018,20180108,01,Provinsi Aceh,08,Kab. Aceh Utara
+2018,20180109,01,Provinsi Aceh,09,Kab. Bireuen
+2018,20180110,01,Provinsi Aceh,10,Kab. Pidie
+2018,20180111,01,Provinsi Aceh,11,Kab. Simeulue
+2018,20180112,01,Provinsi Aceh,12,Kota Banda Aceh
+2018,20180113,01,Provinsi Aceh,13,Kota Sabang
+2018,20180114,01,Provinsi Aceh,14,Kota Langsa
+2018,20180115,01,Provinsi Aceh,15,Kota Lhokseumawe
+2018,20180116,01,Provinsi Aceh,16,Kab. Gayo Lues
+2018,20180117,01,Provinsi Aceh,17,Kab. Aceh Barat Daya
+2018,20180118,01,Provinsi Aceh,18,Kab. Aceh Jaya
+2018,20180119,01,Provinsi Aceh,19,Kab. Nagan Raya
+2018,20180120,01,Provinsi Aceh,20,Kab. Aceh Tamiang
+2018,20180121,01,Provinsi Aceh,21,Kab. Bener Meriah
+2018,20180122,01,Provinsi Aceh,22,Kab. Pidie Jaya
+2018,20180123,01,Provinsi Aceh,23,Kota Subulussalam
+2018,201801--,01,Provinsi Aceh,--,Semua pemda
+2018,20180200,02,Provinsi Sumatera Utara,00,Prov. Sumatera Utara
+2018,20180201,02,Provinsi Sumatera Utara,01,Kab. Asahan
+2018,20180202,02,Provinsi Sumatera Utara,02,Kab. Dairi
+2018,20180203,02,Provinsi Sumatera Utara,03,Kab. Deli Serdang
+2018,20180204,02,Provinsi Sumatera Utara,04,Kab. Karo
+2018,20180205,02,Provinsi Sumatera Utara,05,Kab. Labuhanbatu
+2018,20180206,02,Provinsi Sumatera Utara,06,Kab. Langkat
+2018,20180207,02,Provinsi Sumatera Utara,07,Kab. Mandailing Natal
+2018,20180208,02,Provinsi Sumatera Utara,08,Kab. Nias
+2018,20180209,02,Provinsi Sumatera Utara,09,Kab. Simalungun
+2018,20180210,02,Provinsi Sumatera Utara,10,Kab. Tapanuli Selatan
+2018,20180211,02,Provinsi Sumatera Utara,11,Kab. Tapanuli Tengah
+2018,20180212,02,Provinsi Sumatera Utara,12,Kab. Tapanuli Utara
+2018,20180213,02,Provinsi Sumatera Utara,13,Kab. Toba Samosir
+2018,20180214,02,Provinsi Sumatera Utara,14,Kota Binjai
+2018,20180215,02,Provinsi Sumatera Utara,15,Kota Medan
+2018,20180216,02,Provinsi Sumatera Utara,16,Kota Pematang Siantar
+2018,20180217,02,Provinsi Sumatera Utara,17,Kota Sibolga
+2018,20180218,02,Provinsi Sumatera Utara,18,Kota Tanjung Balai
+2018,20180219,02,Provinsi Sumatera Utara,19,Kota Tebing Tinggi
+2018,20180220,02,Provinsi Sumatera Utara,20,Kota Padang Sidempuan
+2018,20180221,02,Provinsi Sumatera Utara,21,Kab. Pakpak Bharat
+2018,20180222,02,Provinsi Sumatera Utara,22,Kab. Nias Selatan
+2018,20180223,02,Provinsi Sumatera Utara,23,Kab. Humbang Hasundutan
+2018,20180224,02,Provinsi Sumatera Utara,24,Kab. Serdang Bedagai
+2018,20180225,02,Provinsi Sumatera Utara,25,Kab. Samosir
+2018,20180226,02,Provinsi Sumatera Utara,26,Kab. Batu Bara
+2018,20180227,02,Provinsi Sumatera Utara,27,Kab. Padang Lawas
+2018,20180228,02,Provinsi Sumatera Utara,28,Kab. Padang Lawas Utara
+2018,20180229,02,Provinsi Sumatera Utara,29,Kab. Labuhanbatu Selatan
+2018,20180230,02,Provinsi Sumatera Utara,30,Kab. Labuhanbatu Utara
+2018,20180231,02,Provinsi Sumatera Utara,31,Kab. Nias Utara
+2018,20180232,02,Provinsi Sumatera Utara,32,Kab. Nias Barat
+2018,20180233,02,Provinsi Sumatera Utara,33,Kota Gunungsitoli
+2018,201802--,02,Provinsi Sumatera Utara,--,Semua pemda
+2018,20180300,03,Provinsi Sumatera Barat,00,Prov. Sumatera Barat
+2018,20180301,03,Provinsi Sumatera Barat,01,Kab. Limapuluh Kota
+2018,20180302,03,Provinsi Sumatera Barat,02,Kab. Agam
+2018,20180303,03,Provinsi Sumatera Barat,03,Kab. Kepulauan Mentawai
+2018,20180304,03,Provinsi Sumatera Barat,04,Kab. Padang Pariaman
+2018,20180305,03,Provinsi Sumatera Barat,05,Kab. Pasaman
+2018,20180306,03,Provinsi Sumatera Barat,06,Kab. Pesisir Selatan
+2018,20180307,03,Provinsi Sumatera Barat,07,Kab. Sijunjung
+2018,20180308,03,Provinsi Sumatera Barat,08,Kab. Solok
+2018,20180309,03,Provinsi Sumatera Barat,09,Kab. Tanah Datar
+2018,20180310,03,Provinsi Sumatera Barat,10,Kota Bukit Tinggi
+2018,20180311,03,Provinsi Sumatera Barat,11,Kota Padang Panjang
+2018,20180312,03,Provinsi Sumatera Barat,12,Kota Padang
+2018,20180313,03,Provinsi Sumatera Barat,13,Kota Payakumbuh
+2018,20180314,03,Provinsi Sumatera Barat,14,Kota Sawahlunto
+2018,20180315,03,Provinsi Sumatera Barat,15,Kota Solok
+2018,20180316,03,Provinsi Sumatera Barat,16,Kota Pariaman
+2018,20180317,03,Provinsi Sumatera Barat,17,Kab. Pasaman Barat
+2018,20180318,03,Provinsi Sumatera Barat,18,Kab. Dharmasraya
+2018,20180319,03,Provinsi Sumatera Barat,19,Kab. Solok Selatan
+2018,201803--,03,Provinsi Sumatera Barat,--,Semua pemda
+2018,20180400,04,Provinsi Riau,00,Prov. Riau
+2018,20180401,04,Provinsi Riau,01,Kab. Bengkalis
+2018,20180402,04,Provinsi Riau,02,Kab. Indragiri Hilir
+2018,20180403,04,Provinsi Riau,03,Kab. Indragiri Hulu
+2018,20180404,04,Provinsi Riau,04,Kab. Kampar
+2018,20180405,04,Provinsi Riau,05,Kab. Kuantan Singingi
+2018,20180406,04,Provinsi Riau,06,Kab. Pelalawan
+2018,20180407,04,Provinsi Riau,07,Kab. Rokan Hilir
+2018,20180408,04,Provinsi Riau,08,Kab. Rokan Hulu
+2018,20180409,04,Provinsi Riau,09,Kab. Siak
+2018,20180410,04,Provinsi Riau,10,Kota Dumai
+2018,20180411,04,Provinsi Riau,11,Kota Pekanbaru
+2018,20180412,04,Provinsi Riau,12,Kab. Kepulauan Meranti
+2018,201804--,04,Provinsi Riau,--,Semua pemda
+2018,20180500,05,Provinsi Jambi,00,Prov. Jambi
+2018,20180501,05,Provinsi Jambi,01,Kab. Batang Hari
+2018,20180502,05,Provinsi Jambi,02,Kab. Bungo
+2018,20180503,05,Provinsi Jambi,03,Kab. Kerinci
+2018,20180504,05,Provinsi Jambi,04,Kab. Merangin
+2018,20180505,05,Provinsi Jambi,05,Kab. Muaro Jambi
+2018,20180506,05,Provinsi Jambi,06,Kab. Sarolangun
+2018,20180507,05,Provinsi Jambi,07,Kab. Tanjung Jabung Barat
+2018,20180508,05,Provinsi Jambi,08,Kab. Tanjung Jabung Timur
+2018,20180509,05,Provinsi Jambi,09,Kab. Tebo
+2018,20180510,05,Provinsi Jambi,10,Kota Jambi
+2018,20180511,05,Provinsi Jambi,11,Kota Sungai Penuh
+2018,201805--,05,Provinsi Jambi,--,Semua pemda
+2018,20180600,06,Provinsi Sumatera Selatan,00,Prov. Sumatera Selatan
+2018,20180601,06,Provinsi Sumatera Selatan,01,Kab. Lahat
+2018,20180602,06,Provinsi Sumatera Selatan,02,Kab. Musi Banyuasin
+2018,20180603,06,Provinsi Sumatera Selatan,03,Kab. Musi Rawas
+2018,20180604,06,Provinsi Sumatera Selatan,04,Kab. Muara Enim
+2018,20180605,06,Provinsi Sumatera Selatan,05,Kab. Ogan Komering Ilir
+2018,20180606,06,Provinsi Sumatera Selatan,06,Kab. Ogan Komering Ulu
+2018,20180607,06,Provinsi Sumatera Selatan,07,Kota Palembang
+2018,20180608,06,Provinsi Sumatera Selatan,08,Kota Prabumulih
+2018,20180609,06,Provinsi Sumatera Selatan,09,Kota Pagar Alam
+2018,20180610,06,Provinsi Sumatera Selatan,10,Kota Lubuk Linggau
+2018,20180611,06,Provinsi Sumatera Selatan,11,Kab. Banyuasin
+2018,20180612,06,Provinsi Sumatera Selatan,12,Kab. Ogan Ilir
+2018,20180613,06,Provinsi Sumatera Selatan,13,Kab. OKU Timur
+2018,20180614,06,Provinsi Sumatera Selatan,14,Kab. OKU Selatan
+2018,20180615,06,Provinsi Sumatera Selatan,15,Kab. Empat Lawang
+2018,20180616,06,Provinsi Sumatera Selatan,16,Kab. Penukal Abab Lematang Ilir
+2018,20180617,06,Provinsi Sumatera Selatan,17,Kab. Musi Rawas Utara
+2018,201806--,06,Provinsi Sumatera Selatan,--,Semua pemda
+2018,20180700,07,Provinsi Bengkulu,00,Prov. Bengkulu
+2018,20180701,07,Provinsi Bengkulu,01,Kab. Bengkulu Selatan
+2018,20180702,07,Provinsi Bengkulu,02,Kab. Bengkulu Utara
+2018,20180703,07,Provinsi Bengkulu,03,Kab. Rejang Lebong
+2018,20180704,07,Provinsi Bengkulu,04,Kota Bengkulu
+2018,20180705,07,Provinsi Bengkulu,05,Kab. Kaur
+2018,20180706,07,Provinsi Bengkulu,06,Kab. Seluma
+2018,20180707,07,Provinsi Bengkulu,07,Kab. Mukomuko
+2018,20180708,07,Provinsi Bengkulu,08,Kab. Lebong
+2018,20180709,07,Provinsi Bengkulu,09,Kab. Kepahiang
+2018,20180710,07,Provinsi Bengkulu,10,Kab. Bengkulu Tengah
+2018,201807--,07,Provinsi Bengkulu,--,Semua pemda
+2018,20180800,08,Provinsi Lampung,00,Prov. Lampung
+2018,20180801,08,Provinsi Lampung,01,Kab. Lampung Barat
+2018,20180802,08,Provinsi Lampung,02,Kab. Lampung Selatan
+2018,20180803,08,Provinsi Lampung,03,Kab. Lampung Tengah
+2018,20180804,08,Provinsi Lampung,04,Kab. Lampung Utara
+2018,20180805,08,Provinsi Lampung,05,Kab. Lampung Timur
+2018,20180806,08,Provinsi Lampung,06,Kab. Tanggamus
+2018,20180807,08,Provinsi Lampung,07,Kab. Tulang Bawang
+2018,20180808,08,Provinsi Lampung,08,Kab. Way Kanan
+2018,20180809,08,Provinsi Lampung,09,Kota Bandar Lampung
+2018,20180810,08,Provinsi Lampung,10,Kota Metro
+2018,20180811,08,Provinsi Lampung,11,Kab. Pesawaran
+2018,20180812,08,Provinsi Lampung,12,Kab. Pringsewu
+2018,20180813,08,Provinsi Lampung,13,Kab. Mesuji
+2018,20180814,08,Provinsi Lampung,14,Kab. Tulang Bawang Barat
+2018,20180815,08,Provinsi Lampung,15,Kab. Pesisir Barat
+2018,201808--,08,Provinsi Lampung,--,Semua pemda
+2018,20180900,09,Provinsi DKI Jakarta,00,Prov. DKI Jakarta
+2018,201809--,09,Provinsi DKI Jakarta,--,Semua pemda
+2018,20181000,10,Provinsi Jawa Barat,00,Prov. Jawa Barat
+2018,20181001,10,Provinsi Jawa Barat,01,Kab. Bandung
+2018,20181002,10,Provinsi Jawa Barat,02,Kab. Bekasi
+2018,20181003,10,Provinsi Jawa Barat,03,Kab. Bogor
+2018,20181004,10,Provinsi Jawa Barat,04,Kab. Ciamis
+2018,20181005,10,Provinsi Jawa Barat,05,Kab. Cianjur
+2018,20181006,10,Provinsi Jawa Barat,06,Kab. Cirebon
+2018,20181007,10,Provinsi Jawa Barat,07,Kab. Garut
+2018,20181008,10,Provinsi Jawa Barat,08,Kab. Indramayu
+2018,20181009,10,Provinsi Jawa Barat,09,Kab. Karawang
+2018,20181010,10,Provinsi Jawa Barat,10,Kab. Kuningan
+2018,20181011,10,Provinsi Jawa Barat,11,Kab. Majalengka
+2018,20181012,10,Provinsi Jawa Barat,12,Kab. Purwakarta
+2018,20181013,10,Provinsi Jawa Barat,13,Kab. Subang
+2018,20181014,10,Provinsi Jawa Barat,14,Kab. Sukabumi
+2018,20181015,10,Provinsi Jawa Barat,15,Kab. Sumedang
+2018,20181016,10,Provinsi Jawa Barat,16,Kab. Tasikmalaya
+2018,20181017,10,Provinsi Jawa Barat,17,Kota Bandung
+2018,20181018,10,Provinsi Jawa Barat,18,Kota Bekasi
+2018,20181019,10,Provinsi Jawa Barat,19,Kota Bogor
+2018,20181020,10,Provinsi Jawa Barat,20,Kota Cirebon
+2018,20181021,10,Provinsi Jawa Barat,21,Kota Depok
+2018,20181022,10,Provinsi Jawa Barat,22,Kota Sukabumi
+2018,20181023,10,Provinsi Jawa Barat,23,Kota Tasikmalaya
+2018,20181024,10,Provinsi Jawa Barat,24,Kota Cimahi
+2018,20181025,10,Provinsi Jawa Barat,25,Kota Banjar
+2018,20181026,10,Provinsi Jawa Barat,26,Kab. Bandung Barat
+2018,20181027,10,Provinsi Jawa Barat,27,Kab. Pangandaran
+2018,201810--,10,Provinsi Jawa Barat,--,Semua pemda
+2018,20181100,11,Provinsi Jawa Tengah,00,Prov. Jawa Tengah
+2018,20181101,11,Provinsi Jawa Tengah,01,Kab. Banjarnegara
+2018,20181102,11,Provinsi Jawa Tengah,02,Kab. Banyumas
+2018,20181103,11,Provinsi Jawa Tengah,03,Kab. Batang
+2018,20181104,11,Provinsi Jawa Tengah,04,Kab. Blora
+2018,20181105,11,Provinsi Jawa Tengah,05,Kab. Boyolali
+2018,20181106,11,Provinsi Jawa Tengah,06,Kab. Brebes
+2018,20181107,11,Provinsi Jawa Tengah,07,Kab. Cilacap
+2018,20181108,11,Provinsi Jawa Tengah,08,Kab. Demak
+2018,20181109,11,Provinsi Jawa Tengah,09,Kab. Grobogan
+2018,20181110,11,Provinsi Jawa Tengah,10,Kab. Jepara
+2018,20181111,11,Provinsi Jawa Tengah,11,Kab. Karanganyar
+2018,20181112,11,Provinsi Jawa Tengah,12,Kab. Kebumen
+2018,20181113,11,Provinsi Jawa Tengah,13,Kab. Kendal
+2018,20181114,11,Provinsi Jawa Tengah,14,Kab. Klaten
+2018,20181115,11,Provinsi Jawa Tengah,15,Kab. Kudus
+2018,20181116,11,Provinsi Jawa Tengah,16,Kab. Magelang
+2018,20181117,11,Provinsi Jawa Tengah,17,Kab. Pati
+2018,20181118,11,Provinsi Jawa Tengah,18,Kab. Pekalongan
+2018,20181119,11,Provinsi Jawa Tengah,19,Kab. Pemalang
+2018,20181120,11,Provinsi Jawa Tengah,20,Kab. Purbalingga
+2018,20181121,11,Provinsi Jawa Tengah,21,Kab. Purworejo
+2018,20181122,11,Provinsi Jawa Tengah,22,Kab. Rembang
+2018,20181123,11,Provinsi Jawa Tengah,23,Kab. Semarang
+2018,20181124,11,Provinsi Jawa Tengah,24,Kab. Sragen
+2018,20181125,11,Provinsi Jawa Tengah,25,Kab. Sukoharjo
+2018,20181126,11,Provinsi Jawa Tengah,26,Kab. Tegal
+2018,20181127,11,Provinsi Jawa Tengah,27,Kab. Temanggung
+2018,20181128,11,Provinsi Jawa Tengah,28,Kab. Wonogiri
+2018,20181129,11,Provinsi Jawa Tengah,29,Kab. Wonosobo
+2018,20181130,11,Provinsi Jawa Tengah,30,Kota Magelang
+2018,20181131,11,Provinsi Jawa Tengah,31,Kota Pekalongan
+2018,20181132,11,Provinsi Jawa Tengah,32,Kota Salatiga
+2018,20181133,11,Provinsi Jawa Tengah,33,Kota Semarang
+2018,20181134,11,Provinsi Jawa Tengah,34,Kota Surakarta
+2018,20181135,11,Provinsi Jawa Tengah,35,Kota Tegal
+2018,201811--,11,Provinsi Jawa Tengah,--,Semua pemda
+2018,20181200,12,Provinsi DI Yogyakarta,00,Prov. DI Yogyakarta
+2018,20181201,12,Provinsi DI Yogyakarta,01,Kab. Bantul
+2018,20181202,12,Provinsi DI Yogyakarta,02,Kab. Gunung Kidul
+2018,20181203,12,Provinsi DI Yogyakarta,03,Kab. Kulon Progo
+2018,20181204,12,Provinsi DI Yogyakarta,04,Kab. Sleman
+2018,20181205,12,Provinsi DI Yogyakarta,05,Kota Yogyakarta
+2018,201812--,12,Provinsi DI Yogyakarta,--,Semua pemda
+2018,20181300,13,Provinsi Jawa Timur,00,Prov. Jawa Timur
+2018,20181301,13,Provinsi Jawa Timur,01,Kab. Bangkalan
+2018,20181302,13,Provinsi Jawa Timur,02,Kab. Banyuwangi
+2018,20181303,13,Provinsi Jawa Timur,03,Kab. Blitar
+2018,20181304,13,Provinsi Jawa Timur,04,Kab. Bojonegoro
+2018,20181305,13,Provinsi Jawa Timur,05,Kab. Bondowoso
+2018,20181306,13,Provinsi Jawa Timur,06,Kab. Gresik
+2018,20181307,13,Provinsi Jawa Timur,07,Kab. Jember
+2018,20181308,13,Provinsi Jawa Timur,08,Kab. Jombang
+2018,20181309,13,Provinsi Jawa Timur,09,Kab. Kediri
+2018,20181310,13,Provinsi Jawa Timur,10,Kab. Lamongan
+2018,20181311,13,Provinsi Jawa Timur,11,Kab. Lumajang
+2018,20181312,13,Provinsi Jawa Timur,12,Kab. Madiun
+2018,20181313,13,Provinsi Jawa Timur,13,Kab. Magetan
+2018,20181314,13,Provinsi Jawa Timur,14,Kab. Malang
+2018,20181315,13,Provinsi Jawa Timur,15,Kab. Mojokerto
+2018,20181316,13,Provinsi Jawa Timur,16,Kab. Nganjuk
+2018,20181317,13,Provinsi Jawa Timur,17,Kab. Ngawi
+2018,20181318,13,Provinsi Jawa Timur,18,Kab. Pacitan
+2018,20181319,13,Provinsi Jawa Timur,19,Kab. Pamekasan
+2018,20181320,13,Provinsi Jawa Timur,20,Kab. Pasuruan
+2018,20181321,13,Provinsi Jawa Timur,21,Kab. Ponorogo
+2018,20181322,13,Provinsi Jawa Timur,22,Kab. Probolinggo
+2018,20181323,13,Provinsi Jawa Timur,23,Kab. Sampang
+2018,20181324,13,Provinsi Jawa Timur,24,Kab. Sidoarjo
+2018,20181325,13,Provinsi Jawa Timur,25,Kab. Situbondo
+2018,20181326,13,Provinsi Jawa Timur,26,Kab. Sumenep
+2018,20181327,13,Provinsi Jawa Timur,27,Kab. Trenggalek
+2018,20181328,13,Provinsi Jawa Timur,28,Kab. Tuban
+2018,20181329,13,Provinsi Jawa Timur,29,Kab. Tulungagung
+2018,20181330,13,Provinsi Jawa Timur,30,Kota Blitar
+2018,20181331,13,Provinsi Jawa Timur,31,Kota Kediri
+2018,20181332,13,Provinsi Jawa Timur,32,Kota Madiun
+2018,20181333,13,Provinsi Jawa Timur,33,Kota Malang
+2018,20181334,13,Provinsi Jawa Timur,34,Kota Mojokerto
+2018,20181335,13,Provinsi Jawa Timur,35,Kota Pasuruan
+2018,20181336,13,Provinsi Jawa Timur,36,Kota Probolinggo
+2018,20181337,13,Provinsi Jawa Timur,37,Kota Surabaya
+2018,20181338,13,Provinsi Jawa Timur,38,Kota Batu
+2018,201813--,13,Provinsi Jawa Timur,--,Semua pemda
+2018,20181400,14,Provinsi Kalimantan Barat,00,Prov. Kalimantan Barat
+2018,20181401,14,Provinsi Kalimantan Barat,01,Kab. Bengkayang
+2018,20181402,14,Provinsi Kalimantan Barat,02,Kab. Landak
+2018,20181403,14,Provinsi Kalimantan Barat,03,Kab. Kapuas Hulu
+2018,20181404,14,Provinsi Kalimantan Barat,04,Kab. Ketapang
+2018,20181405,14,Provinsi Kalimantan Barat,05,Kab. Mempawah
+2018,20181406,14,Provinsi Kalimantan Barat,06,Kab. Sambas
+2018,20181407,14,Provinsi Kalimantan Barat,07,Kab. Sanggau
+2018,20181408,14,Provinsi Kalimantan Barat,08,Kab. Sintang
+2018,20181409,14,Provinsi Kalimantan Barat,09,Kota Pontianak
+2018,20181410,14,Provinsi Kalimantan Barat,10,Kota Singkawang
+2018,20181411,14,Provinsi Kalimantan Barat,11,Kab. Sekadau
+2018,20181412,14,Provinsi Kalimantan Barat,12,Kab. Melawi
+2018,20181413,14,Provinsi Kalimantan Barat,13,Kab. Kayong Utara
+2018,20181414,14,Provinsi Kalimantan Barat,14,Kab. Kubu Raya
+2018,201814--,14,Provinsi Kalimantan Barat,--,Semua pemda
+2018,20181500,15,Provinsi Kalimantan Tengah,00,Prov. Kalimantan Tengah
+2018,20181501,15,Provinsi Kalimantan Tengah,01,Kab. Barito Selatan
+2018,20181502,15,Provinsi Kalimantan Tengah,02,Kab. Barito Utara
+2018,20181503,15,Provinsi Kalimantan Tengah,03,Kab. Kapuas
+2018,20181504,15,Provinsi Kalimantan Tengah,04,Kab. Kotawaringin Barat
+2018,20181505,15,Provinsi Kalimantan Tengah,05,Kab. Kotawaringin Timur
+2018,20181506,15,Provinsi Kalimantan Tengah,06,Kota Palangkaraya
+2018,20181507,15,Provinsi Kalimantan Tengah,07,Kab. Katingan
+2018,20181508,15,Provinsi Kalimantan Tengah,08,Kab. Seruyan
+2018,20181509,15,Provinsi Kalimantan Tengah,09,Kab. Sukamara
+2018,20181510,15,Provinsi Kalimantan Tengah,10,Kab. Lamandau
+2018,20181511,15,Provinsi Kalimantan Tengah,11,Kab. Gunung Mas
+2018,20181512,15,Provinsi Kalimantan Tengah,12,Kab. Pulang Pisau
+2018,20181513,15,Provinsi Kalimantan Tengah,13,Kab. Murung Raya
+2018,20181514,15,Provinsi Kalimantan Tengah,14,Kab. Barito Timur
+2018,201815--,15,Provinsi Kalimantan Tengah,--,Semua pemda
+2018,20181600,16,Provinsi Kalimantan Selatan,00,Prov. Kalimantan Selatan
+2018,20181601,16,Provinsi Kalimantan Selatan,01,Kab. Banjar
+2018,20181602,16,Provinsi Kalimantan Selatan,02,Kab. Barito Kuala
+2018,20181603,16,Provinsi Kalimantan Selatan,03,Kab. Hulu Sungai Selatan
+2018,20181604,16,Provinsi Kalimantan Selatan,04,Kab. Hulu Sungai Tengah
+2018,20181605,16,Provinsi Kalimantan Selatan,05,Kab. Hulu Sungai Utara
+2018,20181606,16,Provinsi Kalimantan Selatan,06,Kab. Kotabaru
+2018,20181607,16,Provinsi Kalimantan Selatan,07,Kab. Tabalong
+2018,20181608,16,Provinsi Kalimantan Selatan,08,Kab. Tanah Laut
+2018,20181609,16,Provinsi Kalimantan Selatan,09,Kab. Tapin
+2018,20181610,16,Provinsi Kalimantan Selatan,10,Kota Banjarbaru
+2018,20181611,16,Provinsi Kalimantan Selatan,11,Kota Banjarmasin
+2018,20181612,16,Provinsi Kalimantan Selatan,12,Kab. Balangan
+2018,20181613,16,Provinsi Kalimantan Selatan,13,Kab. Tanah Bumbu
+2018,201816--,16,Provinsi Kalimantan Selatan,--,Semua pemda
+2018,20181700,17,Provinsi Kalimantan Timur,00,Prov. Kalimantan Timur
+2018,20181701,17,Provinsi Kalimantan Timur,01,Kab. Berau
+2018,20181703,17,Provinsi Kalimantan Timur,03,Kab. Kutai Kartanegara
+2018,20181704,17,Provinsi Kalimantan Timur,04,Kab. Kutai Barat
+2018,20181705,17,Provinsi Kalimantan Timur,05,Kab. Kutai Timur
+2018,20181708,17,Provinsi Kalimantan Timur,08,Kab. Paser
+2018,20181709,17,Provinsi Kalimantan Timur,09,Kota Balikpapan
+2018,20181710,17,Provinsi Kalimantan Timur,10,Kota Bontang
+2018,20181711,17,Provinsi Kalimantan Timur,11,Kota Samarinda
+2018,20181713,17,Provinsi Kalimantan Timur,13,Kab. Penajam Paser Utara
+2018,20181715,17,Provinsi Kalimantan Timur,15,Kab. Mahakam Ulu
+2018,201817--,17,Provinsi Kalimantan Timur,--,Semua pemda
+2018,20181800,18,Provinsi Sulawesi Utara,00,Prov. Sulawesi Utara
+2018,20181801,18,Provinsi Sulawesi Utara,01,Kab. Bolaang Mongondow
+2018,20181802,18,Provinsi Sulawesi Utara,02,Kab. Minahasa
+2018,20181803,18,Provinsi Sulawesi Utara,03,Kab. Kepulauan Sangihe
+2018,20181804,18,Provinsi Sulawesi Utara,04,Kota Bitung
+2018,20181805,18,Provinsi Sulawesi Utara,05,Kota Manado
+2018,20181806,18,Provinsi Sulawesi Utara,06,Kab. Kepulauan Talaud
+2018,20181807,18,Provinsi Sulawesi Utara,07,Kab. Minahasa Selatan
+2018,20181808,18,Provinsi Sulawesi Utara,08,Kota Tomohon
+2018,20181809,18,Provinsi Sulawesi Utara,09,Kab. Minahasa Utara
+2018,20181810,18,Provinsi Sulawesi Utara,10,Kab. Kep. Siau Tagulandang Biaro
+2018,20181811,18,Provinsi Sulawesi Utara,11,Kota Kotamobagu
+2018,20181812,18,Provinsi Sulawesi Utara,12,Kab. Bolaang Mongondow Utara
+2018,20181813,18,Provinsi Sulawesi Utara,13,Kab. Minahasa Tenggara
+2018,20181814,18,Provinsi Sulawesi Utara,14,Kab. Bolaang Mongondow Timur
+2018,20181815,18,Provinsi Sulawesi Utara,15,Kab. Bolaang Mongondow Selatan
+2018,201818--,18,Provinsi Sulawesi Utara,--,Semua pemda
+2018,20181900,19,Provinsi Sulawesi Tengah,00,Prov. Sulawesi Tengah
+2018,20181901,19,Provinsi Sulawesi Tengah,01,Kab. Banggai
+2018,20181902,19,Provinsi Sulawesi Tengah,02,Kab. Banggai Kepulauan
+2018,20181903,19,Provinsi Sulawesi Tengah,03,Kab. Buol
+2018,20181904,19,Provinsi Sulawesi Tengah,04,Kab. Toli-Toli
+2018,20181905,19,Provinsi Sulawesi Tengah,05,Kab. Donggala
+2018,20181906,19,Provinsi Sulawesi Tengah,06,Kab. Morowali
+2018,20181907,19,Provinsi Sulawesi Tengah,07,Kab. Poso
+2018,20181908,19,Provinsi Sulawesi Tengah,08,Kota Palu
+2018,20181909,19,Provinsi Sulawesi Tengah,09,Kab. Parigi Moutong
+2018,20181910,19,Provinsi Sulawesi Tengah,10,Kab. Tojo Una Una
+2018,20181911,19,Provinsi Sulawesi Tengah,11,Kab. Sigi
+2018,20181912,19,Provinsi Sulawesi Tengah,12,Kab. Banggai Laut
+2018,20181913,19,Provinsi Sulawesi Tengah,13,Kab. Morowali Utara
+2018,201819--,19,Provinsi Sulawesi Tengah,--,Semua pemda
+2018,20182000,20,Provinsi Sulawesi Selatan,00,Prov. Sulawesi Selatan
+2018,20182001,20,Provinsi Sulawesi Selatan,01,Kab. Bantaeng
+2018,20182002,20,Provinsi Sulawesi Selatan,02,Kab. Barru
+2018,20182003,20,Provinsi Sulawesi Selatan,03,Kab. Bone
+2018,20182004,20,Provinsi Sulawesi Selatan,04,Kab. Bulukumba
+2018,20182005,20,Provinsi Sulawesi Selatan,05,Kab. Enrekang
+2018,20182006,20,Provinsi Sulawesi Selatan,06,Kab. Gowa
+2018,20182007,20,Provinsi Sulawesi Selatan,07,Kab. Jeneponto
+2018,20182008,20,Provinsi Sulawesi Selatan,08,Kab. Luwu
+2018,20182009,20,Provinsi Sulawesi Selatan,09,Kab. Luwu Utara
+2018,20182010,20,Provinsi Sulawesi Selatan,10,Kab. Maros
+2018,20182011,20,Provinsi Sulawesi Selatan,11,Kab. Pangkajene Kepulauan
+2018,20182012,20,Provinsi Sulawesi Selatan,12,Kota Palopo
+2018,20182013,20,Provinsi Sulawesi Selatan,13,Kab. Luwu Timur
+2018,20182014,20,Provinsi Sulawesi Selatan,14,Kab. Pinrang
+2018,20182015,20,Provinsi Sulawesi Selatan,15,Kab. Sinjai
+2018,20182016,20,Provinsi Sulawesi Selatan,16,Kab. Kepulauan Selayar
+2018,20182017,20,Provinsi Sulawesi Selatan,17,Kab. Sidenreng Rappang
+2018,20182019,20,Provinsi Sulawesi Selatan,19,Kab. Soppeng
+2018,20182020,20,Provinsi Sulawesi Selatan,20,Kab. Takalar
+2018,20182021,20,Provinsi Sulawesi Selatan,21,Kab. Tana Toraja
+2018,20182022,20,Provinsi Sulawesi Selatan,22,Kab. Wajo
+2018,20182023,20,Provinsi Sulawesi Selatan,23,Kota Pare-pare
+2018,20182024,20,Provinsi Sulawesi Selatan,24,Kota Makassar
+2018,20182025,20,Provinsi Sulawesi Selatan,25,Kab. Toraja Utara
+2018,201820--,20,Provinsi Sulawesi Selatan,--,Semua pemda
+2018,20182100,21,Provinsi Sulawesi Tenggara,00,Prov. Sulawesi Tenggara
+2018,20182101,21,Provinsi Sulawesi Tenggara,01,Kab. Buton
+2018,20182102,21,Provinsi Sulawesi Tenggara,02,Kab. Konawe
+2018,20182103,21,Provinsi Sulawesi Tenggara,03,Kab. Kolaka
+2018,20182104,21,Provinsi Sulawesi Tenggara,04,Kab. Muna
+2018,20182105,21,Provinsi Sulawesi Tenggara,05,Kota Kendari
+2018,20182106,21,Provinsi Sulawesi Tenggara,06,Kota Bau-bau
+2018,20182107,21,Provinsi Sulawesi Tenggara,07,Kab. Konawe Selatan
+2018,20182108,21,Provinsi Sulawesi Tenggara,08,Kab. Bombana
+2018,20182109,21,Provinsi Sulawesi Tenggara,09,Kab. Wakatobi
+2018,20182110,21,Provinsi Sulawesi Tenggara,10,Kab. Kolaka Utara
+2018,20182111,21,Provinsi Sulawesi Tenggara,11,Kab. Konawe Utara
+2018,20182112,21,Provinsi Sulawesi Tenggara,12,Kab. Buton Utara
+2018,20182113,21,Provinsi Sulawesi Tenggara,13,Kab. Konawe Kepulauan
+2018,20182114,21,Provinsi Sulawesi Tenggara,14,Kab. Kolaka Timur
+2018,20182115,21,Provinsi Sulawesi Tenggara,15,Kab. Muna Barat
+2018,20182116,21,Provinsi Sulawesi Tenggara,16,Kab. Buton Tengah
+2018,20182117,21,Provinsi Sulawesi Tenggara,17,Kab. Buton Selatan
+2018,201821--,21,Provinsi Sulawesi Tenggara,--,Semua pemda
+2018,20182200,22,Provinsi Bali,00,Prov. Bali
+2018,20182201,22,Provinsi Bali,01,Kab. Badung
+2018,20182202,22,Provinsi Bali,02,Kab. Bangli
+2018,20182203,22,Provinsi Bali,03,Kab. Buleleng
+2018,20182204,22,Provinsi Bali,04,Kab. Gianyar
+2018,20182205,22,Provinsi Bali,05,Kab. Jembrana
+2018,20182206,22,Provinsi Bali,06,Kab. Karangasem
+2018,20182207,22,Provinsi Bali,07,Kab. Klungkung
+2018,20182208,22,Provinsi Bali,08,Kab. Tabanan
+2018,20182209,22,Provinsi Bali,09,Kota Denpasar
+2018,201822--,22,Provinsi Bali,--,Semua pemda
+2018,20182300,23,Provinsi Nusa Tenggara Barat,00,Prov. Nusa Tenggara Barat
+2018,20182301,23,Provinsi Nusa Tenggara Barat,01,Kab. Bima
+2018,20182302,23,Provinsi Nusa Tenggara Barat,02,Kab. Dompu
+2018,20182303,23,Provinsi Nusa Tenggara Barat,03,Kab. Lombok Barat
+2018,20182304,23,Provinsi Nusa Tenggara Barat,04,Kab. Lombok Tengah
+2018,20182305,23,Provinsi Nusa Tenggara Barat,05,Kab. Lombok Timur
+2018,20182306,23,Provinsi Nusa Tenggara Barat,06,Kab. Sumbawa
+2018,20182307,23,Provinsi Nusa Tenggara Barat,07,Kota Mataram
+2018,20182308,23,Provinsi Nusa Tenggara Barat,08,Kota Bima
+2018,20182309,23,Provinsi Nusa Tenggara Barat,09,Kab. Sumbawa Barat
+2018,20182310,23,Provinsi Nusa Tenggara Barat,10,Kab. Lombok Utara
+2018,201823--,23,Provinsi Nusa Tenggara Barat,--,Semua pemda
+2018,20182400,24,Provinsi Nusa Tenggara Timur,00,Prov. Nusa Tenggara Timur
+2018,20182401,24,Provinsi Nusa Tenggara Timur,01,Kab. Alor
+2018,20182402,24,Provinsi Nusa Tenggara Timur,02,Kab. Belu
+2018,20182403,24,Provinsi Nusa Tenggara Timur,03,Kab. Ende
+2018,20182404,24,Provinsi Nusa Tenggara Timur,04,Kab. Flores Timur
+2018,20182405,24,Provinsi Nusa Tenggara Timur,05,Kab. Kupang
+2018,20182406,24,Provinsi Nusa Tenggara Timur,06,Kab. Lembata
+2018,20182407,24,Provinsi Nusa Tenggara Timur,07,Kab. Manggarai
+2018,20182408,24,Provinsi Nusa Tenggara Timur,08,Kab. Ngada
+2018,20182409,24,Provinsi Nusa Tenggara Timur,09,Kab. Sikka
+2018,20182410,24,Provinsi Nusa Tenggara Timur,10,Kab. Sumba Barat
+2018,20182411,24,Provinsi Nusa Tenggara Timur,11,Kab. Sumba Timur
+2018,20182412,24,Provinsi Nusa Tenggara Timur,12,Kab. Timor Tengah Selatan
+2018,20182413,24,Provinsi Nusa Tenggara Timur,13,Kab. Timor Tengah Utara
+2018,20182414,24,Provinsi Nusa Tenggara Timur,14,Kota Kupang
+2018,20182415,24,Provinsi Nusa Tenggara Timur,15,Kab. Rote Ndao
+2018,20182416,24,Provinsi Nusa Tenggara Timur,16,Kab. Manggarai Barat
+2018,20182417,24,Provinsi Nusa Tenggara Timur,17,Kab. Nagekeo
+2018,20182418,24,Provinsi Nusa Tenggara Timur,18,Kab. Sumba Barat Daya
+2018,20182419,24,Provinsi Nusa Tenggara Timur,19,Kab. Sumba Tengah
+2018,20182420,24,Provinsi Nusa Tenggara Timur,20,Kab. Manggarai Timur
+2018,20182421,24,Provinsi Nusa Tenggara Timur,21,Kab. Sabu Raijua
+2018,20182422,24,Provinsi Nusa Tenggara Timur,22,Kab. Malaka
+2018,201824--,24,Provinsi Nusa Tenggara Timur,--,Semua pemda
+2018,20182500,25,Provinsi Maluku,00,Prov. Maluku
+2018,20182501,25,Provinsi Maluku,01,Kab. Maluku Tenggara Barat
+2018,20182502,25,Provinsi Maluku,02,Kab. Maluku Tengah
+2018,20182503,25,Provinsi Maluku,03,Kab. Maluku Tenggara
+2018,20182504,25,Provinsi Maluku,04,Kab. Buru
+2018,20182505,25,Provinsi Maluku,05,Kota Ambon
+2018,20182506,25,Provinsi Maluku,06,Kab. Seram Bagian Barat
+2018,20182507,25,Provinsi Maluku,07,Kab. Seram Bagian Timur
+2018,20182508,25,Provinsi Maluku,08,Kab. Kepulauan Aru
+2018,20182509,25,Provinsi Maluku,09,Kota Tual
+2018,20182510,25,Provinsi Maluku,10,Kab. Maluku Barat Daya
+2018,20182511,25,Provinsi Maluku,11,Kab. Buru Selatan
+2018,201825--,25,Provinsi Maluku,--,Semua pemda
+2018,20182600,26,Provinsi Papua,00,Prov. Papua
+2018,20182601,26,Provinsi Papua,01,Kab. Biak Numfor
+2018,20182602,26,Provinsi Papua,02,Kab. Jayapura
+2018,20182603,26,Provinsi Papua,03,Kab. Jayawijaya
+2018,20182604,26,Provinsi Papua,04,Kab. Merauke
+2018,20182605,26,Provinsi Papua,05,Kab. Mimika
+2018,20182606,26,Provinsi Papua,06,Kab. Nabire
+2018,20182607,26,Provinsi Papua,07,Kab. Paniai
+2018,20182608,26,Provinsi Papua,08,Kab. Puncak Jaya
+2018,20182609,26,Provinsi Papua,09,Kab. Kepulauan Yapen
+2018,20182610,26,Provinsi Papua,10,Kota Jayapura
+2018,20182611,26,Provinsi Papua,11,Kab. Sarmi
+2018,20182612,26,Provinsi Papua,12,Kab. Keerom
+2018,20182613,26,Provinsi Papua,13,Kab. Yahukimo
+2018,20182614,26,Provinsi Papua,14,Kab. Pegunungan Bintang
+2018,20182615,26,Provinsi Papua,15,Kab. Tolikara
+2018,20182616,26,Provinsi Papua,16,Kab. Boven Digoel
+2018,20182617,26,Provinsi Papua,17,Kab. Mappi
+2018,20182618,26,Provinsi Papua,18,Kab. Asmat
+2018,20182619,26,Provinsi Papua,19,Kab. Waropen
+2018,20182620,26,Provinsi Papua,20,Kab. Supiori
+2018,20182621,26,Provinsi Papua,21,Kab. Mamberamo Raya
+2018,20182622,26,Provinsi Papua,22,Kab. Mamberamo Tengah
+2018,20182623,26,Provinsi Papua,23,Kab. Yalimo
+2018,20182624,26,Provinsi Papua,24,Kab. Lanny Jaya
+2018,20182625,26,Provinsi Papua,25,Kab. Nduga
+2018,20182626,26,Provinsi Papua,26,Kab. Dogiyai
+2018,20182627,26,Provinsi Papua,27,Kab. Puncak
+2018,20182628,26,Provinsi Papua,28,Kab. Intan Jaya
+2018,20182629,26,Provinsi Papua,29,Kab. Deiyai
+2018,201826--,26,Provinsi Papua,--,Semua pemda
+2018,20182700,27,Provinsi Maluku Utara,00,Prov. Maluku Utara
+2018,20182701,27,Provinsi Maluku Utara,01,Kab. Halmahera Tengah
+2018,20182702,27,Provinsi Maluku Utara,02,Kota Ternate
+2018,20182703,27,Provinsi Maluku Utara,03,Kab. Halmahera Barat
+2018,20182704,27,Provinsi Maluku Utara,04,Kab. Halmahera Timur
+2018,20182705,27,Provinsi Maluku Utara,05,Kab. Halmahera Selatan
+2018,20182706,27,Provinsi Maluku Utara,06,Kab. Halmahera Utara
+2018,20182707,27,Provinsi Maluku Utara,07,Kab. Kepulauan Sula
+2018,20182708,27,Provinsi Maluku Utara,08,Kota Tidore Kepulauan
+2018,20182709,27,Provinsi Maluku Utara,09,Kab. Pulau Morotai
+2018,20182710,27,Provinsi Maluku Utara,10,Kab. Pulau Taliabu
+2018,201827--,27,Provinsi Maluku Utara,--,Semua pemda
+2018,20182800,28,Provinsi Banten,00,Prov. Banten
+2018,20182801,28,Provinsi Banten,01,Kab. Lebak
+2018,20182802,28,Provinsi Banten,02,Kab. Pandeglang
+2018,20182803,28,Provinsi Banten,03,Kab. Serang
+2018,20182804,28,Provinsi Banten,04,Kab. Tangerang
+2018,20182805,28,Provinsi Banten,05,Kota Cilegon
+2018,20182806,28,Provinsi Banten,06,Kota Tangerang
+2018,20182807,28,Provinsi Banten,07,Kota Serang
+2018,20182808,28,Provinsi Banten,08,Kota Tangerang Selatan
+2018,201828--,28,Provinsi Banten,--,Semua pemda
+2018,20182900,29,Provinsi Bangka Belitung,00,Prov. Bangka Belitung
+2018,20182901,29,Provinsi Bangka Belitung,01,Kab. Bangka
+2018,20182902,29,Provinsi Bangka Belitung,02,Kab. Belitung
+2018,20182903,29,Provinsi Bangka Belitung,03,Kota Pangkal Pinang
+2018,20182904,29,Provinsi Bangka Belitung,04,Kab. Bangka Selatan
+2018,20182905,29,Provinsi Bangka Belitung,05,Kab. Bangka Tengah
+2018,20182906,29,Provinsi Bangka Belitung,06,Kab. Bangka Barat
+2018,20182907,29,Provinsi Bangka Belitung,07,Kab. Belitung Timur
+2018,201829--,29,Provinsi Bangka Belitung,--,Semua pemda
+2018,20183000,30,Provinsi Gorontalo,00,Prov. Gorontalo
+2018,20183001,30,Provinsi Gorontalo,01,Kab. Boalemo
+2018,20183002,30,Provinsi Gorontalo,02,Kab. Gorontalo
+2018,20183003,30,Provinsi Gorontalo,03,Kota Gorontalo
+2018,20183004,30,Provinsi Gorontalo,04,Kab. Pohuwato
+2018,20183005,30,Provinsi Gorontalo,05,Kab. Bone Bolango
+2018,20183006,30,Provinsi Gorontalo,06,Kab. Gorontalo Utara
+2018,201830--,30,Provinsi Gorontalo,--,Semua pemda
+2018,20183100,31,Provinsi Kepulauan Riau,00,Prov. Kepulauan Riau
+2018,20183101,31,Provinsi Kepulauan Riau,01,Kab. Natuna
+2018,20183102,31,Provinsi Kepulauan Riau,02,Kab. Kepulauan Anambas
+2018,20183103,31,Provinsi Kepulauan Riau,03,Kab. Karimun
+2018,20183104,31,Provinsi Kepulauan Riau,04,Kota Batam
+2018,20183105,31,Provinsi Kepulauan Riau,05,Kota Tanjung Pinang
+2018,20183106,31,Provinsi Kepulauan Riau,06,Kab. Lingga
+2018,20183107,31,Provinsi Kepulauan Riau,07,Kab. Bintan
+2018,201831--,31,Provinsi Kepulauan Riau,--,Semua pemda
+2018,20183200,32,Provinsi Papua Barat,00,Prov. Papua Barat
+2018,20183201,32,Provinsi Papua Barat,01,Kab. Fak Fak
+2018,20183202,32,Provinsi Papua Barat,02,Kab. Manokwari
+2018,20183203,32,Provinsi Papua Barat,03,Kab. Sorong
+2018,20183204,32,Provinsi Papua Barat,04,Kota Sorong
+2018,20183205,32,Provinsi Papua Barat,05,Kab. Raja Ampat
+2018,20183206,32,Provinsi Papua Barat,06,Kab. Sorong Selatan
+2018,20183207,32,Provinsi Papua Barat,07,Kab. Teluk Bintuni
+2018,20183208,32,Provinsi Papua Barat,08,Kab. Teluk Wondama
+2018,20183209,32,Provinsi Papua Barat,09,Kab. Kaimana
+2018,20183210,32,Provinsi Papua Barat,10,Kab. Maybrat
+2018,20183211,32,Provinsi Papua Barat,11,Kab. Tambrauw
+2018,20183212,32,Provinsi Papua Barat,12,Kab. Manokwari Selatan
+2018,20183213,32,Provinsi Papua Barat,13,Kab. Pegunungan Arfak
+2018,201832--,32,Provinsi Papua Barat,--,Semua pemda
+2018,20183300,33,Provinsi Sulawesi Barat,00,Prov. Sulawesi Barat
+2018,20183301,33,Provinsi Sulawesi Barat,01,Kab. Majene
+2018,20183302,33,Provinsi Sulawesi Barat,02,Kab. Mamuju
+2018,20183303,33,Provinsi Sulawesi Barat,03,Kab. Polewali Mandar
+2018,20183304,33,Provinsi Sulawesi Barat,04,Kab. Mamasa
+2018,20183305,33,Provinsi Sulawesi Barat,05,Kab. Mamuju Utara
+2018,20183306,33,Provinsi Sulawesi Barat,06,Kab. Mamuju Tengah
+2018,201833--,33,Provinsi Sulawesi Barat,--,Semua pemda
+2018,20183400,34,Provinsi Kalimantan Utara,00,Prov. Kalimantan Utara
+2018,20183401,34,Provinsi Kalimantan Utara,01,Kab. Bulungan
+2018,20183402,34,Provinsi Kalimantan Utara,02,Kab. Malinau
+2018,20183403,34,Provinsi Kalimantan Utara,03,Kab. Nunukan
+2018,20183404,34,Provinsi Kalimantan Utara,04,Kota Tarakan
+2018,20183405,34,Provinsi Kalimantan Utara,05,Kab. Tana Tidung
+2018,201834--,34,Provinsi Kalimantan Utara,--,Semua pemda
